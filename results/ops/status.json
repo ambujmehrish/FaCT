@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 55,
-   "RUNNING": 4
+   "RUNNING": 2
   },
   "ended_24h": [
    {
@@ -473,6 +473,14 @@
     "state": "COMPLETED"
    },
    {
+    "elapsed": "01:50:06",
+    "end": "2026-11-29T15:25:59",
+    "exit": "0:0",
+    "jobid": "65239604",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "01:47:14",
     "end": "2026-11-29T15:23:07",
     "exit": "0:0",
@@ -487,6 +495,14 @@
     "jobid": "65239606",
     "name": "fact-eval-base",
     "state": "FAILED"
+   },
+   {
+    "elapsed": "01:48:11",
+    "end": "2026-11-29T15:24:04",
+    "exit": "0:0",
+    "jobid": "65239607",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
    },
    {
     "elapsed": "00:59:18",
@@ -1175,7 +1191,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:23:58",
+    "elapsed": "12:29:18",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1185,7 +1201,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:23:58",
+    "elapsed": "12:29:18",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1193,26 +1209,6 @@
     "start": "2026-11-29T02:59:26",
     "state": "RUNNING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "1:47:31",
-    "jobid": "65239604",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0488",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "1:47:31",
-    "jobid": "65239607",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2273",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
    },
    {
     "elapsed": "0:00",
@@ -11721,14 +11717,14 @@
    "waiting_for": null
   },
   "2026-11-25-p2-emilia-disjref_clean35_spk-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T15:28:31",
+   "finished": "2026-11-29T15:28:31",
    "invalid": null,
    "jobid": "65239604",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -11763,14 +11759,14 @@
    "waiting_for": null
   },
   "2026-11-25-p2-emilia-la4_clean35_spk-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T15:28:31",
+   "finished": "2026-11-29T15:28:31",
    "invalid": null,
    "jobid": "65239607",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -12617,5 +12613,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T15:23:23"
+ "updated": "2026-11-29T15:28:31"
 }
