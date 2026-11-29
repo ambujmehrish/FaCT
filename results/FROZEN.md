@@ -164,3 +164,13 @@ only through a new, documented run, recorded below under "After the freeze".
     gap 1.11 vs 2.09 st, closer to target than to source 0.94 vs 0.55.
     FACodec has the lower WER (6.9 vs 10.8).
   - FaCT has no Emilia factorization run (pitch swap tests are LS only).
+- **2026-11-29: run B landed** (`*_c35ltts`: same 17.3M decoders on clean
+  Emilia + LibriTTS pooled, 69% / 31% of draws), paired vs `*_clean35`.
+  - Dev (selection): UTMOS +0.021 to +0.055* in all 4 rows; WER tie; SIM
+    +0.002* (la4) / tie (disjref). Selected on dev: `*_c35ltts`.
+  - Test LS: UTMOS +0.12 to +0.19* (la4 full 3.44 → 3.57, disjref full
+    3.60 → 3.75), SIM +0.004 to +0.007*, WER tie.
+  - Test Emilia: UTMOS +0.015 to +0.062*, WER tie, SIM tie.
+  - vs the LibriTTS-only decoders: same LS quality (disjref tie, la4
+    −0.06*) without their Emilia loss (Emilia WER −0.40* / −0.61*, SIM
+    +0.015* / +0.035*).
