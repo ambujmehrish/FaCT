@@ -8,3 +8,76 @@
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_clean35_spk/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_la4_clean35_spk@0250000_discrete_only_dev ===
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.2995140301337103,
+    "std": 0.12389377885569446,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.7478208120899986,
+    "std": 0.061765343925764195,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -31.836112353468188,
+    "std": 10.297569016695986,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.525787314602748,
+    "std": 0.2801445393635726,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 13.29774648214779,
+    "std": 8.929836183995548,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8426264023394151,
+    "std": 0.06160316223911496,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9347873627624775,
+    "std": 0.030918100901406353,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.525787314602748,
+    "std": 0.2801445393635726,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.940861825035026,
+    "std": 0.04649951841570301,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 3.0002861670467724,
+    "std": 0.6849073278765817,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.1392235002446131,
+    "std": 0.5906945936812363,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 3.290155440414508,
+    "std": 4.253263277507038,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_clean35_spk@0250000_discrete_only_dev | 12.5 | 0.28 | 1.300±0.124 | 0.748±0.062 | -31.836±10.298 | 1.526±0.280 | 1.526±0.280 | 13.298±8.930 | 0.843±0.062 | 0.935±0.031 | 0.139±0.591 | 3.000±0.685 | 0.941±0.046 | 1158 |
+
