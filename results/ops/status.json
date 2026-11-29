@@ -263,7 +263,7 @@
  "cluster": {
   "counts": {
    "PENDING": 71,
-   "RUNNING": 15
+   "RUNNING": 12
   },
   "ended_24h": [
    {
@@ -331,6 +331,22 @@
     "state": "COMPLETED"
    },
    {
+    "elapsed": "01:47:35",
+    "end": "2026-11-29T12:35:24",
+    "exit": "0:0",
+    "jobid": "65239345",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "01:46:41",
+    "end": "2026-11-29T12:34:30",
+    "exit": "0:0",
+    "jobid": "65239346",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "00:57:43",
     "end": "2026-11-29T11:45:32",
     "exit": "0:0",
@@ -367,6 +383,14 @@
     "end": "2026-11-29T11:55:40",
     "exit": "0:0",
     "jobid": "65239589",
+    "name": "fact-wavedec",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "08:41:15",
+    "end": "2026-11-29T12:28:13",
+    "exit": "0:0",
+    "jobid": "65239595",
     "name": "fact-wavedec",
     "state": "COMPLETED"
    },
@@ -437,6 +461,16 @@
    {
     "elapsed": "0:00",
     "jobid": "65239590",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65239596",
     "name": "fact-wavedec",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
@@ -1066,16 +1100,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65239596",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65239593",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1105,7 +1129,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:14:04",
+    "elapsed": "9:39:26",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1115,7 +1139,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:14:04",
+    "elapsed": "9:39:26",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1125,7 +1149,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340183",
     "name": "fs_eval",
     "nodes": "1",
@@ -1135,7 +1159,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340185_0",
     "name": "fsparity",
     "nodes": "1",
@@ -1145,7 +1169,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340187_0",
     "name": "rrswap",
     "nodes": "1",
@@ -1155,7 +1179,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340191_0",
     "name": "tvaparity",
     "nodes": "1",
@@ -1165,7 +1189,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340185_1",
     "name": "fsparity",
     "nodes": "1",
@@ -1175,7 +1199,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340187_1",
     "name": "rrswap",
     "nodes": "1",
@@ -1185,7 +1209,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340187_2",
     "name": "rrswap",
     "nodes": "1",
@@ -1195,7 +1219,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "9:10:05",
+    "elapsed": "9:35:27",
     "jobid": "65340191_1",
     "name": "tvaparity",
     "nodes": "1",
@@ -1205,37 +1229,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "8:26:32",
-    "jobid": "65239595",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn1753",
-    "start": "2026-11-29T03:46:58",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "1:25:41",
-    "jobid": "65239345",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0400",
-    "start": "2026-11-29T10:47:49",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "1:25:41",
-    "jobid": "65239346",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn1238",
-    "start": "2026-11-29T10:47:49",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "1:25:41",
+    "elapsed": "1:51:03",
     "jobid": "65239347",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1245,7 +1239,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "1:25:41",
+    "elapsed": "1:51:03",
     "jobid": "65239349",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -11257,28 +11251,28 @@
    "waiting_for": null
   },
   "2026-11-25-mix-emilia-disjref_c35ltts-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T12:38:49",
+   "finished": "2026-11-29T12:38:49",
    "invalid": null,
    "jobid": "65239345",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T13:58:00",
    "waiting_for": null
   },
   "2026-11-25-mix-emilia-disjref_c35ltts-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T12:38:49",
+   "finished": "2026-11-29T12:38:49",
    "invalid": null,
    "jobid": "65239346",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T13:58:00",
@@ -11971,14 +11965,14 @@
    "waiting_for": null
   },
   "2026-11-25-p2-train-wavedec_main_c8_rd05_la4_clean35_spk-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T12:28:41",
+   "finished": "2026-11-29T12:28:41",
    "invalid": null,
    "jobid": "65239595",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -12657,5 +12651,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T12:13:27"
+ "updated": "2026-11-29T12:38:49"
 }
