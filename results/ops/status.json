@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 55,
-   "RUNNING": 5
+   "RUNNING": 4
   },
   "ended_24h": [
    {
@@ -469,6 +469,14 @@
     "end": "2026-11-29T14:12:06",
     "exit": "0:0",
     "jobid": "65239603",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "01:47:14",
+    "end": "2026-11-29T15:23:07",
+    "exit": "0:0",
+    "jobid": "65239605",
     "name": "fact-eval-base",
     "state": "COMPLETED"
    },
@@ -1167,7 +1175,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:18:49",
+    "elapsed": "12:23:58",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1177,7 +1185,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:18:49",
+    "elapsed": "12:23:58",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1187,7 +1195,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "1:42:22",
+    "elapsed": "1:47:31",
     "jobid": "65239604",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1197,17 +1205,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "1:42:22",
-    "jobid": "65239605",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0749",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "1:42:22",
+    "elapsed": "1:47:31",
     "jobid": "65239607",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -11737,14 +11735,14 @@
    "waiting_for": null
   },
   "2026-11-25-p2-emilia-disjref_clean35_spk-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T15:23:23",
+   "finished": "2026-11-29T15:23:23",
    "invalid": null,
    "jobid": "65239605",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -12619,5 +12617,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T15:18:13"
+ "updated": "2026-11-29T15:23:23"
 }
