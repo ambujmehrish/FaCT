@@ -1,0 +1,14 @@
+{
+ "id": "2026-11-29-cancel-mix-noop-parts",
+ "what": "mixed-data decoders reached 250K in part 2 (step_0250000.pt saved, exit 0); parts 3-6 would only exit at once after a node wait; cancelling releases the evals (afterany)",
+ "requests": [
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_la4_c35ltts-p3",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_la4_c35ltts-p4",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_la4_c35ltts-p5",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_la4_c35ltts-p6",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_disjref_c35ltts-p3",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_disjref_c35ltts-p4",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_disjref_c35ltts-p5",
+  "2026-11-25-mix-train-wavedec_main_c8_rd05_disjref_c35ltts-p6"
+ ]
+}
