@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts/step_0250000.pt:view=full:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts@0250000_full_spkother ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.4020275509360605,
+    "std": 0.15264608766124668,
+    "n": 3783
+  },
+  "stoi": {
+    "mean": 0.803975358775023,
+    "std": 0.04824175653719872,
+    "n": 3783
+  },
+  "si_sdr": {
+    "mean": -31.61547521696562,
+    "std": 9.891312080730989,
+    "n": 3783
+  },
+  "mel_l1": {
+    "mean": 1.326604930301397,
+    "std": 0.217746759516676,
+    "n": 3783
+  },
+  "f0_rmse_hz": {
+    "mean": 13.290523195956068,
+    "std": 9.744829033217057,
+    "n": 3783
+  },
+  "voicing_f1": {
+    "mean": 0.843622150206764,
+    "std": 0.06716090463262601,
+    "n": 3783
+  },
+  "energy_corr": {
+    "mean": 0.9617799215142827,
+    "std": 0.018675908324786803,
+    "n": 3783
+  },
+  "mel_l1_band": {
+    "mean": 1.326604930301397,
+    "std": 0.217746759516676,
+    "n": 3783
+  },
+  "spk_sim": {
+    "mean": 0.9508843989936946,
+    "std": 0.03660018887994717,
+    "n": 3783
+  },
+  "utmos": {
+    "mean": 3.176886597229254,
+    "std": 0.6137376456176862,
+    "n": 3783
+  },
+  "wer": {
+    "mean": 0.11826984257644102,
+    "std": 0.5652729745669113,
+    "n": 3783
+  },
+  "wer_errors": {
+    "mean": 2.7266719534760773,
+    "std": 4.448649024031356,
+    "n": 3783
+  },
+  "wer_words": {
+    "mean": 27.60586835844568,
+    "std": 16.33800191460315,
+    "n": 3783
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_c35ltts@0250000_full_spkother | 12.5 | 0.42 | 1.402±0.153 | 0.804±0.048 | -31.615±9.891 | 1.327±0.218 | 1.327±0.218 | 13.291±9.745 | 0.844±0.067 | 0.962±0.019 | 0.118±0.565 | 3.177±0.614 | 0.951±0.037 | 3783 |
+
