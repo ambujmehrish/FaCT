@@ -1,0 +1,21 @@
+[provenance] job=65336225 host=lrdn0486.leonardo.local start=2026-11-29T01:59:31Z
+[provenance] git_commit=cf7e905c68939f4d151048fb0e1c0a8a709fe912 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=main25_c4_rd05 resume=none --ablation-of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt --allow-change encoder.frame_stack --allow-change bottleneck.residual_capacity --allow-change train.grad_accum EXTRA=--same-global-batch --set train.grad_accum=2 --set encoder.frame_stack=2 --set bottleneck.residual_capacity=4
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+Token rate: 25.00 Hz | params: {'encoder': 117480192, 'bottleneck': 40729, 'ctc_head': 13261314, 'decoder': 230153316, 'speaker': 733440, 'total': 362491140}
+[stage a] step 50/400000 lr=3.00e-06 recon=1.9601 ctc=10.7483 ctc_infeasible=0.0000 kl=0.0000 f0=4.1307 energy=0.9510 leak_c2f=4.1592 leak_p2t=16.6728 loss=49.7026 (68.8s)
+[stage a] step 100/400000 lr=6.00e-06 recon=2.0174 ctc=5.7017 ctc_infeasible=0.0000 kl=0.0000 f0=4.1042 energy=0.8670 leak_c2f=4.1305 leak_p2t=13.1810 loss=32.7493 (112.4s)
+[stage a] step 150/400000 lr=9.00e-06 recon=1.5764 ctc=5.6120 ctc_infeasible=0.0000 kl=0.0000 f0=4.0651 energy=0.6302 leak_c2f=4.1058 leak_p2t=14.8671 loss=32.5941 (156.9s)
+[stage a] step 200/400000 lr=1.20e-05 recon=1.4596 ctc=4.9161 ctc_infeasible=0.0000 kl=0.0000 f0=4.1339 energy=0.3334 leak_c2f=4.0496 leak_p2t=16.1829 loss=30.7914 (201.8s)
