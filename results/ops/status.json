@@ -249,9 +249,25 @@
  "cluster": {
   "counts": {
    "PENDING": 91,
-   "RUNNING": 14
+   "RUNNING": 12
   },
   "ended_24h": [
+   {
+    "elapsed": "05:37:21",
+    "end": "2026-11-29T09:30:31",
+    "exit": "0:0",
+    "jobid": "65239328",
+    "name": "fact-wavedec",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "05:37:44",
+    "end": "2026-11-29T09:32:35",
+    "exit": "0:0",
+    "jobid": "65239336",
+    "name": "fact-wavedec",
+    "state": "COMPLETED"
+   },
    {
     "elapsed": "1-00:03:12",
     "end": "2026-11-29T08:46:40",
@@ -310,6 +326,26 @@
     "elapsed": "0:00",
     "jobid": "65477068_[0-1]",
     "name": "bbauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65239329",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65239337",
+    "name": "fact-wavedec",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
@@ -1138,16 +1174,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65239337",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65239333",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1177,17 +1203,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "0:00",
-    "jobid": "65239329",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "6:10:30",
+    "elapsed": "7:11:22",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1197,7 +1213,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:10:30",
+    "elapsed": "7:11:22",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1207,7 +1223,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340183",
     "name": "fs_eval",
     "nodes": "1",
@@ -1217,7 +1233,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340185_0",
     "name": "fsparity",
     "nodes": "1",
@@ -1227,7 +1243,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340187_0",
     "name": "rrswap",
     "nodes": "1",
@@ -1237,7 +1253,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340191_0",
     "name": "tvaparity",
     "nodes": "1",
@@ -1247,7 +1263,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340185_1",
     "name": "fsparity",
     "nodes": "1",
@@ -1257,7 +1273,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340187_1",
     "name": "rrswap",
     "nodes": "1",
@@ -1267,7 +1283,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340187_2",
     "name": "rrswap",
     "nodes": "1",
@@ -1277,7 +1293,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "6:06:31",
+    "elapsed": "7:07:23",
     "jobid": "65340191_1",
     "name": "tvaparity",
     "nodes": "1",
@@ -1287,7 +1303,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "5:22:58",
+    "elapsed": "6:23:50",
     "jobid": "65239595",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1297,27 +1313,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "5:16:46",
-    "jobid": "65239328",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2838",
-    "start": "2026-11-29T03:53:10",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "5:15:05",
-    "jobid": "65239336",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3177",
-    "start": "2026-11-29T03:54:51",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "5:15:05",
+    "elapsed": "6:15:57",
     "jobid": "65239589",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -11455,14 +11451,14 @@
    "waiting_for": null
   },
   "2026-11-25-mix-train-wavedec_main_c8_rd05_disjref_c35ltts-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T09:35:23",
+   "finished": "2026-11-29T09:35:23",
    "invalid": null,
    "jobid": "65239328",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T13:58:00",
@@ -11539,14 +11535,14 @@
    "waiting_for": null
   },
   "2026-11-25-mix-train-wavedec_main_c8_rd05_la4_c35ltts-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T09:35:23",
+   "finished": "2026-11-29T09:35:23",
    "invalid": null,
    "jobid": "65239336",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T13:58:00",
@@ -12729,5 +12725,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T09:09:53"
+ "updated": "2026-11-29T10:10:47"
 }
