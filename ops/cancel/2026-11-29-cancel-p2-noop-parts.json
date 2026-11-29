@@ -1,0 +1,14 @@
+{
+ "id": "2026-11-29-cancel-p2-noop-parts",
+ "what": "speaker-loss decoders reached 250K in part 2 (exit 0, final validation logged); parts 3-6 would only exit at once after a node wait; cancelling releases the evals (afterany)",
+ "requests": [
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_la4_clean35_spk-p3",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_la4_clean35_spk-p4",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_la4_clean35_spk-p5",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_la4_clean35_spk-p6",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_disjref_clean35_spk-p3",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_disjref_clean35_spk-p4",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_disjref_clean35_spk-p5",
+  "2026-11-25-p2-train-wavedec_main_c8_rd05_disjref_clean35_spk-p6"
+ ]
+}
