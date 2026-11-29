@@ -9,3 +9,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_clean35_spk/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_disjref_clean35_spk@0250000_discrete_only_spkother ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.3385533197235515,
+    "std": 0.13109286892981759,
+    "n": 2620
+  },
+  "stoi": {
+    "mean": 0.7617681159970378,
+    "std": 0.04665703593920215,
+    "n": 2620
+  },
+  "si_sdr": {
+    "mean": -31.113756021652513,
+    "std": 10.683252978517794,
+    "n": 2620
+  },
+  "mel_l1": {
+    "mean": 1.2357196578770193,
+    "std": 0.13447119315168757,
+    "n": 2620
+  },
+  "f0_rmse_hz": {
+    "mean": 14.523899625887035,
+    "std": 13.783568070392628,
+    "n": 2619
+  },
+  "voicing_f1": {
+    "mean": 0.812206870656838,
+    "std": 0.14596987357876368,
+    "n": 2620
+  },
+  "energy_corr": {
+    "mean": 0.9450641822951441,
+    "std": 0.023404376886745057,
+    "n": 2620
+  },
+  "mel_l1_band": {
+    "mean": 1.3284895075869014,
+    "std": 0.14667796521662424,
+    "n": 2620
+  },
+  "spk_sim": {
+    "mean": 0.9192068919084454,
+    "std": 0.04996425083445073,
+    "n": 2620
+  },
+  "utmos": {
+    "mean": 3.686069289464077,
+    "std": 0.4918767734096148,
+    "n": 2620
+  },
+  "wer": {
+    "mean": 0.05268248130443145,
+    "std": 0.09824262524679118,
+    "n": 2620
+  },
+  "wer_errors": {
+    "mean": 0.8973282442748092,
+    "std": 1.5056358877918796,
+    "n": 2620
+  },
+  "wer_words": {
+    "mean": 20.239312977099235,
+    "std": 13.752098393155222,
+    "n": 2620
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_disjref_clean35_spk@0250000_discrete_only_spkother | 12.5 | 0.28 | 1.339±0.131 | 0.762±0.047 | -31.114±10.683 | 1.236±0.134 | 1.328±0.147 | 14.524±13.784 | 0.812±0.146 | 0.945±0.023 | 0.053±0.098 | 3.686±0.492 | 0.919±0.050 | 2620 |
+

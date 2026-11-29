@@ -9,3 +9,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_clean35_spk/step_0250000.pt:view=full:spk_ref=other:label=factwave_main_c8_rd05_disjref_clean35_spk@0250000_full_spkother ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.4400765577345405,
+    "std": 0.16652452485216773,
+    "n": 2620
+  },
+  "stoi": {
+    "mean": 0.8098155174820802,
+    "std": 0.03947035623447597,
+    "n": 2620
+  },
+  "si_sdr": {
+    "mean": -30.693482381150922,
+    "std": 10.412389723820958,
+    "n": 2620
+  },
+  "mel_l1": {
+    "mean": 1.091086217226418,
+    "std": 0.11412755438584207,
+    "n": 2620
+  },
+  "f0_rmse_hz": {
+    "mean": 14.587793783333229,
+    "std": 15.497823199960994,
+    "n": 2618
+  },
+  "voicing_f1": {
+    "mean": 0.8135169636076599,
+    "std": 0.14654158968160522,
+    "n": 2620
+  },
+  "energy_corr": {
+    "mean": 0.9694663842898289,
+    "std": 0.012234084503587333,
+    "n": 2620
+  },
+  "mel_l1_band": {
+    "mean": 1.1694634489658224,
+    "std": 0.12332006932752267,
+    "n": 2620
+  },
+  "spk_sim": {
+    "mean": 0.9298665945994035,
+    "std": 0.04411386737735767,
+    "n": 2620
+  },
+  "utmos": {
+    "mean": 3.73720334313298,
+    "std": 0.4676597859792036,
+    "n": 2620
+  },
+  "wer": {
+    "mean": 0.04506850481323901,
+    "std": 0.09208377119544163,
+    "n": 2620
+  },
+  "wer_errors": {
+    "mean": 0.750381679389313,
+    "std": 1.4766308901071228,
+    "n": 2620
+  },
+  "wer_words": {
+    "mean": 20.239312977099235,
+    "std": 13.752098393155222,
+    "n": 2620
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_disjref_clean35_spk@0250000_full_spkother | 12.5 | 0.42 | 1.440±0.167 | 0.810±0.039 | -30.693±10.412 | 1.091±0.114 | 1.169±0.123 | 14.588±15.498 | 0.814±0.147 | 0.969±0.012 | 0.045±0.092 | 3.737±0.468 | 0.930±0.044 | 2620 |
+

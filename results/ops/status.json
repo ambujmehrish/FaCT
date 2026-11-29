@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 55,
-   "RUNNING": 8
+   "RUNNING": 5
   },
   "ended_24h": [
    {
@@ -479,6 +479,30 @@
     "jobid": "65239606",
     "name": "fact-eval-base",
     "state": "FAILED"
+   },
+   {
+    "elapsed": "00:59:18",
+    "end": "2026-11-29T14:35:11",
+    "exit": "0:0",
+    "jobid": "65239608",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:59:08",
+    "end": "2026-11-29T14:35:01",
+    "exit": "0:0",
+    "jobid": "65239609",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:57:00",
+    "end": "2026-11-29T14:32:53",
+    "exit": "0:0",
+    "jobid": "65239610",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
    },
    {
     "elapsed": "00:54:56",
@@ -1143,7 +1167,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:32:17",
+    "elapsed": "11:37:34",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1153,7 +1177,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:32:17",
+    "elapsed": "11:37:34",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1163,7 +1187,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "55:50",
+    "elapsed": "1:01:07",
     "jobid": "65239604",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1173,7 +1197,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "55:50",
+    "elapsed": "1:01:07",
     "jobid": "65239605",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1183,41 +1207,11 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "55:50",
+    "elapsed": "1:01:07",
     "jobid": "65239607",
     "name": "fact-eval-base",
     "nodes": "1",
     "reason_or_nodelist": "lrdn2273",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "55:50",
-    "jobid": "65239608",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2470",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "55:50",
-    "jobid": "65239609",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2781",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "55:50",
-    "jobid": "65239610",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2930",
     "start": "2026-11-29T13:35:53",
     "state": "RUNNING",
     "time_limit": "12:00:00"
@@ -11785,42 +11779,42 @@
    "waiting_for": null
   },
   "2026-11-25-p2-ls-disjref_clean35_spk-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T14:36:52",
+   "finished": "2026-11-29T14:36:52",
    "invalid": null,
    "jobid": "65239608",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
    "waiting_for": null
   },
   "2026-11-25-p2-ls-disjref_clean35_spk-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T14:36:52",
+   "finished": "2026-11-29T14:36:52",
    "invalid": null,
    "jobid": "65239609",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
    "waiting_for": null
   },
   "2026-11-25-p2-ls-la4_clean35_spk-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T14:36:52",
+   "finished": "2026-11-29T14:36:52",
    "invalid": null,
    "jobid": "65239610",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -12625,5 +12619,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T14:31:41"
+ "updated": "2026-11-29T14:36:52"
 }
