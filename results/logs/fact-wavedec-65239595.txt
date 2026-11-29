@@ -1,0 +1,34 @@
+[provenance] job=65239595 host=lrdn1753.leonardo.local start=2026-11-29T02:47:03Z
+[provenance] git_commit=2cceba6a269893193550fee6620a5c211969d69a dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main_c8_rd05_la4_clean35_spk fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt resume=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_clean35_spk/step_0182500.pt EXTRA=--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+resumed from /leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_clean35_spk/step_0182500.pt at step 182500
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 17.3M; 4 rank(s) x batch 16 x 60960 samples; speaker loss ecapa x 1.0
+[stage D] step 182600/250000 lr=8.51e-05 d=0.8327 adv=2.6901 fm=0.8739 mel=1.1102 spk=0.3134 (73s)
+[stage D] step 182700/250000 lr=8.48e-05 d=1.0212 adv=2.6387 fm=0.8169 mel=1.1118 spk=0.2696 (119s)
+[stage D] step 182800/250000 lr=8.46e-05 d=0.8353 adv=2.6638 fm=0.8494 mel=1.1140 spk=0.2680 (165s)
+[stage D] step 182900/250000 lr=8.44e-05 d=0.9126 adv=2.6487 fm=0.7735 mel=1.0936 spk=0.2933 (210s)
+[stage D] step 183000/250000 lr=8.41e-05 d=1.0188 adv=2.6715 fm=0.7368 mel=1.0575 spk=0.2853 (256s)
+[stage D] step 183100/250000 lr=8.39e-05 d=0.8647 adv=2.6759 fm=0.8149 mel=1.0863 spk=0.2690 (302s)
+[stage D] step 183200/250000 lr=8.37e-05 d=0.8499 adv=2.8092 fm=0.8185 mel=1.0617 spk=0.2935 (347s)
+[stage D] step 183300/250000 lr=8.34e-05 d=0.8958 adv=2.7672 fm=0.8018 mel=1.0818 spk=0.3004 (393s)
+[stage D] step 183400/250000 lr=8.32e-05 d=0.8734 adv=2.4927 fm=0.7682 mel=1.0918 spk=0.2713 (439s)
+[stage D] step 183500/250000 lr=8.30e-05 d=0.7755 adv=2.8897 fm=0.8575 mel=1.1208 spk=0.3005 (484s)
+[stage D] step 183600/250000 lr=8.27e-05 d=0.9261 adv=2.5142 fm=0.7474 mel=1.0634 spk=0.2745 (530s)
+[stage D] step 183700/250000 lr=8.25e-05 d=0.9285 adv=2.4619 fm=0.7489 mel=1.0390 spk=0.2811 (576s)
+[stage D] step 183800/250000 lr=8.23e-05 d=0.9080 adv=2.6808 fm=0.7721 mel=1.0698 spk=0.3175 (621s)
+[stage D] step 183900/250000 lr=8.20e-05 d=0.9031 adv=2.6787 fm=0.8036 mel=1.1003 spk=0.2576 (667s)
+[stage D] step 184000/250000 lr=8.18e-05 d=0.8875 adv=2.6849 fm=0.7571 mel=1.0453 spk=0.2765 (713s)
+[stage D] step 184100/250000 lr=8.16e-05 d=0.9132 adv=2.6686 fm=0.8312 mel=1.0099 spk=0.2327 (759s)
+[stage D] step 184200/250000 lr=8.13e-05 d=0.9343 adv=2.6958 fm=0.7429 mel=1.0552 spk=0.2886 (804s)
+[stage D] step 184300/250000 lr=8.11e-05 d=0.8784 adv=2.8891 fm=0.7797 mel=1.0525 spk=0.2789 (850s)
+[stage D] step 184400/250000 lr=8.09e-05 d=0.8861 adv=2.7128 fm=0.7637 mel=1.0556 spk=0.3065 (896s)
+[stage D] step 184500/250000 lr=8.06e-05 d=0.8959 adv=2.5717 fm=0.7645 mel=1.0648 spk=0.2536 (941s)

@@ -1,0 +1,24 @@
+[provenance] job=65239589 host=lrdn3207.leonardo.local start=2026-11-29T02:54:54Z
+[provenance] git_commit=2cceba6a269893193550fee6620a5c211969d69a dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main_c8_rd05_disjref_clean35_spk fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05_disjref/step_0400000.pt resume=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_clean35_spk/step_0187500.pt EXTRA=--set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+resumed from /leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_clean35_spk/step_0187500.pt at step 187500
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05_disjref/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 17.3M; 4 rank(s) x batch 16 x 60960 samples; speaker loss ecapa x 1.0
+[stage D] step 187600/250000 lr=7.36e-05 d=0.8794 adv=2.6573 fm=0.8125 mel=1.1557 spk=0.3548 (71s)
+[stage D] step 187700/250000 lr=7.33e-05 d=0.8478 adv=2.7087 fm=0.8498 mel=1.1236 spk=0.3849 (116s)
+[stage D] step 187800/250000 lr=7.31e-05 d=0.8072 adv=2.6314 fm=0.8981 mel=1.1406 spk=0.3597 (162s)
+[stage D] step 187900/250000 lr=7.29e-05 d=0.8694 adv=2.7719 fm=0.8149 mel=1.1361 spk=0.3844 (208s)
+[stage D] step 188000/250000 lr=7.27e-05 d=0.7671 adv=2.7983 fm=0.8855 mel=1.1452 spk=0.3850 (254s)
+[stage D] step 188100/250000 lr=7.24e-05 d=0.8735 adv=2.6224 fm=0.8520 mel=1.1436 spk=0.3789 (299s)
+[stage D] step 188200/250000 lr=7.22e-05 d=0.8937 adv=2.6520 fm=0.8578 mel=1.0877 spk=0.4135 (345s)
+[stage D] step 188300/250000 lr=7.20e-05 d=0.8964 adv=2.7146 fm=0.8044 mel=1.0997 spk=0.3490 (391s)
+[stage D] step 188400/250000 lr=7.18e-05 d=0.9042 adv=2.7189 fm=0.8023 mel=1.0382 spk=0.3551 (436s)
+[stage D] step 188500/250000 lr=7.16e-05 d=0.8450 adv=2.8001 fm=0.8060 mel=1.0738 spk=0.3153 (482s)

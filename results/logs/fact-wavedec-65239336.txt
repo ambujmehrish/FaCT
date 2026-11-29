@@ -1,0 +1,19 @@
+[provenance] job=65239336 host=lrdn3177.leonardo.local start=2026-11-29T02:54:54Z
+[provenance] git_commit=2cceba6a269893193550fee6620a5c211969d69a dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main_c8_rd05_la4_c35ltts fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt resume=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts/step_0202500.pt EXTRA=--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16
+resumed from /leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts/step_0202500.pt at step 202500
+training manifests (share of draws): /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv 69.2%, /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv 30.8%
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 17.3M; 4 rank(s) x batch 16 x 60960 samples
+[stage D] step 202600/250000 lr=4.34e-05 d=0.8029 adv=2.8072 fm=0.9238 mel=1.1259 (68s)
+[stage D] step 202700/250000 lr=4.32e-05 d=0.8285 adv=2.8397 fm=0.8328 mel=1.0504 (110s)
+[stage D] step 202800/250000 lr=4.30e-05 d=0.8713 adv=2.8213 fm=0.8005 mel=1.0778 (152s)
+[stage D] step 202900/250000 lr=4.29e-05 d=0.8579 adv=2.6585 fm=0.8722 mel=1.0900 (194s)
+[stage D] step 203000/250000 lr=4.27e-05 d=0.8562 adv=2.7527 fm=0.8275 mel=1.1122 (236s)
+[stage D] step 203100/250000 lr=4.25e-05 d=0.8722 adv=2.5909 fm=0.7876 mel=1.0702 (278s)
+[stage D] step 203200/250000 lr=4.23e-05 d=0.9100 adv=2.6947 fm=0.7692 mel=1.0800 (320s)
+[stage D] step 203300/250000 lr=4.22e-05 d=0.7969 adv=2.8294 fm=0.9380 mel=1.0883 (362s)
+[stage D] step 203400/250000 lr=4.20e-05 d=0.8939 adv=2.9157 fm=0.9310 mel=1.1240 (405s)
+[stage D] step 203500/250000 lr=4.18e-05 d=0.8518 adv=2.7415 fm=0.7758 mel=1.1128 (447s)
+[stage D] step 203600/250000 lr=4.16e-05 d=0.8117 adv=2.7337 fm=0.8457 mel=1.1053 (489s)
+[stage D] step 203700/250000 lr=4.15e-05 d=0.8500 adv=2.6823 fm=0.8415 mel=1.1179 (531s)
