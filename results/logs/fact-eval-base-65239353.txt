@@ -9,3 +9,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts/step_0250000.pt:view=full:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts@0250000_full_spkother ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.4309837236659217,
+    "std": 0.1619819140803554,
+    "n": 2620
+  },
+  "stoi": {
+    "mean": 0.8082402568483765,
+    "std": 0.039351460634696724,
+    "n": 2620
+  },
+  "si_sdr": {
+    "mean": -30.488580063463168,
+    "std": 10.71946950710617,
+    "n": 2620
+  },
+  "mel_l1": {
+    "mean": 1.0696982471428755,
+    "std": 0.1391046788114406,
+    "n": 2620
+  },
+  "f0_rmse_hz": {
+    "mean": 13.917215983269259,
+    "std": 12.671052376889875,
+    "n": 2620
+  },
+  "voicing_f1": {
+    "mean": 0.8285417940010845,
+    "std": 0.10462291450912273,
+    "n": 2620
+  },
+  "energy_corr": {
+    "mean": 0.9665183221110861,
+    "std": 0.014286161890036701,
+    "n": 2620
+  },
+  "mel_l1_band": {
+    "mean": 1.1487226679352402,
+    "std": 0.1528450771611254,
+    "n": 2620
+  },
+  "spk_sim": {
+    "mean": 0.9376196191511081,
+    "std": 0.04180714816477857,
+    "n": 2620
+  },
+  "utmos": {
+    "mean": 3.5648824325044646,
+    "std": 0.5007931365535347,
+    "n": 2620
+  },
+  "wer": {
+    "mean": 0.0451988640137713,
+    "std": 0.09146952038025336,
+    "n": 2620
+  },
+  "wer_errors": {
+    "mean": 0.7820610687022901,
+    "std": 1.7912591918686194,
+    "n": 2620
+  },
+  "wer_words": {
+    "mean": 20.239312977099235,
+    "std": 13.752098393155222,
+    "n": 2620
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_c35ltts@0250000_full_spkother | 12.5 | 0.42 | 1.431±0.162 | 0.808±0.039 | -30.489±10.719 | 1.070±0.139 | 1.149±0.153 | 13.917±12.671 | 0.829±0.105 | 0.967±0.014 | 0.045±0.091 | 3.565±0.501 | 0.938±0.042 | 2620 |
+
