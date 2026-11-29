@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 55,
-   "RUNNING": 9
+   "RUNNING": 8
   },
   "ended_24h": [
    {
@@ -481,6 +481,14 @@
     "state": "FAILED"
    },
    {
+    "elapsed": "00:54:56",
+    "end": "2026-11-29T14:30:49",
+    "exit": "0:0",
+    "jobid": "65239611",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "1-00:03:12",
     "end": "2026-11-29T08:46:40",
     "exit": "0:0",
@@ -606,6 +614,26 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "65499176_[0-1]",
+    "name": "tvaparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65499175_[0]",
+    "name": "hgauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "65499173_[0-2]",
     "name": "rrswap",
     "nodes": "1",
@@ -638,26 +666,6 @@
     "elapsed": "0:00",
     "jobid": "65499170_[0-1]",
     "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499176_[0-1]",
-    "name": "tvaparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499175_[0]",
-    "name": "hgauth",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
@@ -1135,7 +1143,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:16:39",
+    "elapsed": "11:32:17",
     "jobid": "65336225",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1145,7 +1153,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:16:39",
+    "elapsed": "11:32:17",
     "jobid": "65336250",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1155,7 +1163,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239604",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1165,7 +1173,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239605",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1175,7 +1183,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239607",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1185,7 +1193,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239608",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1195,7 +1203,7 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239609",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -1205,21 +1213,11 @@
     "time_limit": "12:00:00"
    },
    {
-    "elapsed": "40:12",
+    "elapsed": "55:50",
     "jobid": "65239610",
     "name": "fact-eval-base",
     "nodes": "1",
     "reason_or_nodelist": "lrdn2930",
-    "start": "2026-11-29T13:35:53",
-    "state": "RUNNING",
-    "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "40:12",
-    "jobid": "65239611",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3087",
     "start": "2026-11-29T13:35:53",
     "state": "RUNNING",
     "time_limit": "12:00:00"
@@ -11829,14 +11827,14 @@
    "waiting_for": null
   },
   "2026-11-25-p2-ls-la4_clean35_spk-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-29T14:31:41",
+   "finished": "2026-11-29T14:31:41",
    "invalid": null,
    "jobid": "65239611",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T14:03:29",
@@ -12627,5 +12625,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-29T14:15:56"
+ "updated": "2026-11-29T14:31:41"
 }
