@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_c35ltts/step_0250000.pt:view=full:spk_ref=other:label=factwave_main_c8_rd05_disjref_c35ltts@0250000_full_dev ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.4369536888414096,
+    "std": 0.1688952170593997,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.8081113253615254,
+    "std": 0.048174369908279176,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -31.79839280808734,
+    "std": 10.184287298943214,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.2564167197607137,
+    "std": 0.20728561577483878,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 12.490108580683811,
+    "std": 8.218100696875577,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8468485966939635,
+    "std": 0.06099576463085476,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9724600371198538,
+    "std": 0.01247096219186374,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.2564167197607137,
+    "std": 0.20728561577483878,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.9438818340577404,
+    "std": 0.04365198768508814,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 3.326838360034534,
+    "std": 0.6295816136606953,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.14071087015398068,
+    "std": 0.9146924170175522,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 2.8186528497409324,
+    "std": 3.939516498309645,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_disjref_c35ltts@0250000_full_dev | 12.5 | 0.42 | 1.437±0.169 | 0.808±0.048 | -31.798±10.184 | 1.256±0.207 | 1.256±0.207 | 12.490±8.218 | 0.847±0.061 | 0.972±0.012 | 0.141±0.915 | 3.327±0.630 | 0.944±0.044 | 1158 |
+

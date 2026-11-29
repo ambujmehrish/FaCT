@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts@0250000_discrete_only_dev ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.2961171550454254,
+    "std": 0.11742446551553468,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.7466328366894959,
+    "std": 0.060909935154309695,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -31.820395287660325,
+    "std": 9.479628581277277,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.512019950439687,
+    "std": 0.2660320964783929,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 13.459134680289345,
+    "std": 9.50820793166178,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8453406713337726,
+    "std": 0.05951326887625412,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9336754157753189,
+    "std": 0.031497833081588524,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.512019950439687,
+    "std": 0.2660320964783929,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.9391103417762203,
+    "std": 0.046325374046269095,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 3.008684315726753,
+    "std": 0.6454341678763726,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.129199738623633,
+    "std": 0.21882160611449206,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 3.4533678756476682,
+    "std": 5.098594566185121,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_c35ltts@0250000_discrete_only_dev | 12.5 | 0.28 | 1.296±0.117 | 0.747±0.061 | -31.820±9.480 | 1.512±0.266 | 1.512±0.266 | 13.459±9.508 | 0.845±0.060 | 0.934±0.031 | 0.129±0.219 | 3.009±0.645 | 0.939±0.046 | 1158 |
+

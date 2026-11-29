@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_disjref_c35ltts/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_disjref_c35ltts@0250000_discrete_only_dev ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.3384710169414988,
+    "std": 0.14098813227908838,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.7626073386094573,
+    "std": 0.05921220397621206,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -31.78377036521266,
+    "std": 9.787763987551935,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.421593878141545,
+    "std": 0.24446064469598103,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 12.439663589426232,
+    "std": 7.8413542717742875,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8455384864561727,
+    "std": 0.061663835507513254,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9489680823060926,
+    "std": 0.024874171890369084,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.421593878141545,
+    "std": 0.24446064469598103,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.930609331435696,
+    "std": 0.054694720493048375,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 3.294941585607479,
+    "std": 0.6366058305732718,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.15151919392045266,
+    "std": 0.9022749839475299,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 3.273747841105354,
+    "std": 4.361891606736716,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_disjref_c35ltts@0250000_discrete_only_dev | 12.5 | 0.28 | 1.338±0.141 | 0.763±0.059 | -31.784±9.788 | 1.422±0.244 | 1.422±0.244 | 12.440±7.841 | 0.846±0.062 | 0.949±0.025 | 0.152±0.902 | 3.295±0.637 | 0.931±0.055 | 1158 |
+
