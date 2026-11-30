@@ -1,0 +1,17 @@
+[provenance] job=65594177 host=lrdn0892.leonardo.local start=2026-11-30T20:15:56Z
+[provenance] git_commit=85a2d00b0a91b4c0feb3cf9884be259bcb0a5f9e dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main_c8_rd05_la4_c35ltts_spk fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt resume=none EXTRA=--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/speechbrain/utils/autocast.py:188: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  wrapped_fwd = torch.cuda.amp.custom_fwd(fwd, cast_inputs=cast_inputs)
+training manifests (share of draws): /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv 69.2%, /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv 30.8%
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 17.3M; 4 rank(s) x batch 16 x 60960 samples; speaker loss ecapa x 1.0
+[stage D] peak GPU memory (rank 0): 22.6 GiB
+[stage D] step 100/250000 lr=5.00e-05 d=1.3374 adv=1.9049 fm=0.2315 mel=2.8944 spk=0.9712 (72s)
+[stage D] step 200/250000 lr=1.00e-04 d=1.1747 adv=1.8802 fm=0.6295 mel=2.1800 spk=1.0001 (117s)
