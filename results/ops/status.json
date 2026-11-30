@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 54,
-   "RUNNING": 3
+   "RUNNING": 1
   },
   "ended_24h": [
    {
@@ -545,6 +545,22 @@
     "state": "TIMEOUT"
    },
    {
+    "elapsed": "1-00:03:08",
+    "end": "2026-11-30T03:02:34",
+    "exit": "0:0",
+    "jobid": "65336225",
+    "name": "fact-stage-a",
+    "state": "TIMEOUT"
+   },
+   {
+    "elapsed": "1-00:03:08",
+    "end": "2026-11-30T03:02:34",
+    "exit": "0:0",
+    "jobid": "65336250",
+    "name": "fact-stage-a",
+    "state": "TIMEOUT"
+   },
+   {
     "elapsed": "10:52:35",
     "end": "2026-11-29T13:56:00",
     "exit": "0:0",
@@ -593,14 +609,6 @@
     "state": "CANCELLED"
    },
    {
-    "elapsed": "00:00:05",
-    "end": "2026-11-29T03:03:30",
-    "exit": "2:0",
-    "jobid": "65340189_0",
-    "name": "hgauth",
-    "state": "FAILED"
-   },
-   {
     "elapsed": "10:52:35",
     "end": "2026-11-29T13:56:00",
     "exit": "0:0",
@@ -636,31 +644,11 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "65499175_[0]",
-    "name": "hgauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T06:05:13",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65499176_[0-1]",
     "name": "tvaparity",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T06:05:13",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499171",
-    "name": "fs_eval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:52:38",
+    "start": "2026-11-30T04:23:30",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -670,7 +658,17 @@
     "name": "fsparity",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:52:38",
+    "start": "2026-11-30T04:01:36",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65499171",
+    "name": "fs_eval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-11-30T04:01:32",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -680,7 +678,17 @@
     "name": "rrswap",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:46:28",
+    "start": "2026-11-30T03:56:51",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65499175_[0]",
+    "name": "hgauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-11-30T03:56:51",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -690,7 +698,27 @@
     "name": "bbauth",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:33:31",
+    "start": "2026-11-30T03:52:38",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65336251",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65336229",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -936,16 +964,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65336251",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65336249",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -987,16 +1005,6 @@
    {
     "elapsed": "0:00",
     "jobid": "65336230",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
@@ -1165,27 +1173,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "23:37:48",
-    "jobid": "65336225",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0486",
-    "start": "2026-11-29T02:59:26",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "23:37:48",
-    "jobid": "65336250",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0504",
-    "start": "2026-11-29T02:59:26",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "6:26:06",
+    "elapsed": "7:26:42",
     "jobid": "65246938",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -12373,14 +12361,14 @@
    "waiting_for": null
   },
   "2026-11-27-hz25r2-train-main25_c4_rd05-p1": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-30T03:02:33",
+   "finished": "2026-11-30T03:02:33",
    "invalid": null,
    "jobid": "65336225",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-11-27T08:09:09",
@@ -12471,14 +12459,14 @@
    "waiting_for": null
   },
   "2026-11-27-hz50r2-train-main50_c2_rd05-p1": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-30T03:02:33",
+   "finished": "2026-11-30T03:02:33",
    "invalid": null,
    "jobid": "65336250",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-11-27T08:09:09",
@@ -12597,5 +12585,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T02:37:06"
+ "updated": "2026-11-30T03:37:49"
 }
