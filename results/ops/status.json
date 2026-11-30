@@ -276,8 +276,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 66,
-   "RUNNING": 8
+   "PENDING": 67,
+   "RUNNING": 5
   },
   "ended_24h": [
    {
@@ -543,9 +543,63 @@
     "jobid": "65642510_0",
     "name": "audit_vreads",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:24:53",
+    "end": "2026-11-30T18:23:46",
+    "exit": "0:0",
+    "jobid": "65643514_0",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:23:53",
+    "end": "2026-11-30T18:25:26",
+    "exit": "0:0",
+    "jobid": "65643514_1",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:25:51",
+    "end": "2026-11-30T18:32:04",
+    "exit": "0:0",
+    "jobid": "65643514_2",
+    "name": "rrswap",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "65591528_[0]",
+    "name": "hgauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65594177",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65594172",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
    {
     "elapsed": "0:00",
     "jobid": "65643501_[0-1]",
@@ -558,10 +612,20 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "65648420_[0-4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "65643516_[0-2]",
     "name": "rrswap",
     "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
+    "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1:30:00"
@@ -615,36 +679,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65591528_[0]",
-    "name": "hgauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65594172",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65594177",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1207,7 +1241,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "1:41:01",
+    "elapsed": "2:44:50",
     "jobid": "65619011_0",
     "name": "bbauth",
     "nodes": "1",
@@ -1217,7 +1251,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "1:41:01",
+    "elapsed": "2:44:50",
     "jobid": "65619011_1",
     "name": "bbauth",
     "nodes": "1",
@@ -1227,37 +1261,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "9:23",
-    "jobid": "65643514_1",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3205",
-    "start": "2026-11-30T18:01:33",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "12:03",
-    "jobid": "65643514_0",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2412",
-    "start": "2026-11-30T17:58:53",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "4:43",
-    "jobid": "65643514_2",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3153",
-    "start": "2026-11-30T18:06:13",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "21:59:48",
+    "elapsed": "23:03:37",
     "jobid": "65246938",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1267,7 +1271,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:24:56",
+    "elapsed": "12:28:45",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1277,7 +1281,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:24:56",
+    "elapsed": "12:28:45",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -12996,5 +13000,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T18:10:42"
+ "updated": "2026-11-30T19:14:33"
 }
