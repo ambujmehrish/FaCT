@@ -197,6 +197,13 @@ reference checkpoint's raw config with the current schema, and
 chains resubmitted as `2026-11-27-hz25r2-*` / `-hz50r2-*`, old later parts
 cancelled. The LibriTTS tokenizer job was still pending and uses the fixed code.
 
+**Combined decoder (queued 2026-11-30, user go-ahead):**
+`wavedec_main_c8_rd05_{la4,disjref}_c35ltts_spk` = run B's data (clean Emilia +
+LibriTTS) + phase 2's speaker loss; same 17.3M generator. 3 parts per chain
+(about 33 h of training; leftover parts cancelled once 250K is reached), then
+4 dev + 8 test evals. Decision on dev against `*_c35ltts` and `*_clean35_spk`.
+If it wins, it is the decoder recipe for the 25 Hz, 50 Hz and LibriTTS encoders.
+
 ## Restart point: Leonardo maintenance 23–26 Nov 2026
 
 Booster is down on 23–24 Nov; part of it stays in maintenance until 26 Nov.
