@@ -174,3 +174,13 @@ only through a new, documented run, recorded below under "After the freeze".
   - vs the LibriTTS-only decoders: same LS quality (disjref tie, la4
     −0.06*) without their Emilia loss (Emilia WER −0.40* / −0.61*, SIM
     +0.015* / +0.035*).
+- **2026-11-30: phase 2 landed** (`*_clean35_spk` = `*_clean35` + speaker-
+  consistency loss, ECAPA, weight 1.0; same data and generator), paired vs
+  `*_clean35`.
+  - Dev (selection): UTMOS +0.026 to +0.047* in all 4 rows; SIM +0.001 to
+    +0.004*; WER tie (la4 −0.4, CI just touches 0).
+  - Test LS: UTMOS +0.06 to +0.17* (disjref full 3.60 → 3.74), SIM +0.004
+    to +0.008*, WER tie. Test Emilia: UTMOS +0.03 to +0.04*, SIM +0.002 to
+    +0.003*, WER tie (la4 tokens-only row rerun: GPU ECC error).
+  - The SIM gain is small next to the 0.04–0.05 gap to FACodec/ZipCodec.
+  - vs `*_c35ltts` on dev: tie (la4), disjref UTMOS +0.014* SIM +0.002*.
