@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 43,
-   "RUNNING": 4
+   "RUNNING": 3
   },
   "ended_24h": [
    {
@@ -657,6 +657,14 @@
     "state": "FAILED"
    },
    {
+    "elapsed": "02:16:27",
+    "end": "2026-11-30T06:00:35",
+    "exit": "0:0",
+    "jobid": "65499171",
+    "name": "fs_eval",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "00:45:43",
     "end": "2026-11-30T04:30:33",
     "exit": "0:0",
@@ -716,21 +724,21 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "65336251",
+    "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-11-30T07:14:05",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
-    "jobid": "65336229",
+    "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-11-30T07:14:05",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -1145,7 +1153,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "1:55:19",
+    "elapsed": "2:55:58",
     "jobid": "65499172_0",
     "name": "fsparity",
     "nodes": "1",
@@ -1155,7 +1163,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "1:55:19",
+    "elapsed": "2:55:58",
     "jobid": "65499172_1",
     "name": "fsparity",
     "nodes": "1",
@@ -1165,17 +1173,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "1:56:01",
-    "jobid": "65499171",
-    "name": "fs_eval",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3445",
-    "start": "2026-11-30T03:44:08",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "9:29:01",
+    "elapsed": "10:29:40",
     "jobid": "65246938",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -12577,5 +12575,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T05:40:07"
+ "updated": "2026-11-30T06:40:46"
 }
