@@ -418,3 +418,7 @@ Everything is left queued (user decision, 22 Nov). State on 22 Nov, 21:50 CET:
   - None factorizes content and prosody. FaCT targets streaming (200 ms),
     factorized and controllable tokens at 0.28 kbps;
 - limitations, per CLAIMS section 9.
+
+## Information-theoretic framing (30 Nov)
+
+User decision: no new theory; fit FaCT into existing citable theory with analysis and measurements. Draft, existing numbers and gaps: `docs/THEORY_FRAMING.md`. Open, not queued: probe cross-entropies in bits on test sets (incl. prosody->text, ->speaker), a stronger probe family, the same for FACodec.
