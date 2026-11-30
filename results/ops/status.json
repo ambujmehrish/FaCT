@@ -276,8 +276,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 63,
-   "RUNNING": 5
+   "PENDING": 66,
+   "RUNNING": 8
   },
   "ended_24h": [
    {
@@ -535,12 +535,40 @@
     "jobid": "65622998_3",
     "name": "audit_vreads",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:02:47",
+    "end": "2026-11-30T17:33:54",
+    "exit": "0:0",
+    "jobid": "65642510_0",
+    "name": "audit_vreads",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "65591536_[3]",
+    "jobid": "65643501_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643516_[0-2]",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643511_[3]",
     "name": "hgeval",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
@@ -550,7 +578,7 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65591534_[0,3]",
+    "jobid": "65643509_[0,3]",
     "name": "hgeval",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
@@ -560,7 +588,7 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65591530_[0-4]",
+    "jobid": "65643503_[0-4]",
     "name": "hgeval",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
@@ -570,8 +598,18 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65591532_[0-4]",
+    "jobid": "65643507_[0-4]",
     "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643498_[0-1]",
+    "name": "bbauth",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
@@ -590,7 +628,7 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65594177",
+    "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
@@ -600,7 +638,7 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65594172",
+    "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
@@ -1169,7 +1207,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "36:05",
+    "elapsed": "1:41:01",
     "jobid": "65619011_0",
     "name": "bbauth",
     "nodes": "1",
@@ -1179,7 +1217,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "36:05",
+    "elapsed": "1:41:01",
     "jobid": "65619011_1",
     "name": "bbauth",
     "nodes": "1",
@@ -1189,7 +1227,37 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "20:54:52",
+    "elapsed": "9:23",
+    "jobid": "65643514_1",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3205",
+    "start": "2026-11-30T18:01:33",
+    "state": "RUNNING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "12:03",
+    "jobid": "65643514_0",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn2412",
+    "start": "2026-11-30T17:58:53",
+    "state": "RUNNING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "4:43",
+    "jobid": "65643514_2",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3153",
+    "start": "2026-11-30T18:06:13",
+    "state": "RUNNING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "21:59:48",
     "jobid": "65246938",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1199,7 +1267,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "10:20:00",
+    "elapsed": "11:24:56",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1209,7 +1277,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "10:20:00",
+    "elapsed": "11:24:56",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -12928,5 +12996,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T17:05:39"
+ "updated": "2026-11-30T18:10:42"
 }
