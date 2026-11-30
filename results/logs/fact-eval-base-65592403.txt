@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_clean35_spk/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_la4_clean35_spk@0250000_discrete_only_spkother ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.3063747516360322,
+    "std": 0.12441395020521746,
+    "n": 3783
+  },
+  "stoi": {
+    "mean": 0.751773009958438,
+    "std": 0.06045740229863639,
+    "n": 3783
+  },
+  "si_sdr": {
+    "mean": -31.87164923314723,
+    "std": 10.005357583008148,
+    "n": 3783
+  },
+  "mel_l1": {
+    "mean": 1.505830247739998,
+    "std": 0.259108075366636,
+    "n": 3783
+  },
+  "f0_rmse_hz": {
+    "mean": 13.9256655950311,
+    "std": 10.683684943948814,
+    "n": 3783
+  },
+  "voicing_f1": {
+    "mean": 0.838915546098063,
+    "std": 0.06915886556985852,
+    "n": 3783
+  },
+  "energy_corr": {
+    "mean": 0.9362632388669033,
+    "std": 0.02949848722624702,
+    "n": 3783
+  },
+  "mel_l1_band": {
+    "mean": 1.505830247739998,
+    "std": 0.259108075366636,
+    "n": 3783
+  },
+  "spk_sim": {
+    "mean": 0.9429704252765382,
+    "std": 0.04485947644276206,
+    "n": 3783
+  },
+  "utmos": {
+    "mean": 3.0046628084946585,
+    "std": 0.6783773084755089,
+    "n": 3783
+  },
+  "wer": {
+    "mean": 0.12833814936570537,
+    "std": 0.5421662255763631,
+    "n": 3783
+  },
+  "wer_errors": {
+    "mean": 3.051282051282051,
+    "std": 4.589753188689186,
+    "n": 3783
+  },
+  "wer_words": {
+    "mean": 27.60586835844568,
+    "std": 16.33800191460315,
+    "n": 3783
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_clean35_spk@0250000_discrete_only_spkother | 12.5 | 0.28 | 1.306±0.124 | 0.752±0.060 | -31.872±10.005 | 1.506±0.259 | 1.506±0.259 | 13.926±10.684 | 0.839±0.069 | 0.936±0.029 | 0.128±0.542 | 3.005±0.678 | 0.943±0.045 | 3783 |
+
