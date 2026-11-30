@@ -277,7 +277,7 @@
  "cluster": {
   "counts": {
    "PENDING": 63,
-   "RUNNING": 6
+   "RUNNING": 4
   },
   "ended_24h": [
    {
@@ -625,6 +625,22 @@
     "state": "COMPLETED"
    },
    {
+    "elapsed": "00:34:07",
+    "end": "2026-11-30T23:30:07",
+    "exit": "0:0",
+    "jobid": "65643516_1",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:33:51",
+    "end": "2026-11-30T23:36:09",
+    "exit": "0:0",
+    "jobid": "65643516_2",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "00:00:14",
     "end": "2026-11-30T20:18:34",
     "exit": "2:0",
@@ -694,6 +710,30 @@
     "exit": "0:0",
     "jobid": "65684288",
     "name": "audio_farms",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:09:14",
+    "end": "2026-12-01T00:05:05",
+    "exit": "0:0",
+    "jobid": "65684292_0",
+    "name": "pmrlrel",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:09:47",
+    "end": "2026-12-01T00:05:38",
+    "exit": "0:0",
+    "jobid": "65684292_1",
+    "name": "pmrlrel",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:26:14",
+    "end": "2026-12-01T00:22:05",
+    "exit": "0:0",
+    "jobid": "65684292_2",
+    "name": "pmrlrel",
     "state": "COMPLETED"
    }
   ],
@@ -1270,7 +1310,7 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65684292_[0-4]",
+    "jobid": "65684292_[3-4]",
     "name": "pmrlrel",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
@@ -1329,7 +1369,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "2:08:07",
+    "elapsed": "3:09:43",
     "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1339,7 +1379,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "2:08:07",
+    "elapsed": "3:09:43",
     "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1349,7 +1389,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "16:37:59",
+    "elapsed": "17:39:35",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1359,7 +1399,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "16:37:59",
+    "elapsed": "17:39:35",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1367,26 +1407,6 @@
     "start": "2026-11-30T06:46:00",
     "state": "RUNNING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "21:41",
-    "jobid": "65643516_2",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn1145",
-    "start": "2026-11-30T23:02:18",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "27:59",
-    "jobid": "65643516_1",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3081",
-    "start": "2026-11-30T22:56:00",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
    }
   ]
  },
@@ -13098,5 +13118,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T23:23:51"
+ "updated": "2026-12-01T00:25:31"
 }
