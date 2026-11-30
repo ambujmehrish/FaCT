@@ -277,9 +277,17 @@
  "cluster": {
   "counts": {
    "PENDING": 67,
-   "RUNNING": 5
+   "RUNNING": 4
   },
   "ended_24h": [
+   {
+    "elapsed": "1-00:03:15",
+    "end": "2026-11-30T20:14:23",
+    "exit": "0:0",
+    "jobid": "65246938",
+    "name": "fact-stage-a",
+    "state": "TIMEOUT"
+   },
    {
     "elapsed": "1-00:03:08",
     "end": "2026-11-30T03:02:34",
@@ -567,6 +575,14 @@
     "jobid": "65643514_2",
     "name": "rrswap",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:01:13",
+    "end": "2026-11-30T19:38:01",
+    "exit": "0:0",
+    "jobid": "65660040",
+    "name": "audit_fcount",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
@@ -599,86 +615,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643501_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65648420_[0-4]",
-    "name": "pmrlrel",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643516_[0-2]",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643511_[3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643509_[0,3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643503_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643507_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65643498_[0-1]",
-    "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -919,6 +855,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65246939",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1232,16 +1178,86 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65246939",
-    "name": "fact-stage-a",
+    "jobid": "65643501_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65648420_[0-4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-11-30T20:18:03",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643516_[0-2]",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-11-30T20:18:03",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65660041_[0-1]",
+    "name": "bbauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-11-30T20:18:03",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643511_[3]",
+    "name": "hgeval",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1-00:00:00"
+    "time_limit": "1:30:00"
    },
    {
-    "elapsed": "2:44:50",
+    "elapsed": "0:00",
+    "jobid": "65643509_[0,3]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643503_[0-4]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65643507_[0-4]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "3:48:08",
     "jobid": "65619011_0",
     "name": "bbauth",
     "nodes": "1",
@@ -1251,7 +1267,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "2:44:50",
+    "elapsed": "3:48:08",
     "jobid": "65619011_1",
     "name": "bbauth",
     "nodes": "1",
@@ -1261,17 +1277,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "23:03:37",
-    "jobid": "65246938",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2952",
-    "start": "2026-11-29T20:11:08",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "12:28:45",
+    "elapsed": "13:32:03",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1281,7 +1287,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:28:45",
+    "elapsed": "13:32:03",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -11040,14 +11046,14 @@
    "waiting_for": null
   },
   "2026-11-25-ltts-train-mainltts_c8_rd05-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-11-30T20:17:51",
+   "finished": "2026-11-30T20:17:51",
    "invalid": null,
    "jobid": "65246938",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T16:37:01",
@@ -13000,5 +13006,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T19:14:33"
+ "updated": "2026-11-30T20:17:51"
 }
