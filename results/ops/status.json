@@ -276,8 +276,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 54,
-   "RUNNING": 1
+   "PENDING": 43,
+   "RUNNING": 4
   },
   "ended_24h": [
    {
@@ -639,69 +639,81 @@
     "jobid": "65477069_[0]",
     "name": "hgauth",
     "state": "CANCELLED"
+   },
+   {
+    "elapsed": "00:01:29",
+    "end": "2026-11-30T03:42:48",
+    "exit": "1:0",
+    "jobid": "65499170_0",
+    "name": "bbauth",
+    "state": "FAILED"
+   },
+   {
+    "elapsed": "00:01:28",
+    "end": "2026-11-30T03:45:36",
+    "exit": "1:0",
+    "jobid": "65499170_1",
+    "name": "bbauth",
+    "state": "FAILED"
+   },
+   {
+    "elapsed": "00:45:43",
+    "end": "2026-11-30T04:30:33",
+    "exit": "0:0",
+    "jobid": "65499173_0",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:43:30",
+    "end": "2026-11-30T04:28:20",
+    "exit": "0:0",
+    "jobid": "65499173_1",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:46:30",
+    "end": "2026-11-30T04:31:20",
+    "exit": "0:0",
+    "jobid": "65499173_2",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:37",
+    "end": "2026-11-30T04:32:12",
+    "exit": "0:0",
+    "jobid": "65499177",
+    "name": "audit_vatex",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:07",
+    "end": "2026-11-30T03:44:57",
+    "exit": "2:0",
+    "jobid": "65499175_0",
+    "name": "hgauth",
+    "state": "FAILED"
+   },
+   {
+    "elapsed": "00:15:10",
+    "end": "2026-11-30T04:00:00",
+    "exit": "0:0",
+    "jobid": "65499176_0",
+    "name": "tvaparity",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:14:55",
+    "end": "2026-11-30T03:59:45",
+    "exit": "0:0",
+    "jobid": "65499176_1",
+    "name": "tvaparity",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "65499176_[0-1]",
-    "name": "tvaparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T04:23:30",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499172_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T04:01:36",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499171",
-    "name": "fs_eval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T04:01:32",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499173_[0-2]",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:56:51",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499175_[0]",
-    "name": "hgauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:56:51",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499170_[0-1]",
-    "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-11-30T03:52:38",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
    {
     "elapsed": "0:00",
     "jobid": "65336251",
@@ -716,6 +728,16 @@
     "elapsed": "0:00",
     "jobid": "65336229",
     "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65499174_[0-2]",
+    "name": "rrswap",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
@@ -841,56 +863,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "12:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499181_[3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499180_[0,3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499179_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499178_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499174_[0-2]",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1173,7 +1145,37 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "7:26:42",
+    "elapsed": "54:30",
+    "jobid": "65499172_0",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3017",
+    "start": "2026-11-30T03:44:50",
+    "state": "RUNNING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "54:30",
+    "jobid": "65499172_1",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3098",
+    "start": "2026-11-30T03:44:50",
+    "state": "RUNNING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "55:12",
+    "jobid": "65499171",
+    "name": "fs_eval",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3445",
+    "start": "2026-11-30T03:44:08",
+    "state": "RUNNING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "8:28:12",
     "jobid": "65246938",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1181,16 +1183,6 @@
     "start": "2026-11-29T20:11:08",
     "state": "RUNNING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65499177",
-    "name": "audit_vatex",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12585,5 +12577,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-11-30T03:37:49"
+ "updated": "2026-11-30T04:39:18"
 }
