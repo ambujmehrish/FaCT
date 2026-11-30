@@ -1,0 +1,32 @@
+{
+ "id": "2026-11-30-timelimit-evals-4h",
+ "what": "lower the 24 pending evals (combined and LibriTTS decoders) from 12 h to 4 h so they fit backfill gaps; the longest eval of this kind so far took 2 h 15 min",
+ "action": "timelimit",
+ "time": "04:00:00",
+ "requests": [
+  "2026-11-25-ltts-dev-mainltts_c8_rd05_la4_ltts-discrete_only",
+  "2026-11-25-ltts-dev-mainltts_c8_rd05_la4_ltts-full",
+  "2026-11-25-ltts-dev-mainltts_c8_rd05_ltts-discrete_only",
+  "2026-11-25-ltts-dev-mainltts_c8_rd05_ltts-full",
+  "2026-11-25-ltts-emilia-mainltts_c8_rd05_la4_ltts-discrete_only",
+  "2026-11-25-ltts-emilia-mainltts_c8_rd05_la4_ltts-full",
+  "2026-11-25-ltts-emilia-mainltts_c8_rd05_ltts-discrete_only",
+  "2026-11-25-ltts-emilia-mainltts_c8_rd05_ltts-full",
+  "2026-11-25-ltts-ls-mainltts_c8_rd05_la4_ltts-discrete_only",
+  "2026-11-25-ltts-ls-mainltts_c8_rd05_la4_ltts-full",
+  "2026-11-25-ltts-ls-mainltts_c8_rd05_ltts-discrete_only",
+  "2026-11-25-ltts-ls-mainltts_c8_rd05_ltts-full",
+  "2026-11-30-combo-dev-disjref_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-dev-disjref_c35ltts_spk-full",
+  "2026-11-30-combo-dev-la4_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-dev-la4_c35ltts_spk-full",
+  "2026-11-30-combo-emilia-disjref_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-emilia-disjref_c35ltts_spk-full",
+  "2026-11-30-combo-emilia-la4_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-emilia-la4_c35ltts_spk-full",
+  "2026-11-30-combo-ls-disjref_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-ls-disjref_c35ltts_spk-full",
+  "2026-11-30-combo-ls-la4_c35ltts_spk-discrete_only",
+  "2026-11-30-combo-ls-la4_c35ltts_spk-full"
+ ]
+}
