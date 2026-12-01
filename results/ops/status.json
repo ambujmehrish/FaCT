@@ -660,16 +660,6 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "65684291_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65246939",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -677,6 +667,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684291_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1279,7 +1279,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "15:31:41",
+    "elapsed": "16:36:55",
     "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1289,7 +1289,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "15:31:41",
+    "elapsed": "16:36:55",
     "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -13018,5 +13018,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-01T12:47:12"
+ "updated": "2026-12-01T13:52:22"
 }
