@@ -289,14 +289,6 @@
     "state": "TIMEOUT"
    },
    {
-    "elapsed": "02:16:27",
-    "end": "2026-11-30T06:00:35",
-    "exit": "0:0",
-    "jobid": "65499171",
-    "name": "fs_eval",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "10:26:53",
     "end": "2026-11-30T14:11:43",
     "exit": "0:0",
@@ -652,16 +644,6 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "65246939",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "65684292_[3-4]",
     "name": "pmrlrel",
     "nodes": "1",
@@ -679,6 +661,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65246939",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1281,7 +1273,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "8:17:35",
+    "elapsed": "9:18:30",
     "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1291,7 +1283,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "8:17:35",
+    "elapsed": "9:18:30",
     "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1301,7 +1293,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "22:47:27",
+    "elapsed": "23:48:22",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1311,7 +1303,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "22:47:27",
+    "elapsed": "23:48:22",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -13030,5 +13022,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-01T05:33:25"
+ "updated": "2026-12-01T06:34:20"
 }
