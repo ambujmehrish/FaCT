@@ -329,14 +329,6 @@
     "state": "TIMEOUT"
    },
    {
-    "elapsed": "00:02:47",
-    "end": "2026-11-30T17:33:54",
-    "exit": "0:0",
-    "jobid": "65642510_0",
-    "name": "audit_vreads",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:21:08",
     "end": "2026-11-30T20:39:28",
     "exit": "1:0",
@@ -553,16 +545,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684291_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1096,6 +1078,16 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "65684291_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "65684300_[3]",
     "name": "hgeval",
     "nodes": "1",
@@ -1135,7 +1127,7 @@
     "time_limit": "4:00:00"
    },
    {
-    "elapsed": "19:47:26",
+    "elapsed": "20:50:48",
     "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1145,7 +1137,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "19:47:26",
+    "elapsed": "20:50:48",
     "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -12874,5 +12866,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-01T17:03:07"
+ "updated": "2026-12-01T18:06:32"
 }
