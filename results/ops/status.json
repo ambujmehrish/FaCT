@@ -662,6 +662,26 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "65684292_[3-4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684291_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "65684294_[0]",
     "name": "hgauth",
     "nodes": "1",
@@ -669,6 +689,46 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684300_[3]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684299_[0,3]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684297_[0-4]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684298_[0-4]",
+    "name": "hgeval",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1221,67 +1281,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "0:00",
-    "jobid": "65684292_[3-4]",
-    "name": "pmrlrel",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684291_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684300_[3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684299_[0,3]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684297_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684298_[0-4]",
-    "name": "hgeval",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "7:16:50",
+    "elapsed": "8:17:35",
     "jobid": "65594172",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1291,7 +1291,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "7:16:50",
+    "elapsed": "8:17:35",
     "jobid": "65594177",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -1301,7 +1301,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "21:46:42",
+    "elapsed": "22:47:27",
     "jobid": "65336229",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -1311,7 +1311,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "21:46:42",
+    "elapsed": "22:47:27",
     "jobid": "65336251",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -13030,5 +13030,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-01T04:32:36"
+ "updated": "2026-12-01T05:33:25"
 }
