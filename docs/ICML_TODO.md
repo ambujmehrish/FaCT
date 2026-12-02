@@ -428,3 +428,7 @@ User decision: no new theory; fit FaCT into existing citable theory with analysi
 - 07:35 status: LibriTTS tokenizer 261K, 25 Hz 192.9K, 50 Hz 153.65K (part 2 of each ended at its 24 h limit; part 3 pending on priority, each still needs a full day). Combined decoders started 30 Nov 21:15, both at 80.4K (7,800 steps/h). No FaCT job failed. Eval 4 h limit applied to 24 jobs (30 Nov 16:15).
 - `ops/hold/2026-12-01-timelimit-combo-p2-14h`: part 2 of both combined decoders 24 h -> 14 h (about 8 h of work left after part 1).
 - `AIFAC_S07_041` end date is today; jobs were still running and pending on Priority (not on an account limit) at 07:35. Account move waits for the user to name the account.
+
+## 2 Dec housekeeping
+
+- 07:27 status: nothing running, 62 pending. Combined decoders: part 1 of both ended at its 24 h limit at 188.4K of 250K (1 Dec 21:19); part 2 (14 h limit, about 8 h of work) pending on priority. Tokenizers unchanged (LibriTTS 261K, 25 Hz 192.9K, 50 Hz 153.65K); part 3 of each pending on priority, each still needs a full day; Slurm gives the LibriTTS part an estimated start of 2 Dec 11:05, so `AIFAC_S07_041` is still being scheduled the day after its end date. No FaCT job failed. No files changed.
