@@ -473,3 +473,5 @@ Storage to check: the cluster clone of this repo, the Python environment,
 `/leonardo_work/AIFAC_S07_041/`. Run checkpoints are under
 `/leonardo_scratch/large/userexternal/amehrish/fact/runs`. Whether and for how
 long the expired project's work area stays readable has not been checked.
+
+**Standing instruction (user, 2 Dec):** no mass job submission until the next project is approved (expected in a few days). Nothing is queued in the meantime; any single job needs explicit approval.
