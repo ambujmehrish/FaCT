@@ -337,7 +337,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 2
+   "PENDING": 3
   },
   "ended_24h": [
    {
@@ -429,6 +429,14 @@
     "state": "CANCELLED"
    },
    {
+    "elapsed": "00:00:00",
+    "end": "2026-12-02T18:05:53",
+    "exit": "0:0",
+    "jobid": "65944323",
+    "name": "rerankfix",
+    "state": "CANCELLED"
+   },
+   {
     "elapsed": "00:01:23",
     "end": "2026-12-02T17:50:29",
     "exit": "0:0",
@@ -450,13 +458,23 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65944323",
-    "name": "rerankfix",
+    "jobid": "65949845",
+    "name": "retrainfix",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "6:00:00"
+    "time_limit": "12:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65949846",
+    "name": "evalfix",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12193,5 +12211,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-02T17:58:16"
+ "updated": "2026-12-02T19:01:29"
 }
