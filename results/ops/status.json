@@ -276,9 +276,17 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 62
+   "PENDING": 61
   },
   "ended_24h": [
+   {
+    "elapsed": "00:00:06",
+    "end": "2026-12-02T08:03:33",
+    "exit": "0:0",
+    "jobid": "65246939",
+    "name": "fact-stage-a",
+    "state": "CANCELLED"
+   },
    {
     "elapsed": "1-00:03:26",
     "end": "2026-12-01T21:19:18",
@@ -294,35 +302,9 @@
     "jobid": "65594177",
     "name": "fact-wavedec",
     "state": "TIMEOUT"
-   },
-   {
-    "elapsed": "00:07:31",
-    "end": "2026-12-01T07:38:15",
-    "exit": "0:0",
-    "jobid": "65684292_3",
-    "name": "pmrlrel",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:08:13",
-    "end": "2026-12-01T07:38:57",
-    "exit": "0:0",
-    "jobid": "65684292_4",
-    "name": "pmrlrel",
-    "state": "COMPLETED"
    }
   ],
   "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "65246939",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-12-02T11:05:06",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
    {
     "elapsed": "0:00",
     "jobid": "65684294_[0]",
@@ -379,9 +361,19 @@
     "name": "fsparity",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "2026-12-02T07:27:22",
+    "start": "N/A",
     "state": "PENDING",
     "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65246940",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -876,16 +868,6 @@
    {
     "elapsed": "0:00",
     "jobid": "65246941",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65246940",
     "name": "fact-stage-a",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
@@ -10707,14 +10689,14 @@
    "waiting_for": null
   },
   "2026-11-25-ltts-train-mainltts_c8_rd05-p3": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-02T08:08:32",
+   "finished": "2026-12-02T08:08:32",
    "invalid": null,
    "jobid": "65246939",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "CANCELLED"
    ],
    "submit_error": null,
    "submitted": "2026-11-25T16:37:01",
@@ -12653,5 +12635,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-02T07:27:18"
+ "updated": "2026-12-02T08:28:54"
 }
