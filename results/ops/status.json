@@ -280,22 +280,6 @@
   },
   "ended_24h": [
    {
-    "elapsed": "1-00:03:25",
-    "end": "2026-12-01T06:49:25",
-    "exit": "0:0",
-    "jobid": "65336229",
-    "name": "fact-stage-a",
-    "state": "TIMEOUT"
-   },
-   {
-    "elapsed": "1-00:03:25",
-    "end": "2026-12-01T06:49:25",
-    "exit": "0:0",
-    "jobid": "65336251",
-    "name": "fact-stage-a",
-    "state": "TIMEOUT"
-   },
-   {
     "elapsed": "1-00:03:26",
     "end": "2026-12-01T21:19:18",
     "exit": "0:0",
@@ -335,7 +319,7 @@
     "name": "fact-stage-a",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-02T11:05:06",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -388,6 +372,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "14:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65684291_[0-1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-12-02T07:27:22",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -898,16 +892,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "65684291_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12669,5 +12653,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-02T06:26:19"
+ "updated": "2026-12-02T07:27:18"
 }
