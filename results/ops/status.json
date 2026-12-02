@@ -337,7 +337,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 1
+   "PENDING": 2
   },
   "ended_24h": [
    {
@@ -427,6 +427,14 @@
     "jobid": "65684294_[0]",
     "name": "hgauth",
     "state": "CANCELLED"
+   },
+   {
+    "elapsed": "00:01:23",
+    "end": "2026-12-02T17:50:29",
+    "exit": "0:0",
+    "jobid": "65947435",
+    "name": "audit_lora",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
@@ -439,6 +447,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "13:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "65944323",
+    "name": "rerankfix",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "6:00:00"
    }
   ]
  },
@@ -12175,5 +12193,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-02T16:53:52"
+ "updated": "2026-12-02T17:58:16"
 }
