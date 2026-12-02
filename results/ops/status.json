@@ -336,7 +336,9 @@
   }
  },
  "cluster": {
-  "counts": {},
+  "counts": {
+   "PENDING": 1
+  },
   "ended_24h": [
    {
     "elapsed": "00:00:06",
@@ -427,7 +429,18 @@
     "state": "CANCELLED"
    }
   ],
-  "squeue": []
+  "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "65937720",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "13:00:00"
+   }
+  ]
  },
  "holds": {
   "2026-10-30-hold-all-fact": {
@@ -1557,7 +1570,8 @@
   "2026-11-30-combo-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p1",
   "2026-11-30-combo-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p2",
   "2026-11-30-combo-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p3",
-  "2026-11-30-p2r-emilia-la4_clean35_spk-discrete_only"
+  "2026-11-30-p2r-emilia-la4_clean35_spk-discrete_only",
+  "2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4"
  ],
  "requests": {
   "2026-10-24-devwave-main_c8_rd05-discrete_only": {
@@ -12145,7 +12159,21 @@
    "submit_error": null,
    "submitted": "2026-11-30T09:14:05",
    "waiting_for": null
+  },
+  "2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "65937720",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-02T16:27:19",
+   "waiting_for": null
   }
  },
- "updated": "2026-12-02T16:21:40"
+ "updated": "2026-12-02T16:53:52"
 }
