@@ -533,9 +533,12 @@ def test_account_only_for_approved_scripts(repo):
     put(repo, "wrong_script", script="eval_baselines.sbatch", account="IscrC_RHYME_0")
     put(repo, "unknown", script="render_samples.sbatch", account="OTHER_ACCT")
     put(repo, "default", script="eval_baselines.sbatch")
+    (repo / "slurm" / "stage_d_wave_decoder_1node.sbatch").write_text("#!/bin/bash\n")
+    put(repo, "decoder", script="stage_d_wave_decoder_1node.sbatch", account="IscrC_RHYME_0")
     do_tick(repo, fake)
     accts = {c["cmd"][-1]: next(a for a in c["cmd"] if a.startswith("--account=")) for c in fake.sbatch()}
     assert accts == {"slurm/render_samples.sbatch": "--account=IscrC_RHYME_0",
+                     "slurm/stage_d_wave_decoder_1node.sbatch": "--account=IscrC_RHYME_0",
                      "slurm/eval_baselines.sbatch": f"--account={q.ACCOUNT}"}
     st = status(repo)["requests"]
     assert "approved only for" in st["wrong_script"]["invalid"]

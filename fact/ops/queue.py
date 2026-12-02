@@ -40,7 +40,12 @@ ACCOUNT = "AIFAC_S07_041"           # default account, fixed here
 # request names one with "account"; anything else is refused. Widening this
 # needs the user's approval.
 ACCOUNT_SCRIPTS = {
-    "IscrC_RHYME_0": {"render_samples.sbatch"},  # 1-GPU listening-sample generation (2026-11-02)
+    "IscrC_RHYME_0": {
+        "render_samples.sbatch",              # 1-GPU listening-sample generation (2026-11-02)
+        # After AIFAC_S07_041 expired: one job at a time, each approved by the
+        # user (2026-12-02: finish the causal combined decoder).
+        "stage_d_wave_decoder_1node.sbatch",
+    },
 }
 SLURM_DIR = "slurm"
 QUEUE_DIR = "ops/queue"

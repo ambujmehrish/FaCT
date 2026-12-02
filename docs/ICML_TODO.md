@@ -475,3 +475,8 @@ Storage to check: the cluster clone of this repo, the Python environment,
 long the expired project's work area stays readable has not been checked.
 
 **Standing instruction (user, 2 Dec):** no mass job submission until the next project is approved (expected in a few days). Nothing is queued in the meantime; any single job needs explicit approval.
+
+## 2 Dec: first job on RHYME
+
+- All 55 cancellations were applied at 16:21 (no errors, none skipped).
+- User approved one job on `IscrC_RHYME_0`, to run alone and finish: `2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4` (causal combined decoder, 187.5K -> 250K, 13 h limit). Estimate to check against the real bill: about 8 h, about 260 local h. `ACCOUNT_SCRIPTS` now lets the one-node decoder script use RHYME; every further job still needs approval.

@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4",
+ "what": "on IscrC_RHYME_0 (user approved this one job): finish the causal combined decoder from its 187.5K checkpoint to 250K; about 8 h on one node, about 260 local h",
+ "script": "stage_d_wave_decoder_1node.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_CKPT": "${FACT_RUNS}/main_c8_rd05/step_0400000.pt",
+  "RUN": "wavedec_main_c8_rd05_la4_c35ltts_spk",
+  "MANIFEST": "${FACT_BASE}/manifests_backup/quality/train_dnsmos3.5.tsv,${FACT_DATA}/manifests/libritts_train.tsv",
+  "EXTRA": "--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa",
+  "REQUIRE_RESUME": "1"
+ },
+ "sbatch": {
+  "time": "13:00:00"
+ },
+ "collect": false
+}
