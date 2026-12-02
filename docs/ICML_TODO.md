@@ -432,3 +432,44 @@ User decision: no new theory; fit FaCT into existing citable theory with analysi
 ## 2 Dec housekeeping
 
 - 07:27 status: nothing running, 62 pending. Combined decoders: part 1 of both ended at its 24 h limit at 188.4K of 250K (1 Dec 21:19); part 2 (14 h limit, about 8 h of work) pending on priority. Tokenizers unchanged (LibriTTS 261K, 25 Hz 192.9K, 50 Hz 153.65K); part 3 of each pending on priority, each still needs a full day; Slurm gives the LibriTTS part an estimated start of 2 Dec 11:05, so `AIFAC_S07_041` is still being scheduled the day after its end date. No FaCT job failed. No files changed.
+
+## State at account expiry (2 Dec 2026)
+
+`AIFAC_S07_041` has expired: part 3 of the LibriTTS tokenizer started on 2 Dec
+08:03 and was killed after 6 s with no output. On the user's instruction all 55
+pending FaCT jobs were cancelled (`ops/cancel/2026-12-02-cancel-all-aifac-expired`).
+Nothing has been resubmitted. The remaining work is to be run sparingly on
+`IscrC_RHYME_0` and `IscrC_HYMISS`; each submission needs the user's approval,
+and `ACCOUNT` / `ACCOUNT_SCRIPTS` in `fact/ops/queue.py` must be widened first.
+
+Where each run stopped (last logged step; the latest checkpoint is expected at
+the multiple of the save interval below it, not checked on disk):
+
+| Run | Target | Last step | Expected checkpoint | Left on one node | Billing h (32/h) |
+|---|---|---|---|---|---|
+| `wavedec_main_c8_rd05_la4_c35ltts_spk` (combined decoder, causal) | 250K | 188.4K | 187.5K | 8 h | 260 |
+| `wavedec_main_c8_rd05_disjref_c35ltts_spk` (combined decoder, non-causal) | 250K | 188.4K | 187.5K | 8 h | 260 |
+| `mainltts_c8_rd05` (LibriTTS tokenizer, 12.5 Hz) | 400K | 261.0K | 260K | 26 h | 820 |
+| `main25_c4_rd05` (25 Hz tokenizer) | 400K | 192.9K | 190K | 52 h | 1,650 |
+| `main50_c2_rd05` (50 Hz tokenizer) | 400K | 153.65K | 150K | 77 h | 2,450 |
+| `wavedec_mainltts_c8_rd05_la4_ltts`, `wavedec_mainltts_c8_rd05_ltts` | 250K each | not started | none | 29 h each | 1,880 for both |
+
+Evaluations cancelled before they ran (24, about 2 h on one GPU each, 8 billing
+h per hour): 12 for the combined decoders and 12 for the LibriTTS model (dev,
+Emilia test, LibriSpeech test; tokens-only and full; causal and non-causal).
+About 380 billing h in total.
+
+Total to finish what was queued: about 7,700 billing h. Never queued: stage-D
+decoders and evals for the 25 Hz and 50 Hz tokenizers; staged groups E and F.
+
+Suggested order, cheapest decision first:
+1. Combined decoders to 250K and their 12 evals (about 710 h): fixes the decoder recipe.
+2. LibriTTS tokenizer, its two decoders and 12 evals (about 2,900 h): the same-data comparison with FACodec.
+3. 25 Hz tokenizer (1,650 h plus decoders): the matched-bitrate comparison at 0.56 kbps.
+4. 50 Hz tokenizer (2,450 h plus decoders): the most expensive and the least needed.
+
+Storage to check: the cluster clone of this repo, the Python environment,
+`fact_env.sh`, the eval sets and the kept checkpoints are under
+`/leonardo_work/AIFAC_S07_041/`. Run checkpoints are under
+`/leonardo_scratch/large/userexternal/amehrish/fact/runs`. Whether and for how
+long the expired project's work area stays readable has not been checked.
