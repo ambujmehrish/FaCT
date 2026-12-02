@@ -276,7 +276,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 61
+   "PENDING": 60,
+   "RUNNING": 2
   },
   "ended_24h": [
    {
@@ -305,16 +306,6 @@
    }
   ],
   "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "65684291_[0-1]",
-    "name": "fsparity",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
    {
     "elapsed": "0:00",
     "jobid": "65684300_[3]",
@@ -914,6 +905,26 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "39:11",
+    "jobid": "65684291_0",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn2249",
+    "start": "2026-12-02T14:09:01",
+    "state": "RUNNING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "25:15",
+    "jobid": "65684291_1",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn2090",
+    "start": "2026-12-02T14:22:57",
+    "state": "RUNNING",
+    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12635,5 +12646,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-02T13:46:03"
+ "updated": "2026-12-02T14:47:44"
 }
