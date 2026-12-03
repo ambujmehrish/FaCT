@@ -341,22 +341,6 @@
   },
   "ended_24h": [
    {
-    "elapsed": "00:00:00",
-    "end": "2026-12-02T18:05:53",
-    "exit": "0:0",
-    "jobid": "65944323",
-    "name": "rerankfix",
-    "state": "CANCELLED"
-   },
-   {
-    "elapsed": "00:01:23",
-    "end": "2026-12-02T17:50:29",
-    "exit": "0:0",
-    "jobid": "65947435",
-    "name": "audit_lora",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:00:11",
     "end": "2026-12-03T13:00:02",
     "exit": "0:0",
@@ -425,10 +409,10 @@
     "jobid": "65949845",
     "name": "retrainfix",
     "nodes": "1",
-    "reason_or_nodelist": "(PartitionConfig)",
+    "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "12:00:00"
+    "time_limit": "5:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12175,5 +12159,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-03T17:48:20"
+ "updated": "2026-12-03T18:53:32"
 }
