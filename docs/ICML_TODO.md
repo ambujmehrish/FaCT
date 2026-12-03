@@ -480,3 +480,10 @@ long the expired project's work area stays readable has not been checked.
 
 - All 55 cancellations were applied at 16:21 (no errors, none skipped).
 - User approved one job on `IscrC_RHYME_0`, to run alone and finish: `2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4` (causal combined decoder, 187.5K -> 250K, 13 h limit). Estimate to check against the real bill: about 8 h, about 260 local h. `ACCOUNT_SCRIPTS` now lets the one-node decoder script use RHYME; every further job still needs approval.
+
+## 3 Dec: RHYME decoder job split into three segments (user, by hand)
+
+- Measured speed for this decoder: 0.461 s/step on one node (job 65239595: 67,500 steps in 31,114 s; job 65594177: 0.459 s/step). Remaining 62,500 steps = about 8 h 05 min, about 258 local h.
+- Job 65937720 waited a day (reason PartitionConfig; long limits wait, 1-4 h limits start). The user lowered it to 04:00:00 and submitted two chained segments by hand from the cluster clone, same environment variables as the request: 66086582 (4 h, afterany 65937720) and 66086583 (3 h, afterany 66086582). These two are not queue requests; they appear only in the cluster section of the status file and in results/logs.
+- Expected: about 217.5K after segment 1, 247.5K after segment 2, 250K about 25 min into segment 3; about 273 local h in total.
+- Resume checked in code: `--resume` takes a path; checkpoints every 2,500 steps with an atomic save; weights, discriminators, optimizers and step are restored; the data stream and seed restart from the resume step, so a resumed run is the same procedure but not bit-identical to an uninterrupted one. Chains must use afterany (a segment that hits its limit ends as TIMEOUT).
