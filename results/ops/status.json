@@ -337,10 +337,17 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 4,
-   "RUNNING": 1
+   "PENDING": 4
   },
   "ended_24h": [
+   {
+    "elapsed": "04:03:25",
+    "end": "2026-12-04T08:41:43",
+    "exit": "0:0",
+    "jobid": "65937720",
+    "name": "fact-wavedec",
+    "state": "TIMEOUT"
+   },
    {
     "elapsed": "00:00:11",
     "end": "2026-12-03T13:00:02",
@@ -397,6 +404,16 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "66086582",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "66086583",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -404,26 +421,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "3:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66086582",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "3:36:49",
-    "jobid": "65937720",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3330",
-    "start": "2026-12-04T04:38:18",
-    "state": "RUNNING",
-    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12146,19 +12143,19 @@
    "waiting_for": null
   },
   "2026-12-02-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p4": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-04T08:45:50",
+   "finished": "2026-12-04T08:45:50",
    "invalid": null,
    "jobid": "65937720",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-12-02T16:27:19",
    "waiting_for": null
   }
  },
- "updated": "2026-12-04T08:14:59"
+ "updated": "2026-12-04T09:16:59"
 }
