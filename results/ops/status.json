@@ -371,16 +371,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65949846",
-    "name": "evalfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "66086583",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -390,7 +380,17 @@
     "time_limit": "3:00:00"
    },
    {
-    "elapsed": "53:03",
+    "elapsed": "0:00",
+    "jobid": "65949846",
+    "name": "evalfix",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "1:54:53",
     "jobid": "65949845",
     "name": "retrainfix",
     "nodes": "1",
@@ -12134,5 +12134,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-05T02:00:44"
+ "updated": "2026-12-05T03:02:37"
 }
