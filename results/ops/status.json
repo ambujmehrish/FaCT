@@ -350,6 +350,14 @@
     "state": "TIMEOUT"
    },
    {
+    "elapsed": "04:37:49",
+    "end": "2026-12-05T05:45:34",
+    "exit": "0:0",
+    "jobid": "65949845",
+    "name": "retrainfix",
+    "state": "COMPLETED"
+   },
+   {
     "elapsed": "00:00:10",
     "end": "2026-12-04T13:01:41",
     "exit": "0:0",
@@ -381,23 +389,23 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "65949846",
+    "jobid": "66271377",
     "name": "evalfix",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "4:00:00"
+    "time_limit": "2:15:00"
    },
    {
-    "elapsed": "3:57:28",
-    "jobid": "65949845",
-    "name": "retrainfix",
+    "elapsed": "16:37",
+    "jobid": "66271375",
+    "name": "evalfix",
     "nodes": "1",
-    "reason_or_nodelist": "lrdn2887",
-    "start": "2026-12-05T01:07:45",
+    "reason_or_nodelist": "lrdn2929",
+    "start": "2026-12-05T05:49:22",
     "state": "RUNNING",
-    "time_limit": "5:00:00"
+    "time_limit": "1:15:00"
    }
   ]
  },
@@ -12134,5 +12142,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-05T05:05:08"
+ "updated": "2026-12-05T06:05:58"
 }
