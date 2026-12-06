@@ -337,7 +337,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 6,
+   "PENDING": 4,
    "RUNNING": 1
   },
   "ended_24h": [
@@ -484,6 +484,22 @@
     "jobid": "66402608",
     "name": "rerankfix",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:53:15",
+    "end": "2026-12-06T08:08:59",
+    "exit": "0:0",
+    "jobid": "66402609",
+    "name": "rerankfix",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:27:42",
+    "end": "2026-12-06T08:38:17",
+    "exit": "0:0",
+    "jobid": "66402610",
+    "name": "rerankfix",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
@@ -522,40 +538,20 @@
     "jobid": "66402611",
     "name": "rerankfix",
     "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66402610",
-    "name": "rerankfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66401987",
-    "name": "evalfix",
-    "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1:45:00"
+    "time_limit": "1:15:00"
    },
    {
-    "elapsed": "25:08",
-    "jobid": "66402609",
-    "name": "rerankfix",
+    "elapsed": "58:53",
+    "jobid": "66401987",
+    "name": "evalfix",
     "nodes": "1",
-    "reason_or_nodelist": "lrdn2952",
-    "start": "2026-12-06T07:15:44",
+    "reason_or_nodelist": "lrdn2058",
+    "start": "2026-12-06T07:43:15",
     "state": "RUNNING",
-    "time_limit": "1:15:00"
+    "time_limit": "1:45:00"
    }
   ]
  },
@@ -12292,5 +12288,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-06T07:40:42"
+ "updated": "2026-12-06T08:42:02"
 }
