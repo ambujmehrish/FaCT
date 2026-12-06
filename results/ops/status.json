@@ -432,16 +432,6 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "66086583",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "3:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "66271377",
     "name": "evalfix",
     "nodes": "1",
@@ -452,11 +442,21 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "66086583",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-12-06T02:35:46",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "66293247",
     "name": "rerankfix",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-06T02:35:46",
     "state": "PENDING",
     "time_limit": "2:30:00"
    },
@@ -12215,5 +12215,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-06T01:34:31"
+ "updated": "2026-12-06T02:35:44"
 }
