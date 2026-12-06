@@ -337,8 +337,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 1,
-   "RUNNING": 1
+   "PENDING": 1
   },
   "ended_24h": [
    {
@@ -476,6 +475,14 @@
     "jobid": "66402612",
     "name": "rerankfix",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:46:44",
+    "end": "2026-12-06T10:21:43",
+    "exit": "0:0",
+    "jobid": "66402613",
+    "name": "rerankfix",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
@@ -488,16 +495,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "3:00:00"
-   },
-   {
-    "elapsed": "9:20",
-    "jobid": "66402613",
-    "name": "rerankfix",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn2346",
-    "start": "2026-12-06T09:34:59",
-    "state": "RUNNING",
-    "time_limit": "1:15:00"
    }
   ]
  },
@@ -12234,5 +12231,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-06T09:44:09"
+ "updated": "2026-12-06T10:45:54"
 }
