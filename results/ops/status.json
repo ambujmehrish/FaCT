@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-07T10:24:02",
+  "at": "2026-12-07T11:28:15",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                5507          5507             9.8          6153                129\nIscrC_HYMISS        20261028    20270728         54656                 735           735             1.3          6006                122\n"
  },
  "cancels": {
@@ -393,7 +393,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 2
+   "PENDING": 1,
+   "RUNNING": 1
   },
   "ended_24h": [
    {
@@ -432,16 +433,6 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "66569024",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "66569025",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -449,6 +440,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "3:31",
+    "jobid": "66569024",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn0014",
+    "start": "2026-12-07T11:25:00",
+    "state": "RUNNING",
+    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12194,7 +12195,7 @@
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "RUNNING"
    ],
    "submit_error": null,
    "submitted": "2026-12-07T09:09:34",
@@ -12215,5 +12216,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-07T10:24:02"
+ "updated": "2026-12-07T11:28:15"
 }
