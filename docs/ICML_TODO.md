@@ -487,3 +487,9 @@ long the expired project's work area stays readable has not been checked.
 - Job 65937720 waited a day (reason PartitionConfig; long limits wait, 1-4 h limits start). The user lowered it to 04:00:00 and submitted two chained segments by hand from the cluster clone, same environment variables as the request: 66086582 (4 h, afterany 65937720) and 66086583 (3 h, afterany 66086582). These two are not queue requests; they appear only in the cluster section of the status file and in results/logs.
 - Expected: about 217.5K after segment 1, 247.5K after segment 2, 250K about 25 min into segment 3; about 273 local h in total.
 - Resume checked in code: `--resume` takes a path; checkpoints every 2,500 steps with an atomic save; weights, discriminators, optimizers and step are restored; the data stream and seed restart from the resume step, so a resumed run is the same procedure but not bit-identical to an uninterrupted one. Chains must use afterany (a segment that hits its limit ends as TIMEOUT).
+
+## 7 Dec: hand-submitted decoder segments failed at start
+
+- Segment 1 (65937720, runner-submitted) ended at its limit on 4 Dec: checkpoint 217.5K, 0.461 s/step, about 130 local h.
+- Segments 2 and 3 (66086582, 66086583, submitted by hand) started on 6 Dec about 18:52 after about 58 h pending and exited in 4 s: `/leonardo_work/IscrC_RHYME_0/fact/fact_env.sh: No such file or directory`. The job script sources `${FACT_ENV:-$WORK/fact/fact_env.sh}`; in the login shell `$WORK` now points to the RHYME project, in the runner it still points to the AIFAC area. The hand commands did not set `FACT_ENV`. Nothing was trained and nothing was lost; cost is a few seconds.
+- Remaining: 32,500 steps (217.5K -> 250K), about 4 h 15 min, about 135 local h. Not resubmitted; waiting for the user. Any hand submission must export `FACT_ENV=/leonardo_work/AIFAC_S07_041/fact/fact_env.sh`; requests through the runner do not need it.
