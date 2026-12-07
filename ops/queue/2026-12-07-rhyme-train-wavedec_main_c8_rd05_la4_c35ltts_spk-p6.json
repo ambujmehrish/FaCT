@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-07-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p6",
+ "what": "on IscrC_RHYME_0: causal combined decoder, last segment to 250K (about 25 min of work, 2 h limit); runs after p5 whatever its end state",
+ "script": "stage_d_wave_decoder_1node.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "FACT_CKPT": "${FACT_RUNS}/main_c8_rd05/step_0400000.pt",
+  "RUN": "wavedec_main_c8_rd05_la4_c35ltts_spk",
+  "MANIFEST": "${FACT_BASE}/manifests_backup/quality/train_dnsmos3.5.tsv,${FACT_DATA}/manifests/libritts_train.tsv",
+  "EXTRA": "--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa",
+  "REQUIRE_RESUME": "1"
+ },
+ "sbatch": {
+  "time": "02:00:00"
+ },
+ "after": [
+  "2026-12-07-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p5"
+ ],
+ "after_mode": "afterany",
+ "collect": false
+}

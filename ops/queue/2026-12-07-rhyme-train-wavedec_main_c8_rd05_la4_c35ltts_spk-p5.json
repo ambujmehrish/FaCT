@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-07-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p5",
+ "what": "on IscrC_RHYME_0: causal combined decoder, 217.5K -> about 247.5K (4 h limit); replaces the hand-submitted segment that failed on a missing env file; FACT_ENV set explicitly",
+ "script": "stage_d_wave_decoder_1node.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "FACT_CKPT": "${FACT_RUNS}/main_c8_rd05/step_0400000.pt",
+  "RUN": "wavedec_main_c8_rd05_la4_c35ltts_spk",
+  "MANIFEST": "${FACT_BASE}/manifests_backup/quality/train_dnsmos3.5.tsv,${FACT_DATA}/manifests/libritts_train.tsv",
+  "EXTRA": "--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --spk-loss-coef 1.0 --spk-loss-model ecapa",
+  "REQUIRE_RESUME": "1"
+ },
+ "sbatch": {
+  "time": "04:00:00"
+ },
+ "collect": false
+}
