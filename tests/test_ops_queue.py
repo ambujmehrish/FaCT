@@ -52,6 +52,10 @@ class FakeSlurm:
             if self.squeue_fail:
                 return q.Result(1, "", "slurm_load_jobs error: Socket timed out")
             return q.Result(0, self.squeue_out, "")
+        if cmd[0] == "saldo":
+            if getattr(self, "saldo_out", None) is None:
+                return q.Result(127, "", "saldo: command not found")
+            return q.Result(0, self.saldo_out, "")
         if cmd[0] == "scancel":
             if getattr(self, "scancel_fail", False):
                 return q.Result(1, "", "scancel: error: Kill job error")
@@ -381,6 +385,39 @@ def test_cluster_snapshot_lists_all_jobs(repo):
     assert snap["counts"] == {"RUNNING": 1, "PENDING": 2}
     assert [r["jobid"] for r in snap["ended_24h"]] == ["61816479", "62095097"]
     assert snap["ended_24h"][0]["exit"] == "1:0"
+
+
+def test_account_budgets_are_reported_once_per_heartbeat(repo):
+    """`saldo -b` rows reach the status file; it is asked again only at the next heartbeat."""
+    fake = FakeSlurm()
+    fake.saldo_out = (
+        "-----------------------------------------\n"
+        "account                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n"
+        "                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n"
+        "-----------------------------------------\n"
+        "AIFAC_S07_041       20260501    20261201       2880000             1028027       1028027            35.7        403738               4262\n"
+        "IscrC_RHYME_0       20261028    20270728         56000                5377          5377             9.6          6153                  0\n")
+    clock = [1_000_000.0]
+    do_tick(repo, fake, lambda: clock[0])
+    acc = status(repo)["accounts"]
+    assert [r["account"] for r in acc["accounts"]] == ["AIFAC_S07_041", "IscrC_RHYME_0"]
+    assert acc["accounts"][1] == {"account": "IscrC_RHYME_0", "start": "20261028", "end": "20270728",
+                                  "total": "56000", "consumed": "5377", "consumed_pct": "9.6",
+                                  "month_total": "6153", "month_consumed": "0"}
+    assert "IscrC_RHYME_0" in acc["text"] and acc["at"]
+    clock[0] += 600                                   # same hour: not asked again
+    do_tick(repo, fake, lambda: clock[0])
+    assert len(fake.of("saldo")) == 1
+    clock[0] += q.HEARTBEAT_EVERY                     # next heartbeat: asked again
+    do_tick(repo, fake, lambda: clock[0])
+    assert len(fake.of("saldo")) == 2
+
+
+def test_missing_saldo_is_recorded_not_fatal(repo):
+    fake = FakeSlurm()
+    put(repo, "a", script="eval_baselines.sbatch")
+    assert do_tick(repo, fake)["submitted"] == 1
+    assert "command not found" in status(repo)["accounts"]["error"]
 
 
 def test_failing_squeue_does_not_stop_the_tick(repo):

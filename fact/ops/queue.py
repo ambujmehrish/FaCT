@@ -467,6 +467,22 @@ def cluster_snapshot(run: Run, env=None, cwd=None) -> dict:
     return snap
 
 
+def account_snapshot(run: Run, env=None, cwd=None) -> dict:
+    """Budget of every account from CINECA's `saldo -b` (read-only): one row per
+    account, hours as printed (local core-hours), plus the raw text."""
+    r = _call(run, ["saldo", "-b"], env, cwd, timeout=120)
+    if r.returncode != 0:
+        return {"error": (r.stderr or r.stdout or "saldo failed")[:300]}
+    rows = []
+    for line in r.stdout.splitlines():
+        f = line.split()
+        if len(f) == 9 and f[1].isdigit() and f[2].isdigit() and len(f[1]) == len(f[2]) == 8:
+            rows.append({"account": f[0], "start": f[1], "end": f[2], "total": f[3],
+                         "consumed": f[5], "consumed_pct": f[6],
+                         "month_total": f[7], "month_consumed": f[8]})
+    return {"accounts": rows, "text": r.stdout[-4000:]}
+
+
 # ------------------------------------------------------------------------ tick
 
 # Slurm input variables override the script's #SBATCH lines (only command-line
@@ -685,7 +701,12 @@ def _tick_locked(repo: Path, state_path: Path, status_path: Path, run: Run, envi
 
     snap = cluster_snapshot(run, environ, str(repo))
     summary["cluster"] = snap["counts"]
+    # Account budgets change slowly: asked once per heartbeat, kept in between.
+    heartbeat_due = now - float(state.get("last_heartbeat", 0)) >= HEARTBEAT_EVERY
+    if heartbeat_due or "accounts" not in state:
+        state["accounts"] = account_snapshot(run, environ, str(repo)) | {"at": _iso(now)}
     status = {"updated": _iso(now), "queue": sorted(set(valid) | set(invalid)), "cluster": snap,
+              "accounts": state["accounts"],
               "requests": {}, "cancels": state["cancels"],
               "holds": state["holds"]}
     for rid in status["queue"]:
@@ -713,7 +734,7 @@ def _tick_locked(repo: Path, state_path: Path, status_path: Path, run: Run, envi
         if err:
             print(f"collector failed for {', '.join(ids)}: {err}")
     # Heartbeat: status reaches git about hourly even before any job ends.
-    if now - float(state.get("last_heartbeat", 0)) >= HEARTBEAT_EVERY:
+    if heartbeat_due:
         err = _collect("ops heartbeat (status only)", repo, run, environ)
         state["heartbeat_error"] = err
         if err:
