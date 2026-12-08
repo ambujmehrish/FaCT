@@ -10,3 +10,74 @@
 === fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main_c8_rd05_la4_c35ltts_spk/step_0250000.pt:view=full:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts_spk@0250000_full_dev ===
 /leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
   warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.3972458036452378,
+    "std": 0.15009511590114255,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.8016452387759083,
+    "std": 0.04902007233019332,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -32.121139729784765,
+    "std": 10.710207371490874,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.339825071819088,
+    "std": 0.237034715802885,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 12.759516969943208,
+    "std": 8.616779839765469,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8466672671529839,
+    "std": 0.06019882043817019,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9615436271991137,
+    "std": 0.018585919774249518,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.339825071819088,
+    "std": 0.237034715802885,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.9503609269908879,
+    "std": 0.03858212201839937,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 3.1521661439090196,
+    "std": 0.6367960082387097,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.1310183963311417,
+    "std": 0.5715931878174747,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 2.9991364421416233,
+    "std": 4.176068749934736,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main_c8_rd05_la4_c35ltts_spk@0250000_full_dev | 12.5 | 0.42 | 1.397±0.150 | 0.802±0.049 | -32.121±10.710 | 1.340±0.237 | 1.340±0.237 | 12.760±8.617 | 0.847±0.060 | 0.962±0.019 | 0.131±0.572 | 3.152±0.637 | 0.950±0.039 | 1158 |
+

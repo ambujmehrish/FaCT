@@ -393,8 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 16,
-   "RUNNING": 2
+   "PENDING": 16
   },
   "ended_24h": [
    {
@@ -403,6 +402,22 @@
     "exit": "0:0",
     "jobid": "66569025",
     "name": "fact-wavedec",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:36:39",
+    "end": "2026-12-08T21:51:16",
+    "exit": "0:0",
+    "jobid": "66731336",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:37:02",
+    "end": "2026-12-08T21:51:39",
+    "exit": "0:0",
+    "jobid": "66731339",
+    "name": "fact-eval-base",
     "state": "COMPLETED"
    }
   ],
@@ -556,26 +571,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "34:50",
-    "jobid": "66731336",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0020",
-    "start": "2026-12-08T21:14:37",
-    "state": "RUNNING",
-    "time_limit": "2:00:00"
-   },
-   {
-    "elapsed": "34:50",
-    "jobid": "66731339",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0041",
-    "start": "2026-12-08T21:14:37",
-    "state": "RUNNING",
-    "time_limit": "2:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12354,33 +12349,33 @@
    "waiting_for": null
   },
   "2026-12-08-rhyme-dev-la4_c35ltts_spk-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-08T21:54:34",
+   "finished": "2026-12-08T21:54:34",
    "invalid": null,
    "jobid": "66731336",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-08T21:13:10",
    "waiting_for": null
   },
   "2026-12-08-rhyme-dev-la4_c35ltts_spk-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-08T21:54:34",
+   "finished": "2026-12-08T21:54:34",
    "invalid": null,
    "jobid": "66731339",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-08T21:13:10",
    "waiting_for": null
   }
  },
- "updated": "2026-12-08T21:49:18"
+ "updated": "2026-12-08T21:54:34"
 }
