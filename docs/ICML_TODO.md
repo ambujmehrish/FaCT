@@ -494,3 +494,9 @@ long the expired project's work area stays readable has not been checked.
 - Segments 2 and 3 (66086582, 66086583, submitted by hand) started on 6 Dec about 18:52 after about 58 h pending and exited in 4 s: `/leonardo_work/IscrC_RHYME_0/fact/fact_env.sh: No such file or directory`. The job script sources `${FACT_ENV:-$WORK/fact/fact_env.sh}`; in the login shell `$WORK` now points to the RHYME project, in the runner it still points to the AIFAC area. The hand commands did not set `FACT_ENV`. Nothing was trained and nothing was lost; cost is a few seconds.
 - Remaining: 32,500 steps (217.5K -> 250K), about 4 h 15 min, about 135 local h. Not resubmitted; waiting for the user. Any hand submission must export `FACT_ENV=/leonardo_work/AIFAC_S07_041/fact/fact_env.sh`; requests through the runner do not need it.
 - 7 Dec, after telling the user: the remaining 32,500 steps were resubmitted through the queue on RHYME as two chained requests, `...la4_c35ltts_spk-p5` (4 h) and `-p6` (2 h, afterany). Both set `FACT_ENV=${FACT_BASE}/fact_env.sh`, so they no longer depend on `$WORK`.
+
+## 8 Dec: causal combined decoder finished (250K)
+
+- `wavedec_main_c8_rd05_la4_c35ltts_spk` reached 250K on 8 Dec 03:16 (job 66569025 COMPLETED; final validation mel L1 1.1367, PESQ-WB 1.4538, training-time check only).
+- RHYME run time for 187.5K -> 250K: 4:03:25 + 4:03:18 + 0:22:11 = 8 h 29 min = 271 local h at 32/h, against the estimate of about 8.5 h / 273. Speed 0.461-0.462 s/step throughout. `saldo -b` at 8 Dec 07:12 still showed 129 h for December (accounting had not yet added the 7-8 Dec jobs).
+- Not queued, waiting for the user: dev evaluations of this decoder (then test for the winner), the non-causal twin (still at 187.5K), everything else in the 2 Dec list.
