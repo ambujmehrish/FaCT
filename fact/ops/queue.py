@@ -45,6 +45,7 @@ ACCOUNT_SCRIPTS = {
         # After AIFAC_S07_041 expired: one job at a time, each approved by the
         # user (2026-12-02: finish the causal combined decoder).
         "stage_d_wave_decoder_1node.sbatch",
+        "eval_baselines.sbatch",              # 1-GPU evals, each approved (2026-12-08: dev evals of that decoder)
     },
 }
 SLURM_DIR = "slurm"

@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-08-rhyme-dev-la4_c35ltts_spk-discrete_only",
+ "what": "on IscrC_RHYME_0 (user approved): dev (selection) eval of the causal combined decoder at 250K, discrete_only; 1 GPU, about 40 min",
+ "script": "eval_baselines.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "BASELINES": "fact_wave:decoder=${FACT_RUNS}/wavedec_main_c8_rd05_la4_c35ltts_spk/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts_spk@0250000_discrete_only_dev",
+  "EVAL_MANIFEST": "${FACT_DATA}/manifests/dev.tsv",
+  "OUT": "results/baseline_recon_dev",
+  "EXTRA": "--wer-model large-v3 --utmos --sim --partner-subset"
+ },
+ "sbatch": {
+  "time": "02:00:00"
+ },
+ "collect": true
+}
