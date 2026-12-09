@@ -184,3 +184,21 @@ only through a new, documented run, recorded below under "After the freeze".
     +0.003*, WER tie (la4 tokens-only row rerun: GPU ECC error).
   - The SIM gain is small next to the 0.04–0.05 gap to FACodec/ZipCodec.
   - vs `*_c35ltts` on dev: tie (la4), disjref UTMOS +0.014* SIM +0.002*.
+- **2026-12-09: combined causal decoder landed** (`la4_c35ltts_spk` = clean
+  Emilia + LibriTTS pooled AND speaker loss; same 17.3M generator, 250K).
+  Dev (selection) only, n = 1158, paired; no test evaluation was run.
+  - vs `la4_c35ltts` (currently selected): tokens-only WER −0.59*
+    [−1.19, −0.08], UTMOS −0.017*, SIM +0.002*, mel-L1 tie; full view WER
+    −0.05 (tie), UTMOS −0.012 (tie), SIM tie, mel-L1 +0.002*.
+  - vs `la4_clean35_spk`: WER, UTMOS, SIM tie in both views; mel-L1 −0.014*
+    / −0.010*.
+  - vs `la4_clean35`: UTMOS +0.038* / +0.025*, SIM +0.004* / +0.003*, WER
+    tie, mel-L1 −0.014* / −0.013*.
+  - Reading: the two changes do not add up. The combined decoder ties the
+    two single-change decoders on dev; its only gain over `la4_c35ltts` is a
+    small tokens-only WER difference whose CI nearly reaches 0, with a small
+    UTMOS loss. The same speaker-loss WER gain on dev (−0.4 for
+    `clean35_spk`) was a tie on both test sets. No recipe change is
+    selected; decision left to the user.
+  - Cost on IscrC_RHYME_0: 187.5K → 250K in 8 h 29 min (271 local h); the two
+    dev evals 37 min each (about 10 local h).
