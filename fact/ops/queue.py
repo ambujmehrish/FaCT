@@ -46,6 +46,7 @@ ACCOUNT_SCRIPTS = {
         # user (2026-12-02: finish the causal combined decoder).
         "stage_d_wave_decoder_1node.sbatch",
         "eval_baselines.sbatch",              # 1-GPU evals, each approved (2026-12-08: dev evals of that decoder)
+        "stage_a_1node.sbatch",               # 2026-12-10: finish the 25 Hz tokenizer (user approved)
     },
 }
 SLURM_DIR = "slurm"
