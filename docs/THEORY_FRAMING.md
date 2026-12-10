@@ -126,3 +126,24 @@ Reading against the theory:
 - That training provably reaches a disentangled solution.
 - "Zero leakage" or "no pitch information in the content tokens".
 - An upper bound on Shannon leakage derived from probes.
+
+## 6. Evidence already on file: text-conditional entropy of the TTS tokens (10 Dec)
+
+The two compute-matched TTS language models (300M, same data and steps)
+logged held-out cross-entropy per stream at step 200K (logs
+`fact-tts-train-62604671`, `-62604673`). Cross-entropy given text and prompt is
+an upper bound on H(Z | text, prompt), a V-entropy for this model family.
+Converted from nats per token at 12.5 Hz:
+
+| Codec | stream 0 | stream 1 | total |
+|---|---|---|---|
+| FaCT (content, prosody) | 59.1 bps | 60.4 bps | 119.5 bps |
+| Mimi-2 (codebook 1, codebook 2) | 30.0 bps | 59.6 bps | 89.6 bps |
+
+Mimi-2's tokens are more predictable from text, yet its TTS is much worse
+(test WER 8.5 vs 2.6). So "factorized tokens are easier to model" is not the
+right claim: Mimi-2's tokens are predictable because they carry less
+information (reconstruction WER 8%). A usable theory has to measure useful
+information per bit, e.g. I_V(text -> Z) = H_V(Z) - H_V(Z | text) with one
+model family, which needs unconditional token LMs (fact/eval/modelability.py)
+per codec. Not yet run.
