@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-10-hymiss-tripwires-abl_single_fsq-0400000",
+ "what": "on IscrC_HYMISS: tripwires (leakage probes, channel zeroing, codebook use) of the single-stream ablation at 400K, dev",
+ "script": "tripwires.sbatch",
+ "account": "IscrC_HYMISS",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "CKPT": "${FACT_RUNS}/abl_single_fsq/step_0400000.pt",
+  "SHARDS": "${FACT_DATA}/shards/dev",
+  "OUT": "results/tripwires/abl_single_fsq_0400000.json"
+ },
+ "sbatch": {
+  "time": "02:00:00"
+ },
+ "after": [
+  "2026-12-10-hymiss-train-abl_single_fsq-p4"
+ ],
+ "after_mode": "afterany",
+ "collect": true
+}

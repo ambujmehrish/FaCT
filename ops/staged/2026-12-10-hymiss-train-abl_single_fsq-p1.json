@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-10-hymiss-train-abl_single_fsq-p1",
+ "what": "on IscrC_HYMISS: main_c8_rd05 with factorization off (one FSQ over the same 22.3 bits, same residual), 1 node, same global batch; part 1/4 of about 74 h",
+ "script": "stage_a_1node.sbatch",
+ "account": "IscrC_HYMISS",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "ABLATION_OF": "${FACT_RUNS}/main_c8_rd05/step_0400000.pt",
+  "ABLATION_ALLOW": "bottleneck. train.grad_accum",
+  "RUN": "abl_single_fsq",
+  "EXTRA": "--same-global-batch --set train.grad_accum=2 --set bottleneck.variant=single_fsq"
+ },
+ "sbatch": {
+  "time": "24:00:00"
+ },
+ "collect": false
+}

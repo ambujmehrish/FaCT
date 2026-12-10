@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-hymiss-ls-abl_single_fsq_la4_c35ltts-full",
+ "what": "on IscrC_HYMISS: ls eval of the single-stream ablation decoder at 250K, full; paired against la4_c35ltts",
+ "script": "eval_baselines.sbatch",
+ "account": "IscrC_HYMISS",
+ "env": {
+  "EVAL_DIR": "${FACT_BASE}/data/eval/librispeech_test_clean_full",
+  "OUT": "results/baseline_recon_ls",
+  "EXTRA": "--wer-model large-v3 --utmos --sim",
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "BASELINES": "fact_wave:decoder=${FACT_RUNS}/wavedec_abl_single_fsq_la4_c35ltts/step_0250000.pt:view=full:spk_ref=other:label=factwave_abl_single_fsq_la4_c35ltts@0250000_full_spkother"
+ },
+ "sbatch": {
+  "time": "04:00:00"
+ },
+ "after": [
+  "2026-12-10-hymiss-train-wavedec_abl_single_fsq_la4_c35ltts-p2"
+ ],
+ "after_mode": "afterany",
+ "collect": true
+}

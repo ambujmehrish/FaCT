@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-hymiss-train-wavedec_abl_single_fsq_la4_c35ltts-p2",
+ "what": "on IscrC_HYMISS: causal 80 ms decoder on the single-stream ablation, same recipe and size as la4_c35ltts (17.3M, mixed data), 250K steps; part 2/2",
+ "script": "stage_d_wave_decoder_1node.sbatch",
+ "account": "IscrC_HYMISS",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "FACT_CKPT": "${FACT_RUNS}/abl_single_fsq/step_0400000.pt",
+  "RUN": "wavedec_abl_single_fsq_la4_c35ltts",
+  "MANIFEST": "${FACT_BASE}/manifests_backup/quality/train_dnsmos3.5.tsv,${FACT_DATA}/manifests/libritts_train.tsv",
+  "EXTRA": "--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16",
+  "REQUIRE_RESUME": "1"
+ },
+ "sbatch": {
+  "time": "12:00:00"
+ },
+ "after": [
+  "2026-12-10-hymiss-train-wavedec_abl_single_fsq_la4_c35ltts-p1"
+ ],
+ "after_mode": "afterany",
+ "collect": false
+}

@@ -37,3 +37,5 @@ audio index and the Emilia audio, and F needs the existing
 creation or last access, early December for the October files). Check the
 purge dates of those directories before launching E/F, and launch F's
 tokenization first.
+
+**2026-12-10:** group E single-stream ablation re-staged for one node on IscrC_HYMISS as `2026-12-10-hymiss-*` (tokenizer 4 parts, causal 80 ms decoder with the la4_c35ltts recipe, tripwires, 6 evals). It supersedes the 2026-11-26 two-node `abl_single_fsq` files. Queuing needs `IscrC_HYMISS` added to `ACCOUNT_SCRIPTS` (stage_a_1node, stage_d_wave_decoder_1node, tripwires, eval_baselines).
