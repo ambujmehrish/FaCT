@@ -501,3 +501,11 @@ long the expired project's work area stays readable has not been checked.
 - RHYME run time for 187.5K -> 250K: 4:03:25 + 4:03:18 + 0:22:11 = 8 h 29 min = 271 local h at 32/h, against the estimate of about 8.5 h / 273. Speed 0.461-0.462 s/step throughout. `saldo -b` at 8 Dec 07:12 still showed 129 h for December (accounting had not yet added the 7-8 Dec jobs).
 - Not queued, waiting for the user: dev evaluations of this decoder (then test for the winner), the non-causal twin (still at 187.5K), everything else in the 2 Dec list.
 - 8 Dec: user approved the dev evaluations of the causal combined decoder. Queued on RHYME: `2026-12-08-rhyme-dev-la4_c35ltts_spk-discrete_only` and `-full` (1 GPU each, 2 h limit; the same evals took about 40 min on 29 Nov, about 5 local h each). `eval_baselines.sbatch` may now name RHYME; each job still needs approval.
+
+## 10 Dec: codec-paper fix plan (staged, not queued)
+
+User: "We need codec paper lets fix it first". Target: beat FocalCodec-Stream at its own operating point (0.55 kbps, 80 ms, causal). Staged in `ops/staged/` (2026-12-10-rhyme-*), waiting for approval and for the runner to be restarted:
+- 25 Hz tokenizer `main25_c4_rd05` to 400K (3 chained parts, about 52 h, about 1,650 local h).
+- Wider causal decoder test on the 12.5 Hz model (`la4_c35ltts_big`: dim 1024, FFN 2048, 43.0M vs 17.3M, the width FocalCodec-Stream reports), 250K steps, then 2 dev evals; speed not measured (estimate 1,500-1,900 local h). Needs the user to lift the 17.3M decoder rule.
+- Then: 25 Hz decoder with no lookahead (80 ms by our formula) using the winning recipe; three-utterance enrolment; FocalCodec-Stream latency on our definition; tokens-only headline, speaker vector bits counted.
+Pushing needs `stage_a_1node.sbatch` added to IscrC_RHYME_0 in `ACCOUNT_SCRIPTS`.

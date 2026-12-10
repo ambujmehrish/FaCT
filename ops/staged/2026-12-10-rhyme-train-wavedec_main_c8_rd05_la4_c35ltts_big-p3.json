@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3",
+ "what": "on IscrC_RHYME_0: causal decoder twice as wide (dim 1024, FFN 2048, about FocalCodec-Stream's decoder width), mixed-data recipe, 250K steps; part 3/3; tests if decoder size closes the UTMOS gap",
+ "script": "stage_d_wave_decoder_1node.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "FACT_CKPT": "${FACT_RUNS}/main_c8_rd05/step_0400000.pt",
+  "RUN": "wavedec_main_c8_rd05_la4_c35ltts_big",
+  "MANIFEST": "${FACT_BASE}/manifests_backup/quality/train_dnsmos3.5.tsv,${FACT_DATA}/manifests/libritts_train.tsv",
+  "EXTRA": "--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --set vocoder.dim=1024 --set vocoder.intermediate_dim=2048",
+  "REQUIRE_RESUME": "1"
+ },
+ "sbatch": {
+  "time": "24:00:00"
+ },
+ "after": [
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p2"
+ ],
+ "after_mode": "afterany",
+ "collect": false
+}

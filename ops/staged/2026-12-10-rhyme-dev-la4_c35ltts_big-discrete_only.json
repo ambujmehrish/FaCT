@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-rhyme-dev-la4_c35ltts_big-discrete_only",
+ "what": "on IscrC_RHYME_0: dev (selection) eval of the wide causal decoder at 250K, discrete_only; compare with la4_c35ltts",
+ "script": "eval_baselines.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "BASELINES": "fact_wave:decoder=${FACT_RUNS}/wavedec_main_c8_rd05_la4_c35ltts_big/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main_c8_rd05_la4_c35ltts_big@0250000_discrete_only_dev",
+  "EVAL_MANIFEST": "${FACT_DATA}/manifests/dev.tsv",
+  "OUT": "results/baseline_recon_dev",
+  "EXTRA": "--wer-model large-v3 --utmos --sim --partner-subset"
+ },
+ "sbatch": {
+  "time": "02:00:00"
+ },
+ "after": [
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3"
+ ],
+ "after_mode": "afterany",
+ "collect": true
+}
