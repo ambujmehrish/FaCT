@@ -33,27 +33,27 @@
    },
    {
     "account": "IscrC_RHYME_0",
-    "consumed": "5507",
-    "consumed_pct": "9.8",
+    "consumed": "5658",
+    "consumed_pct": "10.1",
     "end": "20270728",
-    "month_consumed": "129",
+    "month_consumed": "281",
     "month_total": "6153",
     "start": "20261028",
     "total": "56000"
    },
    {
     "account": "IscrC_HYMISS",
-    "consumed": "735",
-    "consumed_pct": "1.3",
+    "consumed": "2052",
+    "consumed_pct": "3.8",
     "end": "20270728",
-    "month_consumed": "122",
+    "month_consumed": "1439",
     "month_total": "6006",
     "start": "20261028",
     "total": "54656"
    }
   ],
-  "at": "2026-12-09T18:37:12",
-  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                5507          5507             9.8          6153                129\nIscrC_HYMISS        20261028    20270728         54656                 735           735             1.3          6006                122\n"
+  "at": "2026-12-15T09:55:51",
+  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                5658          5658            10.1          6153                281\nIscrC_HYMISS        20261028    20270728         54656                2052          2052             3.8          6006               1439\n"
  },
  "cancels": {
   "2026-10-28-cancel-old-tts-chain": {
@@ -393,178 +393,89 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 12
+   "PENDING": 8
   },
-  "ended_24h": [
-   {
-    "elapsed": "02:59:25",
-    "end": "2026-12-09T15:36:41",
-    "exit": "0:0",
-    "jobid": "66628304",
-    "name": "retrainfix",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "03:01:41",
-    "end": "2026-12-09T15:41:06",
-    "exit": "0:0",
-    "jobid": "66628317",
-    "name": "retrainfix",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "02:59:53",
-    "end": "2026-12-09T15:39:18",
-    "exit": "0:0",
-    "jobid": "66628340",
-    "name": "retrainfix",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "03:00:18",
-    "end": "2026-12-09T15:41:54",
-    "exit": "0:0",
-    "jobid": "66628341",
-    "name": "retrainfix",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:36:39",
-    "end": "2026-12-08T21:51:16",
-    "exit": "0:0",
-    "jobid": "66731336",
-    "name": "fact-eval-base",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:37:02",
-    "end": "2026-12-08T21:51:39",
-    "exit": "0:0",
-    "jobid": "66731339",
-    "name": "fact-eval-base",
-    "state": "COMPLETED"
-   }
-  ],
+  "ended_24h": [],
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "66628342",
-    "name": "retrainfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "5:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628343",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628345",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628344",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628352",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628351",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628350",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628349",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628348",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628346",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "66628347",
-    "name": "ablev",
+    "jobid": "20610",
+    "name": "fact-eval-base",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1:15:00"
+    "time_limit": "2:00:00"
    },
    {
     "elapsed": "0:00",
-    "jobid": "66628353",
-    "name": "analyze_dumps",
+    "jobid": "20609",
+    "name": "fact-eval-base",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "30:00"
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20601",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "8:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20608",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20606",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20605",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20600",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "20599",
+    "name": "fact-stage-a",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    }
   ]
  },
@@ -1701,7 +1612,15 @@
   "2026-12-07-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p5",
   "2026-12-07-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_spk-p6",
   "2026-12-08-rhyme-dev-la4_c35ltts_spk-discrete_only",
-  "2026-12-08-rhyme-dev-la4_c35ltts_spk-full"
+  "2026-12-08-rhyme-dev-la4_c35ltts_spk-full",
+  "2026-12-10-rhyme-dev-la4_c35ltts_big-discrete_only",
+  "2026-12-10-rhyme-dev-la4_c35ltts_big-full",
+  "2026-12-10-rhyme-train-main25_c4_rd05-p1",
+  "2026-12-10-rhyme-train-main25_c4_rd05-p2",
+  "2026-12-10-rhyme-train-main25_c4_rd05-p3",
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p1",
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p2",
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3"
  ],
  "requests": {
   "2026-10-24-devwave-main_c8_rd05-discrete_only": {
@@ -12359,7 +12278,119 @@
    "submit_error": null,
    "submitted": "2026-12-08T21:13:10",
    "waiting_for": null
+  },
+  "2026-12-10-rhyme-dev-la4_c35ltts_big-discrete_only": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20609",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-dev-la4_c35ltts_big-full": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20610",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-main25_c4_rd05-p1": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20599",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-main25_c4_rd05-p2": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20600",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-main25_c4_rd05-p3": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20601",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p1": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20605",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p2": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20606",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
+  },
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "20608",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-15T09:55:51",
+   "waiting_for": null
   }
  },
- "updated": "2026-12-09T18:37:12"
+ "updated": "2026-12-15T09:55:51"
 }
