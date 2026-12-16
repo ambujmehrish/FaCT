@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-16T10:57:43",
+  "at": "2026-12-16T12:01:33",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                5658          5658            10.1          6153                281\nIscrC_HYMISS        20261028    20270728         54656                2052          2052             3.8          6006               1439\n"
  },
  "cancels": {
@@ -393,8 +393,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 10,
-   "RUNNING": 2
+   "PENDING": 21,
+   "RUNNING": 4
   },
   "ended_24h": [
    {
@@ -404,9 +404,115 @@
     "jobid": "50851",
     "name": "wrap",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:27:35",
+    "end": "2026-12-16T11:41:14",
+    "exit": "0:0",
+    "jobid": "86892",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:30",
+    "end": "2026-12-16T11:44:12",
+    "exit": "0:0",
+    "jobid": "86899",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:19",
+    "end": "2026-12-16T11:47:07",
+    "exit": "0:0",
+    "jobid": "86905",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:29:36",
+    "end": "2026-12-16T11:43:15",
+    "exit": "0:0",
+    "jobid": "86909",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:24",
+    "end": "2026-12-16T11:47:12",
+    "exit": "0:0",
+    "jobid": "86914",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:12",
+    "end": "2026-12-16T11:48:55",
+    "exit": "0:0",
+    "jobid": "86928",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:30:19",
+    "end": "2026-12-16T11:43:58",
+    "exit": "0:0",
+    "jobid": "86940",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:18",
+    "end": "2026-12-16T11:47:06",
+    "exit": "0:0",
+    "jobid": "86942",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:17",
+    "end": "2026-12-16T11:49:00",
+    "exit": "0:0",
+    "jobid": "86944",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:37:50",
+    "end": "2026-12-16T11:51:29",
+    "exit": "0:0",
+    "jobid": "86947",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:47",
+    "end": "2026-12-16T11:54:27",
+    "exit": "0:0",
+    "jobid": "86957",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:06:29",
+    "end": "2026-12-16T11:20:08",
+    "exit": "0:0",
+    "jobid": "86964",
+    "name": "echo_restore_cpu",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "87058",
+    "name": "echo_restore_cpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
    {
     "elapsed": "0:00",
     "jobid": "20610",
@@ -426,6 +532,106 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87054",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87050",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87043",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87037",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87035",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87030",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87025",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "87016",
+    "name": "echo_restore_gpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "86885",
+    "name": "echo_restore_cpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "86878",
+    "name": "echo_restore_cpu",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
    },
    {
     "elapsed": "0:00",
@@ -508,7 +714,7 @@
     "time_limit": "1:15:00"
    },
    {
-    "elapsed": "24:47",
+    "elapsed": "1:28:41",
     "jobid": "20599",
     "name": "fact-stage-a",
     "nodes": "1",
@@ -518,7 +724,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "24:47",
+    "elapsed": "1:28:41",
     "jobid": "20605",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -526,6 +732,26 @@
     "start": "2026-12-16T10:33:11",
     "state": "RUNNING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "48:13",
+    "jobid": "86872",
+    "name": "echo_restore_cpu",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn0496",
+    "start": "2026-12-16T11:13:39",
+    "state": "RUNNING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:31",
+    "jobid": "86958",
+    "name": "echo_restore_cpu",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn2164",
+    "start": "2026-12-16T12:01:21",
+    "state": "RUNNING",
+    "time_limit": "4:00:00"
    }
   ]
  },
@@ -12442,5 +12668,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-16T10:57:43"
+ "updated": "2026-12-16T12:01:33"
 }
