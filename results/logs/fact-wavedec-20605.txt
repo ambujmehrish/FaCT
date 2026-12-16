@@ -1,0 +1,33 @@
+[provenance] job=20605 host=lrdn3021.leonardo.local start=2026-12-16T09:33:18Z
+[provenance] git_commit=672cd922f86f5ff7a398094cdb6a47417726e454 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main_c8_rd05_la4_c35ltts_big fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt resume=none EXTRA=--set vocoder.causal=1 --set vocoder.lookahead=4 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --set vocoder.dim=1024 --set vocoder.intermediate_dim=2048
+training manifests (share of draws): /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv 69.2%, /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv 30.8%
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 43.0M; 4 rank(s) x batch 16 x 60960 samples
+[stage D] peak GPU memory (rank 0): 23.1 GiB
+[stage D] step 100/250000 lr=5.00e-05 d=1.5025 adv=1.7553 fm=0.1980 mel=2.6703 (70s)
+[stage D] step 200/250000 lr=1.00e-04 d=1.5113 adv=1.8787 fm=0.3673 mel=1.9910 (112s)
+[stage D] step 300/250000 lr=1.50e-04 d=1.4657 adv=1.9758 fm=0.3819 mel=1.9230 (157s)
+[stage D] step 400/250000 lr=2.00e-04 d=1.3683 adv=2.0091 fm=0.4345 mel=1.7935 (199s)
+[stage D] step 500/250000 lr=2.50e-04 d=1.6252 adv=1.7919 fm=0.3597 mel=1.7049 (250s)
+[stage D] step 600/250000 lr=3.00e-04 d=1.2457 adv=1.9907 fm=0.5404 mel=1.5915 (300s)
+[stage D] step 700/250000 lr=3.50e-04 d=1.2803 adv=1.9595 fm=0.4612 mel=1.6408 (345s)
+[stage D] step 800/250000 lr=4.00e-04 d=1.3631 adv=2.0001 fm=0.4326 mel=1.5276 (387s)
+[stage D] step 900/250000 lr=4.50e-04 d=1.4682 adv=2.1882 fm=0.3776 mel=1.6227 (430s)
+[stage D] step 1000/250000 lr=5.00e-04 d=1.3560 adv=2.3057 fm=0.3964 mel=1.5188 (477s)
+[stage D] step 1100/250000 lr=5.00e-04 d=1.3225 adv=2.4098 fm=0.3666 mel=1.5651 (521s)
+[stage D] step 1200/250000 lr=5.00e-04 d=1.2198 adv=2.3999 fm=0.4288 mel=1.4484 (563s)
+[stage D] step 1300/250000 lr=5.00e-04 d=1.2749 adv=2.3679 fm=0.3600 mel=1.4026 (619s)
+[stage D] step 1400/250000 lr=5.00e-04 d=1.5174 adv=1.9977 fm=0.3108 mel=1.3195 (679s)
+[stage D] step 1500/250000 lr=5.00e-04 d=1.3668 adv=1.8819 fm=0.3412 mel=1.3680 (729s)
+[stage D] step 1600/250000 lr=5.00e-04 d=1.3434 adv=2.0148 fm=0.3146 mel=1.3871 (777s)
+[stage D] step 1700/250000 lr=5.00e-04 d=1.2924 adv=2.0662 fm=0.3810 mel=1.4320 (849s)
+[stage D] step 1800/250000 lr=5.00e-04 d=1.2836 adv=1.9003 fm=0.3532 mel=1.3562 (900s)
+[stage D] step 1900/250000 lr=5.00e-04 d=1.4107 adv=1.9136 fm=0.3266 mel=1.3047 (946s)
+[stage D] step 2000/250000 lr=5.00e-04 d=1.3280 adv=1.8883 fm=0.3408 mel=1.2553 (990s)
+[stage D] step 2100/250000 lr=5.00e-04 d=1.2215 adv=2.0551 fm=0.3736 mel=1.3430 (1038s)
+[stage D] step 2200/250000 lr=5.00e-04 d=1.2949 adv=1.9496 fm=0.3661 mel=1.2838 (1082s)
+[stage D] step 2300/250000 lr=5.00e-04 d=1.3162 adv=2.0565 fm=0.3690 mel=1.3189 (1128s)
+[stage D] step 2400/250000 lr=5.00e-04 d=1.2291 adv=2.1385 fm=0.3893 mel=1.2120 (1176s)
+[stage D] step 2500/250000 lr=5.00e-04 d=1.3266 adv=1.9755 fm=0.3232 mel=1.2581 (1234s)
+[stage D] step 2600/250000 lr=5.00e-04 d=1.1837 adv=2.0328 fm=0.4115 mel=1.2983 (1302s)

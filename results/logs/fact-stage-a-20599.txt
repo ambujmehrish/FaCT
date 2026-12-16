@@ -1,0 +1,46 @@
+[provenance] job=20599 host=lrdn3008.leonardo.local start=2026-12-16T09:33:17Z
+[provenance] git_commit=672cd922f86f5ff7a398094cdb6a47417726e454 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=main25_c4_rd05 resume=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_rd05/step_0190000.pt --ablation-of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt --allow-change encoder.frame_stack --allow-change bottleneck.residual_capacity --allow-change train.grad_accum EXTRA=--same-global-batch --set train.grad_accum=2 --set encoder.frame_stack=2 --set bottleneck.residual_capacity=4
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+ablation of /leonardo_scratch/large/userexternal/amehrish/fact/runs/main_c8_rd05/step_0400000.pt: {'world_size': 8, 'shards': '/leonardo_scratch/large/userexternal/amehrish/fact/shards/train_v2', 'max_steps': 400000, 'grad_accum': 1, 'batch_size': 8}
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+reference config predates these fields (defaults used): ['distill', 'encoder.chunk_tokens', 'encoder.ssl_dim', 'encoder.ssl_layer', 'encoder.ssl_model', 'speaker.ref_mode']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+ablation changes: ['bottleneck.residual_capacity', 'encoder.frame_stack', 'train.grad_accum']
+Token rate: 25.00 Hz | params: {'encoder': 117480192, 'bottleneck': 40729, 'ctc_head': 13261314, 'decoder': 230153316, 'speaker': 733440, 'total': 362491140}
+[stage a] step 190050/400000 lr=1.65e-04 recon=0.1630 ctc=0.4827 ctc_infeasible=0.0000 kl=0.0000 f0=0.7139 energy=0.0919 leak_c2f=3.7331 leak_p2t=2.9908 loss=5.7789 (64.4s)
+[stage a] step 190100/400000 lr=1.65e-04 recon=0.3319 ctc=0.5690 ctc_infeasible=0.0000 kl=0.0000 f0=0.9264 energy=0.1553 leak_c2f=3.6762 leak_p2t=3.1418 loss=6.5298 (108.5s)
+[stage a] step 190150/400000 lr=1.65e-04 recon=0.2705 ctc=0.3385 ctc_infeasible=0.0000 kl=0.0000 f0=0.7193 energy=0.1368 leak_c2f=3.6305 leak_p2t=3.0155 loss=5.4651 (152.0s)
+[stage a] step 190200/400000 lr=1.65e-04 recon=0.2066 ctc=0.5226 ctc_infeasible=0.0000 kl=0.0000 f0=0.8380 energy=0.1013 leak_c2f=3.4162 leak_p2t=3.0402 loss=5.9420 (195.0s)
+[stage a] step 190250/400000 lr=1.65e-04 recon=0.2931 ctc=0.2132 ctc_infeasible=0.0000 kl=0.0000 f0=0.7930 energy=0.1188 leak_c2f=3.7824 leak_p2t=3.0013 loss=5.2362 (238.0s)
+[stage a] step 190300/400000 lr=1.65e-04 recon=0.2104 ctc=0.5516 ctc_infeasible=0.0000 kl=0.0000 f0=0.7243 energy=0.1046 leak_c2f=3.6740 leak_p2t=3.0162 loss=6.0392 (280.4s)
+[stage a] step 190350/400000 lr=1.64e-04 recon=0.5613 ctc=0.3565 ctc_infeasible=0.0000 kl=0.0000 f0=0.7881 energy=0.0960 leak_c2f=3.6887 leak_p2t=2.9356 loss=5.8271 (324.2s)
+[stage a] step 190400/400000 lr=1.64e-04 recon=0.2409 ctc=0.5053 ctc_infeasible=0.0000 kl=0.0000 f0=0.7029 energy=0.1017 leak_c2f=3.4850 leak_p2t=3.3057 loss=5.9569 (366.1s)
+[stage a] step 190450/400000 lr=1.64e-04 recon=0.2522 ctc=0.4756 ctc_infeasible=0.0000 kl=0.0000 f0=0.7382 energy=0.1050 leak_c2f=3.4507 leak_p2t=3.0344 loss=5.7647 (411.1s)
+[stage a] step 190500/400000 lr=1.64e-04 recon=0.2564 ctc=0.4170 ctc_infeasible=0.0000 kl=0.0000 f0=0.8101 energy=0.1023 leak_c2f=3.7728 leak_p2t=3.1217 loss=5.8672 (454.7s)
+[stage a] step 190550/400000 lr=1.64e-04 recon=0.4088 ctc=0.4009 ctc_infeasible=0.0000 kl=0.0000 f0=0.8562 energy=0.1258 leak_c2f=3.6084 leak_p2t=2.9409 loss=5.8684 (499.4s)
+[stage a] step 190600/400000 lr=1.64e-04 recon=0.2010 ctc=0.2941 ctc_infeasible=0.0000 kl=0.0000 f0=0.6361 energy=0.1206 leak_c2f=3.5208 leak_p2t=3.1054 loss=5.1532 (542.2s)
+[stage a] step 190650/400000 lr=1.64e-04 recon=0.2009 ctc=0.4801 ctc_infeasible=0.0000 kl=0.0000 f0=0.7790 energy=0.0980 leak_c2f=3.7146 leak_p2t=3.0667 loss=5.9087 (586.2s)
+[stage a] step 190700/400000 lr=1.64e-04 recon=0.2641 ctc=0.3330 ctc_infeasible=0.0000 kl=0.0000 f0=0.6970 energy=0.1178 leak_c2f=3.6068 leak_p2t=2.9978 loss=5.3801 (629.7s)
+[stage a] step 190750/400000 lr=1.64e-04 recon=0.3047 ctc=0.5171 ctc_infeasible=0.0000 kl=0.0000 f0=0.7690 energy=0.1075 leak_c2f=3.5078 leak_p2t=3.0584 loss=6.0157 (674.8s)
+[stage a] step 190800/400000 lr=1.64e-04 recon=0.3171 ctc=0.3022 ctc_infeasible=0.0000 kl=0.0000 f0=0.6502 energy=0.1074 leak_c2f=3.5948 leak_p2t=3.0150 loss=5.2862 (717.2s)
+[stage a] step 190850/400000 lr=1.64e-04 recon=0.2891 ctc=0.6109 ctc_infeasible=0.0000 kl=0.0000 f0=0.7130 energy=0.0941 leak_c2f=3.5100 leak_p2t=3.0728 loss=6.2203 (761.1s)
+[stage a] step 190900/400000 lr=1.64e-04 recon=0.2243 ctc=0.3663 ctc_infeasible=0.0000 kl=0.0000 f0=0.7166 energy=0.0985 leak_c2f=3.5692 leak_p2t=2.9892 loss=5.4177 (805.1s)
+[stage a] step 190950/400000 lr=1.64e-04 recon=0.1503 ctc=0.6390 ctc_infeasible=0.0000 kl=0.0000 f0=0.6974 energy=0.1123 leak_c2f=3.5793 leak_p2t=3.0920 loss=6.2126 (850.7s)
+[stage a] step 191000/400000 lr=1.64e-04 recon=0.2844 ctc=0.4363 ctc_infeasible=0.0000 kl=0.0000 f0=0.8048 energy=0.1274 leak_c2f=3.5729 leak_p2t=3.0533 loss=5.8385 (895.8s)
+[stage a] step 191050/400000 lr=1.64e-04 recon=0.1665 ctc=0.5080 ctc_infeasible=0.0000 kl=0.0000 f0=0.7800 energy=0.1009 leak_c2f=3.4986 leak_p2t=3.0285 loss=5.8349 (937.1s)
+[stage a] step 191100/400000 lr=1.64e-04 recon=0.2473 ctc=0.4480 ctc_infeasible=0.0000 kl=0.0000 f0=0.9128 energy=0.1474 leak_c2f=4.0322 leak_p2t=3.1210 loss=6.2282 (980.2s)
+[stage a] step 191150/400000 lr=1.64e-04 recon=0.2380 ctc=0.4502 ctc_infeasible=0.0000 kl=0.0000 f0=0.6948 energy=0.1104 leak_c2f=3.6973 leak_p2t=2.9786 loss=5.7317 (1023.9s)
+[stage a] step 191200/400000 lr=1.63e-04 recon=0.3288 ctc=0.5895 ctc_infeasible=0.0000 kl=0.0000 f0=0.6624 energy=0.1105 leak_c2f=3.6600 leak_p2t=3.1641 loss=6.2823 (1069.3s)
+[stage a] step 191250/400000 lr=1.63e-04 recon=0.1493 ctc=0.3446 ctc_infeasible=0.0000 kl=0.0000 f0=0.8201 energy=0.1365 leak_c2f=3.4709 leak_p2t=2.9827 loss=5.3666 (1113.6s)
+[stage a] step 191300/400000 lr=1.63e-04 recon=0.5095 ctc=0.4808 ctc_infeasible=0.0000 kl=0.0000 f0=0.7966 energy=0.1249 leak_c2f=3.5976 leak_p2t=3.0772 loss=6.2107 (1158.5s)
+[stage a] step 191350/400000 lr=1.63e-04 recon=0.2743 ctc=0.3124 ctc_infeasible=0.0000 kl=0.0000 f0=0.7619 energy=0.1190 leak_c2f=3.8331 leak_p2t=3.0519 loss=5.5350 (1201.8s)
+[stage a] step 191400/400000 lr=1.63e-04 recon=0.4006 ctc=0.6058 ctc_infeasible=0.0000 kl=0.0000 f0=0.6658 energy=0.1032 leak_c2f=3.4367 leak_p2t=3.1139 loss=6.2625 (1246.0s)
+[stage a] step 191450/400000 lr=1.63e-04 recon=0.2896 ctc=0.2273 ctc_infeasible=0.0000 kl=0.0000 f0=0.7548 energy=0.1191 leak_c2f=3.7767 leak_p2t=3.0229 loss=5.2453 (1291.5s)
