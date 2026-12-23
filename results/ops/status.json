@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-23T23:30:04",
+  "at": "2026-12-24T00:31:25",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -393,7 +393,8 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 8
+   "PENDING": 6,
+   "RUNNING": 1
   },
   "ended_24h": [
    {
@@ -469,6 +470,22 @@
     "state": "COMPLETED"
    },
    {
+    "elapsed": "00:26:32",
+    "end": "2026-12-24T00:19:06",
+    "exit": "0:0",
+    "jobid": "228820_0",
+    "name": "bbauth",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:22:17",
+    "end": "2026-12-24T00:14:51",
+    "exit": "1:0",
+    "jobid": "228820_1",
+    "name": "bbauth",
+    "state": "FAILED"
+   },
+   {
     "elapsed": "00:01:22",
     "end": "2026-12-23T23:20:53",
     "exit": "1:0",
@@ -486,26 +503,6 @@
    }
   ],
   "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "228820_[0-1]",
-    "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "2026-12-24T00:07:34",
-    "state": "PENDING",
-    "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "242756",
-    "name": "retrainfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "6:00:00"
-   },
    {
     "elapsed": "0:00",
     "jobid": "242760",
@@ -555,6 +552,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "24:01",
+    "jobid": "242756",
+    "name": "retrainfix",
+    "nodes": "1",
+    "reason_or_nodelist": "lrdn3266",
+    "start": "2026-12-24T00:07:25",
+    "state": "RUNNING",
+    "time_limit": "6:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12541,5 +12548,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-23T23:30:04"
+ "updated": "2026-12-24T00:31:25"
 }
