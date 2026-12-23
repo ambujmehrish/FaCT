@@ -202,3 +202,14 @@ only through a new, documented run, recorded below under "After the freeze".
     selected; decision left to the user.
   - Cost on IscrC_RHYME_0: 187.5K → 250K in 8 h 29 min (271 local h); the two
     dev evals 37 min each (about 10 local h).
+
+- **2026-12-23: wide causal decoder (43.0M, dim 1024 / FFN 2048) vs 17.3M**, both
+  `la4_c35ltts` recipe, 12.5 Hz `main_c8_rd05`, 250K. Dev (selection) only,
+  n = 1158, paired bootstrap 95% CI, wide minus 17.3M; no test evaluation run.
+  - Tokens only: WER -0.54* [-1.22, -0.01], UTMOS +0.063* [+0.051, +0.074],
+    SIM +0.003*, mel-L1 -0.006*, PESQ-WB +0.012*, STOI +0.006*, F0 RMSE -0.38 Hz*.
+  - Full: WER -0.12 (tie), UTMOS +0.069* [+0.056, +0.082], SIM tie, mel-L1
+    -0.006*, PESQ-WB +0.021*, STOI +0.006*, F0 RMSE tie.
+  - Reading: consistent but small. Decoder width alone does not close the
+    UTMOS gap to FocalCodec-Stream. Selected the wide decoder for the 25 Hz
+    FocalCodec-Stream comparison (the 17.3M rule is lifted only there).

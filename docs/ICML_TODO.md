@@ -511,3 +511,12 @@ User: "We need codec paper lets fix it first". Target: beat FocalCodec-Stream at
 Pushing needs `stage_a_1node.sbatch` added to IscrC_RHYME_0 in `ACCOUNT_SCRIPTS`.
 - 10 Dec: user approved both and lifted the 17.3M decoder rule for this comparison ("yes approved, queue both on RHYME"). Queued: `2026-12-10-rhyme-train-main25_c4_rd05-p1..p3`, `...-wavedec_main_c8_rd05_la4_c35ltts_big-p1..p3` and the two dev evals. `stage_a_1node.sbatch` may now name RHYME. The runner had been silent since 9 Dec 18:37; jobs are submitted only once it runs again.
 - 10 Dec: user asked to stage the single-stream ablation (factorization off, same encoder, data and bits) on HYMISS: `ops/staged/2026-12-10-hymiss-*`, not queued. Estimated about 2,300 + 950 + 60 local h. Decoder matches la4_c35ltts (causal 80 ms, mixed data, 17.3M) so the comparison isolates factorization. Dry-run validation: only the account rule fails, as expected.
+
+## 23 Dec: both RHYME runs finished during the login outage
+
+Leonardo logins were suspended from 16 Dec evening to 23 Dec (CINECA security issue); jobs ran, the runner could not push. User restarted the runner on 23 Dec (`FACT_ENV` must be exported first: `$WORK` now points to RHYME).
+- 25 Hz tokenizer `main25_c4_rd05`: 190K -> 400K over 20599 (24 h, to 286.6K), 20600 (24 h, resumed 285K, to 382.9K), 20601 (4.9 h, resumed 380K, finished 400K). About 53 h.
+- Wide decoder `la4_c35ltts_big` (43.0M): 20605 (24 h, 0 -> 123.2K), 20606 (about 15 h, resumed 122.5K, finished 250K), 20608 (exited at once, already at 250K). About 5,100 steps/h on the first node, about 8,300 on the second.
+- RHYME December use 281 -> 3,286 local h (of 6,153); total 8,664 of 56,000.
+- Dev, paired against the 17.3M `la4_c35ltts` (see FROZEN.md): the wide decoder is better on every metric but by little (UTMOS +0.06/+0.07). Width is not the main cause of the UTMOS gap to FocalCodec-Stream (test gap -0.31 LS / -0.13 Emilia full view).
+- 23 Dec, user: "cineca is up need to restart and queue". Queued the planned next step on RHYME: 25 Hz tokens, causal wide decoder with no lookahead (80 ms), mixed data, 250K (`2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p1/p2`, 24 h each, afterany) and its two dev evals (2 h each). Expected about 36-40 h, about 1,200 local h.
