@@ -33,27 +33,27 @@
    },
    {
     "account": "IscrC_RHYME_0",
-    "consumed": "5658",
-    "consumed_pct": "10.1",
+    "consumed": "8664",
+    "consumed_pct": "15.5",
     "end": "20270728",
-    "month_consumed": "281",
+    "month_consumed": "3286",
     "month_total": "6153",
     "start": "20261028",
     "total": "56000"
    },
    {
     "account": "IscrC_HYMISS",
-    "consumed": "2052",
-    "consumed_pct": "3.8",
+    "consumed": "2344",
+    "consumed_pct": "4.3",
     "end": "20270728",
-    "month_consumed": "1439",
+    "month_consumed": "1731",
     "month_total": "6006",
     "start": "20261028",
     "total": "54656"
    }
   ],
-  "at": "2026-12-16T19:29:11",
-  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                5658          5658            10.1          6153                281\nIscrC_HYMISS        20261028    20270728         54656                2052          2052             3.8          6006               1439\n"
+  "at": "2026-12-23T17:18:25",
+  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
   "2026-10-28-cancel-old-tts-chain": {
@@ -392,342 +392,9 @@
   }
  },
  "cluster": {
-  "counts": {
-   "PENDING": 10,
-   "RUNNING": 2
-  },
-  "ended_24h": [
-   {
-    "elapsed": "01:39:54",
-    "end": "2026-12-16T12:53:33",
-    "exit": "0:0",
-    "jobid": "86872",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:43",
-    "end": "2026-12-16T13:03:58",
-    "exit": "0:0",
-    "jobid": "86878",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:50",
-    "end": "2026-12-16T13:14:35",
-    "exit": "0:0",
-    "jobid": "86885",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:27:35",
-    "end": "2026-12-16T11:41:14",
-    "exit": "0:0",
-    "jobid": "86892",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:30",
-    "end": "2026-12-16T11:44:12",
-    "exit": "0:0",
-    "jobid": "86899",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:19",
-    "end": "2026-12-16T11:47:07",
-    "exit": "0:0",
-    "jobid": "86905",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:29:36",
-    "end": "2026-12-16T11:43:15",
-    "exit": "0:0",
-    "jobid": "86909",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:24",
-    "end": "2026-12-16T11:47:12",
-    "exit": "0:0",
-    "jobid": "86914",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:12",
-    "end": "2026-12-16T11:48:55",
-    "exit": "0:0",
-    "jobid": "86928",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:30:19",
-    "end": "2026-12-16T11:43:58",
-    "exit": "0:0",
-    "jobid": "86940",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:18",
-    "end": "2026-12-16T11:47:06",
-    "exit": "0:0",
-    "jobid": "86942",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:17",
-    "end": "2026-12-16T11:49:00",
-    "exit": "0:0",
-    "jobid": "86944",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:37:50",
-    "end": "2026-12-16T11:51:29",
-    "exit": "0:0",
-    "jobid": "86947",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:47",
-    "end": "2026-12-16T11:54:27",
-    "exit": "0:0",
-    "jobid": "86957",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:32",
-    "end": "2026-12-16T12:01:53",
-    "exit": "0:0",
-    "jobid": "86958",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:06:29",
-    "end": "2026-12-16T11:20:08",
-    "exit": "0:0",
-    "jobid": "86964",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:36:42",
-    "end": "2026-12-16T13:55:07",
-    "exit": "0:0",
-    "jobid": "87016",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:06:18",
-    "end": "2026-12-16T14:02:51",
-    "exit": "0:0",
-    "jobid": "87025",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:23:24",
-    "end": "2026-12-16T14:27:45",
-    "exit": "0:0",
-    "jobid": "87030",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:23:06",
-    "end": "2026-12-16T14:27:27",
-    "exit": "0:0",
-    "jobid": "87035",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:22:45",
-    "end": "2026-12-16T14:27:06",
-    "exit": "0:0",
-    "jobid": "87037",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:23:06",
-    "end": "2026-12-16T14:27:27",
-    "exit": "0:0",
-    "jobid": "87043",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:22:34",
-    "end": "2026-12-16T14:26:55",
-    "exit": "0:0",
-    "jobid": "87050",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:05:44",
-    "end": "2026-12-16T14:40:05",
-    "exit": "0:0",
-    "jobid": "87054",
-    "name": "echo_restore_gpu",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:53",
-    "end": "2026-12-16T14:43:08",
-    "exit": "1:0",
-    "jobid": "87058",
-    "name": "echo_restore_cpu",
-    "state": "FAILED"
-   },
-   {
-    "elapsed": "00:00:28",
-    "end": "2026-12-16T15:01:16",
-    "exit": "0:0",
-    "jobid": "98106",
-    "name": "echo_restore_cpu",
-    "state": "COMPLETED"
-   }
-  ],
-  "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "31302",
-    "name": "retrainfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "5:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "31301",
-    "name": "retrainfix",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "5:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "31304",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "31303",
-    "name": "ablev",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20610",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "2:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20609",
-    "name": "fact-eval-base",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "2:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20601",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "8:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20608",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20606",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "20600",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "8:56:12",
-    "jobid": "20599",
-    "name": "fact-stage-a",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3008",
-    "start": "2026-12-16T10:33:11",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "8:56:12",
-    "jobid": "20605",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3021",
-    "start": "2026-12-16T10:33:11",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   }
-  ]
+  "counts": {},
+  "ended_24h": [],
+  "squeue": []
  },
  "holds": {
   "2026-10-30-hold-all-fact": {
@@ -12530,117 +12197,117 @@
    "waiting_for": null
   },
   "2026-12-10-rhyme-dev-la4_c35ltts_big-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20609",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-dev-la4_c35ltts_big-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20610",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-main25_c4_rd05-p1": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20599",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-main25_c4_rd05-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20600",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-main25_c4_rd05-p3": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20601",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p1": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20605",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "TIMEOUT"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20606",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   },
   "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-23T17:18:25",
+   "finished": "2026-12-23T17:18:25",
    "invalid": null,
    "jobid": "20608",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
   }
  },
- "updated": "2026-12-16T19:29:11"
+ "updated": "2026-12-23T17:18:25"
 }
