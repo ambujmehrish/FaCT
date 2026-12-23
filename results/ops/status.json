@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-23T17:18:25",
+  "at": "2026-12-23T18:20:28",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -392,9 +392,145 @@
   }
  },
  "cluster": {
-  "counts": {},
-  "ended_24h": [],
-  "squeue": []
+  "counts": {
+   "PENDING": 10
+  },
+  "ended_24h": [
+   {
+    "elapsed": "00:22:44",
+    "end": "2026-12-23T17:44:13",
+    "exit": "0:0",
+    "jobid": "228812",
+    "name": "reenc_ac",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:05:59",
+    "end": "2026-12-23T17:30:30",
+    "exit": "0:0",
+    "jobid": "228815",
+    "name": "retrainfix",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:35:07",
+    "end": "2026-12-23T18:19:22",
+    "exit": "0:0",
+    "jobid": "228816",
+    "name": "audio_farms",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:10:25",
+    "end": "2026-12-23T17:34:56",
+    "exit": "0:0",
+    "jobid": "228814_0",
+    "name": "bbauth",
+    "state": "COMPLETED"
+   }
+  ],
+  "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "228817_[1]",
+    "name": "fsparity",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "228813",
+    "name": "evalfix",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "228820_[0-1]",
+    "name": "bbauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "228818_[1-2]",
+    "name": "rrswap",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "228821_[0-1]",
+    "name": "bbauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(None)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "228819_[4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(None)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229194",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229199",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229197",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229195",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   }
+  ]
  },
  "holds": {
   "2026-10-30-hold-all-fact": {
@@ -1537,7 +1673,11 @@
   "2026-12-10-rhyme-train-main25_c4_rd05-p3",
   "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p1",
   "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p2",
-  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3"
+  "2026-12-10-rhyme-train-wavedec_main_c8_rd05_la4_c35ltts_big-p3",
+  "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-discrete_only",
+  "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-full",
+  "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p1",
+  "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p2"
  ],
  "requests": {
   "2026-10-24-devwave-main_c8_rd05-discrete_only": {
@@ -12307,7 +12447,63 @@
    "submit_error": null,
    "submitted": "2026-12-15T09:55:51",
    "waiting_for": null
+  },
+  "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-discrete_only": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "229197",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-23T17:23:56",
+   "waiting_for": null
+  },
+  "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-full": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "229199",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-23T17:23:56",
+   "waiting_for": null
+  },
+  "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p1": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "229194",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-23T17:23:56",
+   "waiting_for": null
+  },
+  "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p2": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "229195",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-23T17:23:56",
+   "waiting_for": null
   }
  },
- "updated": "2026-12-23T17:18:25"
+ "updated": "2026-12-23T18:20:28"
 }
