@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-23T22:27:43",
+  "at": "2026-12-23T23:30:04",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 11
+   "PENDING": 8
   },
   "ended_24h": [
    {
@@ -443,6 +443,46 @@
     "jobid": "228817_1",
     "name": "fsparity",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:05:24",
+    "end": "2026-12-23T23:24:55",
+    "exit": "0:0",
+    "jobid": "228818_1",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:05:41",
+    "end": "2026-12-23T23:25:12",
+    "exit": "0:0",
+    "jobid": "228818_2",
+    "name": "rrswap",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:03:46",
+    "end": "2026-12-23T23:23:17",
+    "exit": "0:0",
+    "jobid": "228819_4",
+    "name": "pmrlrel",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:01:22",
+    "end": "2026-12-23T23:20:53",
+    "exit": "1:0",
+    "jobid": "228821_0",
+    "name": "bbauth",
+    "state": "FAILED"
+   },
+   {
+    "elapsed": "00:01:21",
+    "end": "2026-12-23T23:20:52",
+    "exit": "1:0",
+    "jobid": "228821_1",
+    "name": "bbauth",
+    "state": "FAILED"
    }
   ],
   "squeue": [
@@ -452,39 +492,9 @@
     "name": "bbauth",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T00:07:34",
     "state": "PENDING",
     "time_limit": "4:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "228818_[1-2]",
-    "name": "rrswap",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "228821_[0-1]",
-    "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "228819_[4]",
-    "name": "pmrlrel",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
    },
    {
     "elapsed": "0:00",
@@ -12531,5 +12541,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-23T22:27:43"
+ "updated": "2026-12-23T23:30:04"
 }
