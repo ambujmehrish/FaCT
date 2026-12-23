@@ -42,7 +42,7 @@ def algorithmic_latency_ms(fact_cfg, voc_cfg) -> float | None:
 
 
 @torch.no_grad()
-def measure_ms(fact, gen, mel_fn, ref_mel: torch.Tensor, n_samples: int, probe_from: int,
+def measure_ms(fact, gen, mel_fn, ref_mel: torch.Tensor, wav: torch.Tensor, probe_from: int,
                probe_len: int, step: int = 60) -> float:
     """Worst-case lookahead found by perturbing one input sample at a time
     and finding the earliest output sample that changes (ms). ref_mel: a
@@ -51,7 +51,7 @@ def measure_ms(fact, gen, mel_fn, ref_mel: torch.Tensor, n_samples: int, probe_f
     from ..train.stage_d_wave_decoder import fact_condition
     s = fact.cfg.encoder.frame_stack
     sr = fact.cfg.audio.sample_rate
-    wav = 0.1 * torch.randn(1, n_samples, generator=torch.Generator().manual_seed(0))
+    wav = wav.reshape(1, -1)
 
     def run(w):
         mel = mel_fn(w)

@@ -180,6 +180,8 @@ class FaCTVocoded(_SpeakerRef):
         if sampler not in ("fm", "shortcut"):
             raise ValueError(f"sampler must be fm or shortcut, got {sampler!r}")
         ck = torch.load(ckpt, map_location="cpu", weights_only=True)
+        from ..realdata import require_real_checkpoint
+        require_real_checkpoint(ck, ckpt)
         cfg = FaCTConfig.from_dict(ck["config"])
         self.model = FaCT(cfg)
         self.model.load_state_dict(ck["model"])

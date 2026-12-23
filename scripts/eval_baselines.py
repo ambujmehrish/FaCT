@@ -317,8 +317,12 @@ def main() -> None:
         path = args.out / f"{spec_label(name)}.json"
         if args.quality_only:
             r = merge_quality(path, r)
+        from fact.eval import eval_set
         from fact.provenance import provenance
+        from fact.realdata import file_fingerprint
         r["provenance"] = provenance()
+        r["data"] = {"eval_set": eval_set.LAST_DATA_CHECK,
+                     "manifest": file_fingerprint(args.eval_manifest) if args.eval_manifest else None}
         path.write_text(json.dumps(r, indent=2), encoding="utf-8")
         results.append(r)
         print(json.dumps(r["aggregate"], indent=2))

@@ -275,6 +275,8 @@ def main() -> None:
     args = ap.parse_args()
 
     ckpt = torch.load(args.ckpt, map_location="cpu", weights_only=True)
+    from fact.realdata import require_real_checkpoint
+    require_real_checkpoint(ckpt, args.ckpt)
     # A sweep arm's checkpoint differs from --config in the swept field;
     # the checkpoint's own config is the one it was trained with.
     if "config" in ckpt:

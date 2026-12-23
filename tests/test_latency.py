@@ -30,7 +30,7 @@ def test_formula_matches_measurement(la, expected):
     assert algorithmic_latency_ms(cfg, vc) == pytest.approx(expected)
     mel_fn = LogMelSpectrogram(cfg.audio)
     ref = mel_fn(0.1 * torch.randn(1, 48_000, generator=torch.Generator().manual_seed(1)))
-    got = measure_ms(fact, gen, mel_fn, ref, n_samples=480 * 120, probe_from=480 * 60, probe_len=1920, step=60)
+    got = measure_ms(fact, gen, mel_fn, ref, 0.1 * torch.randn(1, 480 * 120, generator=torch.Generator().manual_seed(0)), probe_from=480 * 60, probe_len=1920, step=60)
     # The formula is an upper bound. On a 60-sample (2.5 ms) probe grid, with
     # the Hann window exactly 0 at its edges, the worst case found sits within
     # 7.5 ms below it, never above.
@@ -44,7 +44,7 @@ def test_higher_token_rates_cut_the_token_wait(stack, rate, expected):
     assert cfg.token_rate_hz == rate and algorithmic_latency_ms(cfg, vc) == pytest.approx(expected)
     mel_fn = LogMelSpectrogram(cfg.audio)
     ref = mel_fn(0.1 * torch.randn(1, 48_000, generator=torch.Generator().manual_seed(1)))
-    got = measure_ms(fact, gen, mel_fn, ref, n_samples=480 * 120, probe_from=480 * 60, probe_len=1920, step=60)
+    got = measure_ms(fact, gen, mel_fn, ref, 0.1 * torch.randn(1, 480 * 120, generator=torch.Generator().manual_seed(0)), probe_from=480 * 60, probe_len=1920, step=60)
     assert expected - 7.5 - 1e-6 <= got <= expected + 1e-6
 
 

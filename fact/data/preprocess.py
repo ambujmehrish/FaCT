@@ -375,6 +375,8 @@ def main() -> None:
         return
     if not args.manifest:
         ap.error("--manifest is required unless --stats-only")
+    from ..realdata import check_training_manifests
+    check_training_manifests(args.manifest, cfg.audio.sample_rate, args.out)
     preprocess(args.manifest, args.out, cfg, args.shard_size, args.workers,
                args.min_sec, args.max_sec, args.f0, args.max_drop_rate,
                shard_prefix=args.shard_prefix, skip_stats=args.skip_stats,

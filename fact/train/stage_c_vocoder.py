@@ -29,6 +29,7 @@ import torch.distributed as dist
 from torch.utils.data import DataLoader
 
 from ..config import FaCTConfig
+from ..realdata import check_training_manifests, refuse_test_flags
 from ..modules.mel import LogMelSpectrogram
 from ..vocoder.data import RandomSegments, load_dev_utterances
 from ..vocoder.model import (Generator, MelLoss, VocoderConfig, build_discriminators,
@@ -105,6 +106,7 @@ def main() -> None:
     ap.add_argument("--num-workers", type=int, default=0)
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
+    refuse_test_flags(tiny=args.tiny)
 
     if args.tiny:
         vc = tiny_vocoder_config()
@@ -156,6 +158,8 @@ def main() -> None:
         ids = [int(os.environ.get("LOCAL_RANK", 0))] if device.startswith("cuda") else None
         g_net, mpd_net, mrd_net = DDP(gen, device_ids=ids), DDP(mpd, device_ids=ids), DDP(mrd, device_ids=ids)
 
+    check_training_manifests([args.manifest, args.dev_manifest], vc.audio.sample_rate,
+                             args.ckpt_dir, rank, log)
     ds = RandomSegments(args.manifest, vc.audio.sample_rate, vc.segment_samples, vc.seed,
                         rank=rank, step_offset=step, gain_db=vc.gain_db)
     loader = DataLoader(ds, batch_size=vc.batch_size, num_workers=args.num_workers,

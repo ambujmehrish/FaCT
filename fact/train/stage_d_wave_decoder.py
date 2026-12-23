@@ -47,6 +47,7 @@ import torch
 from torch.utils.data import DataLoader
 
 from ..config import FaCTConfig
+from ..realdata import check_training_manifests, refuse_test_flags, require_real_checkpoint
 from ..model import FaCT
 from ..modules.mel import LogMelSpectrogram
 from ..modules.ssl import batch_features_for, features_for, ssl_for_config
@@ -61,6 +62,7 @@ from .trainer import cosine_lr, ddp_env, setup_distributed
 
 def load_fact_frozen(path: str, device: str) -> FaCT:
     ck = torch.load(path, map_location="cpu", weights_only=True)
+    require_real_checkpoint(ck, path)
     model = FaCT(FaCTConfig.from_dict(ck["config"]))
     model.load_state_dict(ck["model"])
     model = model.to(device).eval()
@@ -168,6 +170,7 @@ def main() -> None:
                     help="frozen SV model for that loss; never the evaluation one")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
+    refuse_test_flags(tiny=args.tiny)
     if args.spk_loss_coef < 0:
         raise SystemExit("--spk-loss-coef must be >= 0")
 
@@ -250,6 +253,8 @@ def main() -> None:
         g_net, mpd_net, mrd_net = DDP(gen, device_ids=ids), DDP(mpd, device_ids=ids), DDP(mrd, device_ids=ids)
 
     max_seg = int(args.context_seconds * vc.audio.sample_rate) if args.utterance_context else None
+    check_training_manifests([args.manifest, args.dev_manifest], vc.audio.sample_rate,
+                             args.ckpt_dir, rank, log)
     ds = RandomSegments(args.manifest, vc.audio.sample_rate, vc.segment_samples, vc.seed,
                         rank=rank, step_offset=step, gain_db=vc.gain_db, max_segment=max_seg)
     loader = DataLoader(ds, batch_size=vc.batch_size, num_workers=args.num_workers,

@@ -99,6 +99,8 @@ def main() -> None:
     args = ap.parse_args()
 
     ckpt = torch.load(args.ckpt, map_location="cpu", weights_only=True)
+    from fact.realdata import require_real_checkpoint
+    require_real_checkpoint(ckpt, args.ckpt)
     cfg = FaCTConfig.from_dict(ckpt["config"])
     check_mel_space(cfg.audio)
     model = FaCT(cfg)

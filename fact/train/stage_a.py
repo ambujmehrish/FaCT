@@ -16,6 +16,7 @@ import torch
 from torch.utils.data import DataLoader
 
 from ..config import FaCTConfig, tiny_config
+from ..realdata import refuse_test_flags, require_real_checkpoint
 from ..model import FaCT
 from .trainer import Trainer, ddp_env, setup_distributed
 
@@ -156,6 +157,7 @@ def main() -> None:
                     help="proceed even if config mel stats differ from shards")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
+    refuse_test_flags(synthetic=args.synthetic, tiny=args.tiny)
 
     ref_run = None
     ref_cfg_dict = None
@@ -172,6 +174,7 @@ def main() -> None:
         if args.mel_stats_from_shards:
             scope += ("audio.mel_mean", "audio.mel_std")
         ref = torch.load(args.ablation_of, map_location="cpu", weights_only=True)
+        require_real_checkpoint(ref, args.ablation_of)
         ref_cfg_dict, ref_run = ref["config"], dict(ref.get("run") or {})
         if not ref_run:
             raise SystemExit(f"--ablation-of {args.ablation_of}: the checkpoint records no run settings")
@@ -187,6 +190,7 @@ def main() -> None:
         if args.tiny or args.config or args.set or args.init_from:
             ap.error("--match-run takes the reference's config: no --config/--set/--tiny/--init-from")
         ref = torch.load(args.match_run, map_location="cpu", weights_only=True)
+        require_real_checkpoint(ref, args.match_run)
         cfg, ref_run = FaCTConfig.from_dict(ref["config"]), dict(ref.get("run") or {})
         if not ref_run:
             raise SystemExit(f"--match-run {args.match_run}: the checkpoint records no run settings")
@@ -202,8 +206,9 @@ def main() -> None:
         pass
     elif args.config and args.config.endswith(".pt"):
         # Exactly the config another run was trained with (+ --set overrides).
-        cfg = FaCTConfig.from_dict(torch.load(args.config, map_location="cpu",
-                                              weights_only=True)["config"])
+        ref = torch.load(args.config, map_location="cpu", weights_only=True)
+        require_real_checkpoint(ref, args.config)
+        cfg = FaCTConfig.from_dict(ref["config"])
     elif args.config:
         cfg = FaCTConfig.from_yaml(args.config)
     else:

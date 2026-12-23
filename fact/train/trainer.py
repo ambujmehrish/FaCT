@@ -285,6 +285,8 @@ class Trainer:
         optimizer, step 0, this run's config. Only the distillation head may
         be missing from the checkpoint; any other mismatch aborts."""
         ckpt = torch.load(path, map_location=self.device, weights_only=True)
+        from ..realdata import require_real_checkpoint
+        require_real_checkpoint(ckpt, path)
         res = self.model.load_state_dict(ckpt["model"], strict=False)
         bad_missing = [k for k in res.missing_keys if not k.startswith("distill_head.")]
         if bad_missing or res.unexpected_keys:

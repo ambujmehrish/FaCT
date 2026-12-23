@@ -6,6 +6,17 @@ from pathlib import Path
 
 import torch
 
+from ..realdata import check_speech_set
+
+LAST_DATA_CHECK: dict | None = None
+
+
+def _checked(items, source):
+    global LAST_DATA_CHECK
+    LAST_DATA_CHECK = check_speech_set(items, source)
+    print(f"[data] {source}: {LAST_DATA_CHECK}", flush=True)
+    return items
+
 
 def load_eval_wavs(eval_dir: Path, limit: int | None) -> list[tuple[str, torch.Tensor, int]]:
     import soundfile as sf
@@ -20,7 +31,7 @@ def load_eval_wavs(eval_dir: Path, limit: int | None) -> list[tuple[str, torch.T
         if wav.ndim > 1:
             wav = wav.mean(axis=1)
         out.append((str(p.relative_to(eval_dir)), torch.from_numpy(wav), sr))
-    return out
+    return _checked(out, eval_dir)
 
 
 def load_eval_manifest(manifest: Path, limit: int | None,
@@ -43,7 +54,7 @@ def load_eval_manifest(manifest: Path, limit: int | None,
                 break
     if not out:
         raise FileNotFoundError(f"no entries in {manifest}")
-    return out
+    return _checked(out, manifest)
 
 
 def load_transcripts(eval_dir: Path | None = None,

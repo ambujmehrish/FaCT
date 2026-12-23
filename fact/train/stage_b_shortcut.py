@@ -17,6 +17,7 @@ import torch
 
 from ..config import FaCTConfig, tiny_config
 from ..model import FaCT
+from ..realdata import refuse_test_flags, require_real_checkpoint
 from .stage_a import build_loader
 from .trainer import Trainer, setup_distributed
 
@@ -37,8 +38,11 @@ def main() -> None:
     ap.add_argument("--allow-stats-mismatch", action="store_true")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
+    refuse_test_flags(synthetic=args.synthetic, tiny=args.tiny)
 
     init_ckpt = torch.load(args.init, map_location="cpu", weights_only=True) if args.init else None
+    if init_ckpt is not None:
+        require_real_checkpoint(init_ckpt, args.init)
     if init_ckpt is not None and "config" in init_ckpt:
         # Stage B must use the stage-A run's exact config (residual capacity
         # sets the channel noise, residual dropout must stay on, ...), not
