@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-24T16:56:33",
+  "at": "2026-12-24T17:59:04",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -397,14 +397,6 @@
   },
   "ended_24h": [
    {
-    "elapsed": "00:22:44",
-    "end": "2026-12-23T17:44:13",
-    "exit": "0:0",
-    "jobid": "228812",
-    "name": "reenc_ac",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:10:54",
     "end": "2026-12-23T20:08:12",
     "exit": "0:0",
@@ -413,27 +405,11 @@
     "state": "COMPLETED"
    },
    {
-    "elapsed": "00:05:59",
-    "end": "2026-12-23T17:30:30",
-    "exit": "0:0",
-    "jobid": "228815",
-    "name": "retrainfix",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:35:07",
     "end": "2026-12-23T18:19:22",
     "exit": "0:0",
     "jobid": "228816",
     "name": "audio_farms",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:10:25",
-    "end": "2026-12-23T17:34:56",
-    "exit": "0:0",
-    "jobid": "228814_0",
-    "name": "bbauth",
     "state": "COMPLETED"
    },
    {
@@ -556,7 +532,7 @@
     "name": "q_2026-12-24a-cone-lorentz-check",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:00:00"
    },
@@ -566,7 +542,7 @@
     "name": "q_2026-12-24a-cone-euclid-check",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:00:00"
    },
@@ -576,7 +552,7 @@
     "name": "ablev",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:15:00"
    },
@@ -586,7 +562,17 @@
     "name": "pmrlrel",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "274023_[4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:30:00"
    },
@@ -596,19 +582,9 @@
     "name": "bbauth",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "274023_[4]",
-    "name": "pmrlrel",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1:30:00"
    },
    {
     "elapsed": "0:00",
@@ -616,7 +592,7 @@
     "name": "anetaudio",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1:15:00"
    },
@@ -636,7 +612,7 @@
     "name": "fact-wavedec",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
+    "start": "2026-12-24T17:59:09",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
    },
@@ -12655,5 +12631,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-24T16:56:33"
+ "updated": "2026-12-24T17:59:04"
 }
