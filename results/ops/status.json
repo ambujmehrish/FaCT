@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-24T08:40:37",
+  "at": "2026-12-24T09:42:53",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 5
+   "PENDING": 11
   },
   "ended_24h": [
    {
@@ -515,9 +515,111 @@
     "jobid": "242762",
     "name": "count_params",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:04:02",
+    "end": "2026-12-24T08:52:32",
+    "exit": "0:0",
+    "jobid": "273809",
+    "name": "analyze_dumps",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:48",
+    "end": "2026-12-24T08:54:02",
+    "exit": "0:0",
+    "jobid": "273810",
+    "name": "audit_real",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:46",
+    "end": "2026-12-24T09:09:58",
+    "exit": "0:0",
+    "jobid": "274106",
+    "name": "audit_real",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:31:17",
+    "end": "2026-12-24T09:40:29",
+    "exit": "0:0",
+    "jobid": "274118",
+    "name": "data_age",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "242760",
+    "name": "ablev",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:15:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "273811_[0-3]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "274090_[0]",
+    "name": "bbauth",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "274023_[4]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "274102_[0-2]",
+    "name": "anetaudio",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:15:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "274094_[2]",
+    "name": "pmrlrel",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229194",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
    {
     "elapsed": "0:00",
     "jobid": "229199",
@@ -550,23 +652,13 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "242760",
-    "name": "ablev",
+    "jobid": "273807",
+    "name": "analyze_dumps",
     "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
+    "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "229194",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
+    "time_limit": "30:00"
    }
   ]
  },
@@ -12543,5 +12635,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-24T08:40:37"
+ "updated": "2026-12-24T09:42:53"
 }
