@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-26T04:45:28",
+  "at": "2026-12-26T05:47:53",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                8664          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                2344          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -393,8 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 7,
-   "RUNNING": 5
+   "PENDING": 7
   },
   "ended_24h": [
    {
@@ -422,19 +421,43 @@
     "state": "COMPLETED"
    },
    {
-    "elapsed": "00:08:48",
-    "end": "2026-12-25T05:46:46",
+    "elapsed": "00:09:44",
+    "end": "2026-12-26T04:47:37",
     "exit": "0:0",
-    "jobid": "275524",
-    "name": "q_2026-12-24a-cone-euclid-check",
+    "jobid": "273811_1",
+    "name": "pmrlrel",
     "state": "COMPLETED"
    },
    {
-    "elapsed": "00:08:48",
-    "end": "2026-12-25T05:46:46",
+    "elapsed": "00:26:48",
+    "end": "2026-12-26T05:07:44",
     "exit": "0:0",
-    "jobid": "275525",
-    "name": "q_2026-12-24a-cone-lorentz-check",
+    "jobid": "274090_0",
+    "name": "bbauth",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:24:51",
+    "end": "2026-12-26T05:05:47",
+    "exit": "0:0",
+    "jobid": "274102_0",
+    "name": "anetaudio",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:23:36",
+    "end": "2026-12-26T05:04:32",
+    "exit": "0:0",
+    "jobid": "274102_1",
+    "name": "anetaudio",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:23:53",
+    "end": "2026-12-26T05:08:46",
+    "exit": "0:0",
+    "jobid": "274102_2",
+    "name": "anetaudio",
     "state": "COMPLETED"
    },
    {
@@ -524,56 +547,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "7:37",
-    "jobid": "273811_1",
-    "name": "pmrlrel",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3415",
-    "start": "2026-12-26T04:37:53",
-    "state": "RUNNING",
-    "time_limit": "1:30:00"
-   },
-   {
-    "elapsed": "4:34",
-    "jobid": "274090_0",
-    "name": "bbauth",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3307",
-    "start": "2026-12-26T04:40:56",
-    "state": "RUNNING",
-    "time_limit": "1:00:00"
-   },
-   {
-    "elapsed": "0:37",
-    "jobid": "274102_2",
-    "name": "anetaudio",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3207",
-    "start": "2026-12-26T04:44:53",
-    "state": "RUNNING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "4:34",
-    "jobid": "274102_0",
-    "name": "anetaudio",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3380",
-    "start": "2026-12-26T04:40:56",
-    "state": "RUNNING",
-    "time_limit": "1:15:00"
-   },
-   {
-    "elapsed": "4:34",
-    "jobid": "274102_1",
-    "name": "anetaudio",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn3391",
-    "start": "2026-12-26T04:40:56",
-    "state": "RUNNING",
-    "time_limit": "1:15:00"
    }
   ]
  },
@@ -12550,5 +12523,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-26T04:45:28"
+ "updated": "2026-12-26T05:47:53"
 }
