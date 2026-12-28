@@ -213,3 +213,18 @@ only through a new, documented run, recorded below under "After the freeze".
   - Reading: consistent but small. Decoder width alone does not close the
     UTMOS gap to FocalCodec-Stream. Selected the wide decoder for the 25 Hz
     FocalCodec-Stream comparison (the 17.3M rule is lifted only there).
+
+- **2026-12-28: price of causality recomputed with the padding-fixed non-causal arm** (table only,
+  no new runs; `results/tables/price_of_causality.md`). Full view, non-causal minus causal, flow
+  decoder, T=0.3 / CFG=2.0: LibriSpeech ΔWER −7.12 → −7.23 [−8.09, −6.44]*, Emilia −4.93 →
+  −4.91 [−5.44, −4.40]*; tokens only −11.81* / −9.45*. The script reproduces the old numbers from
+  the bug-trained arm.
+- **2026-12-28: consistency scores** (Shu et al. 2020, adapted; `results/tables/consistency_scores.md`,
+  from the existing swap tests). c(prosody; pitch) = 1.000 for FaCT and FACodec alike (content
+  codes never move pitch). Share of a ±4 st shift reproduced by swapping only the prosody codes:
+  FaCT LS 0.947 (tokens only) / 0.939 (full); FACodec 0.773 LS / 0.828 Emilia without detail codes,
+  0.002 / 0.003 with all codes. ΔWER of the prosody swap vs recon: FaCT +0.16 / +0.02 (ties);
+  FACodec +0.13 to +0.53 (significant in 3 of 4 rows).
+- **2026-12-28: FocalCodec-Stream latency on our definition: 80 ms** (code at 912b7f2: block-chunked
+  attention, 4 frames of 20 ms, everything else left-padded). Speaker-vector cost: 4,096 bits
+  (float16) per vector. Both in `results/tables/latency_bits.md`.

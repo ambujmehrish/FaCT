@@ -524,3 +524,7 @@ Leonardo logins were suspended from 16 Dec evening to 23 Dec (CINECA security is
 ## 23 Dec: real-data guards (`fact/realdata.py`)
 
 User: "every experiment should run on real data ... proper checks to ensure data used is real". Audit: no queue request, job script, log or result file (129 with recorded argv) ever used `--synthetic` or `--tiny`. Added: test-only modes refused unless FACT_TEST_MODE=1 and not a Slurm job; FaCT checkpoints trained on synthetic data or under 5M parameters refused by every consumer; eval sets and training/preprocessing manifests must look like recorded speech (checked on 73 LibriSpeech utterances, and refusing noise, tones, silence, repeats), with manifest sha256 and the check written to `<ckpt>/data_check.jsonl` and to eval result JSONs (`data`). `measure_ms` takes a given waveform. Codec frame rates are still measured on a noise probe (token count depends only on length).
+
+## 28 Dec: no-GPU items done
+
+User: "do the no-GPU items now". Done, no jobs queued: price of causality recomputed with the padding-fixed rows (CLAIMS section 7 updated); Shu et al. consistency scores from the existing swap tests; FocalCodec-Stream latency on our definition (80 ms, from its code); speaker-vector bit accounting. Tables in `results/tables/{price_of_causality,consistency_scores,latency_bits}.md`, numbers in FROZEN.md. Still needs GPU: decoding with an 8/4-bit speaker vector; a perturbation check of FocalCodec-Stream's latency (optional).

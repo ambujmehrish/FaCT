@@ -164,8 +164,12 @@ bitrate.
 | Emilia, tokens only | +1.21 [+0.79, +1.65]* | −0.41* | −0.010* |
 
 **State alongside.**
-- **Latency:** FocalCodec-Stream's latency must be stated on the same
-  worst-case definition; it may be lower than FaCT's.
+- **Latency:** on the same worst-case definition FocalCodec-Stream is 80 ms
+  (from its code, `results/tables/latency_bits.md`), against 200 ms for la4. State
+  this; only the 25 Hz la0 model (80 ms) matches it.
+- **Speaker vector:** one 256-d float16 vector (4,096 bits) per speaker is side
+  information the baselines do not get; its amortized cost is in
+  `results/tables/latency_bits.md`.
 - **Audio quality:** FocalCodec-Stream is better on UTMOS everywhere.
 - **LibriTTS-trained decoders:** they narrow the UTMOS gap (la4 −0.25 on
   LibriSpeech, la8 −0.03 on Emilia) but are not the dev-selected rows. They are
@@ -185,12 +189,18 @@ than Mimi-2 (0.275 kbps), causal decoder or not.
 
 ## 7. Ablations (price of causality and others)
 
-**Example.** Non-causal vs causal with the same flow decoder at the dev-selected
-setting: LibriSpeech ΔWER −7.12 [−8.03, −6.24]*, Emilia −4.93*.
+**Example (2026-12-28, padding-fixed non-causal arm).** Non-causal vs causal with
+the same flow decoder at the dev-selected setting (T=0.3, CFG=2.0), full view:
+LibriSpeech ΔWER −7.23 [−8.09, −6.44]*, Emilia −4.91 [−5.44, −4.40]*; tokens only
+−11.81* / −9.45*. Table: `results/tables/price_of_causality.md`
+(`scripts/price_of_causality.py`, which reproduces the old −7.12 / −4.93 from the
+bug-trained arm).
 
 **State alongside.**
-- The non-causal arm was handicapped by the padding bug, so this gap is a
-  conservative estimate of what non-causality buys.
+- Both arms share the recipe except causality (configs/ablation_noncausal.yaml);
+  the non-causal arm is the padding-fixed retrain, so the old "conservative
+  estimate" caveat no longer applies. The non-causal arm is better on UTMOS
+  (+0.28* / +0.29*) but slightly worse on SIM (−0.029* / −0.019*) and PESQ-WB.
 - With stage-D decoders, causal models reach 3.7–4.7 WER on LibriSpeech,
   which is what the streaming claims use.
 
