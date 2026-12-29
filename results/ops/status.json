@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-29T12:55:12",
+  "at": "2026-12-29T13:56:53",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                3652          2344             4.3          6006               1731\n"
  },
  "cancels": {
@@ -475,19 +475,17 @@
     "jobid": "596160",
     "name": "preserve_train",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:03:04",
+    "end": "2026-12-29T13:21:03",
+    "exit": "1:0",
+    "jobid": "605316",
+    "name": "q_2026-12-29a-policy-ceiling-1gpu",
+    "state": "FAILED"
    }
   ],
   "squeue": [
-   {
-    "elapsed": "0:00",
-    "jobid": "505087",
-    "name": "q_2026-12-28a-policy-ceiling",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "2:00:00"
-   },
    {
     "elapsed": "0:00",
     "jobid": "229195",
@@ -500,13 +498,13 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "596163",
-    "name": "rr_premise",
+    "jobid": "505087",
+    "name": "q_2026-12-28a-policy-ceiling",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1:00:00"
+    "time_limit": "2:00:00"
    },
    {
     "elapsed": "0:00",
@@ -527,6 +525,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "596163",
+    "name": "rr_premise",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
    }
   ]
  },
@@ -12503,5 +12511,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-29T12:55:12"
+ "updated": "2026-12-29T13:56:53"
 }
