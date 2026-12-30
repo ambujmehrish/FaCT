@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-30T09:24:53",
+  "at": "2026-12-30T10:26:59",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                3663          3663             6.7          6006               3050\n"
  },
  "cancels": {
@@ -398,22 +398,6 @@
   },
   "ended_24h": [
    {
-    "elapsed": "00:00:19",
-    "end": "2026-12-29T10:07:16",
-    "exit": "0:0",
-    "jobid": "591729",
-    "name": "rr_headroom",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:00:44",
-    "end": "2026-12-29T10:18:10",
-    "exit": "0:0",
-    "jobid": "592423",
-    "name": "rr_replicator",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:00:31",
     "end": "2026-12-29T10:27:57",
     "exit": "0:0",
@@ -503,7 +487,7 @@
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "1-00:00:00"
+    "time_limit": "9:00:00"
    },
    {
     "elapsed": "0:00",
@@ -546,7 +530,7 @@
     "time_limit": "1:00:00"
    },
    {
-    "elapsed": "9:53:45",
+    "elapsed": "10:55:52",
     "jobid": "646900",
     "name": "q_2026-12-29e-answer-sampled-lorentz",
     "nodes": "1",
@@ -556,7 +540,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "9:53:45",
+    "elapsed": "10:55:52",
     "jobid": "646898",
     "name": "q_2026-12-29e-answer-sampled-flat",
     "nodes": "1",
@@ -566,7 +550,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "9:53:45",
+    "elapsed": "10:55:52",
     "jobid": "646896",
     "name": "q_2026-12-29e-answer-exact-lorentz",
     "nodes": "1",
@@ -576,7 +560,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "9:45:53",
+    "elapsed": "10:48:00",
     "jobid": "646895",
     "name": "q_2026-12-29e-answer-exact-flat",
     "nodes": "1",
@@ -586,7 +570,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "9:44:14",
+    "elapsed": "10:46:21",
     "jobid": "646894",
     "name": "q_2026-12-29e-answer-control",
     "nodes": "1",
@@ -12570,5 +12554,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-30T09:24:53"
+ "updated": "2026-12-30T10:26:59"
 }
