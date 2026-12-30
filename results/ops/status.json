@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-30T13:32:13",
+  "at": "2026-12-30T14:35:07",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                3663          3663             6.7          6006               3050\n"
  },
  "cancels": {
@@ -392,8 +392,18 @@
   }
  },
  "cluster": {
-  "counts": {},
+  "counts": {
+   "PENDING": 5
+  },
   "ended_24h": [
+   {
+    "elapsed": "00:00:00",
+    "end": "2026-12-30T14:28:01",
+    "exit": "0:0",
+    "jobid": "596163",
+    "name": "rr_premise",
+    "state": "CANCELLED"
+   },
    {
     "elapsed": "00:20:39",
     "end": "2026-12-29T15:14:23",
@@ -441,10 +451,100 @@
     "jobid": "628870",
     "name": "q_2026-12-29d-answer-sampled-lorentz-check",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "14:41:32",
+    "end": "2026-12-30T14:22:13",
+    "exit": "0:0",
+    "jobid": "646894",
+    "name": "q_2026-12-29e-answer-control",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "14:33:43",
+    "end": "2026-12-30T14:12:45",
+    "exit": "0:0",
+    "jobid": "646895",
+    "name": "q_2026-12-29e-answer-exact-flat",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "14:55:11",
+    "end": "2026-12-30T14:26:21",
+    "exit": "0:0",
+    "jobid": "646896",
+    "name": "q_2026-12-29e-answer-exact-lorentz",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "14:38:34",
+    "end": "2026-12-30T14:09:44",
+    "exit": "0:0",
+    "jobid": "646898",
+    "name": "q_2026-12-29e-answer-sampled-flat",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "14:38:48",
+    "end": "2026-12-30T14:09:58",
+    "exit": "0:0",
+    "jobid": "646900",
+    "name": "q_2026-12-29e-answer-sampled-lorentz",
+    "state": "COMPLETED"
    }
   ],
-  "squeue": [],
-  "squeue_error": "slurm_load_jobs error: Socket timed out on send/recv operation\n"
+  "squeue": [
+   {
+    "elapsed": "0:00",
+    "jobid": "229195",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "9:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229199",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "229197",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "505087",
+    "name": "q_2026-12-28a-policy-ceiling",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "671783",
+    "name": "rr_premise1",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   }
+  ]
  },
  "holds": {
   "2026-10-30-hold-all-fact": {
@@ -12419,5 +12519,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-30T13:32:13"
+ "updated": "2026-12-30T14:35:07"
 }
