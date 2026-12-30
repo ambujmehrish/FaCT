@@ -33,27 +33,27 @@
    },
    {
     "account": "IscrC_RHYME_0",
-    "consumed": "8664",
-    "consumed_pct": "15.5",
+    "consumed": "9433",
+    "consumed_pct": "16.8",
     "end": "20270728",
-    "month_consumed": "3286",
+    "month_consumed": "4056",
     "month_total": "6153",
     "start": "20261028",
     "total": "56000"
    },
    {
     "account": "IscrC_HYMISS",
-    "consumed": "2344",
-    "consumed_pct": "4.3",
+    "consumed": "3663",
+    "consumed_pct": "6.7",
     "end": "20270728",
-    "month_consumed": "1731",
+    "month_consumed": "3050",
     "month_total": "6006",
     "start": "20261028",
     "total": "54656"
    }
   ],
-  "at": "2026-12-30T03:16:40",
-  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          8664            15.5          6153               3286\nIscrC_HYMISS        20261028    20270728         54656                3652          2344             4.3          6006               1731\n"
+  "at": "2026-12-30T04:18:14",
+  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                3663          3663             6.7          6006               3050\n"
  },
  "cancels": {
   "2026-10-28-cancel-old-tts-chain": {
@@ -554,7 +554,7 @@
     "time_limit": "1:00:00"
    },
    {
-    "elapsed": "3:45:42",
+    "elapsed": "4:47:10",
     "jobid": "646900",
     "name": "q_2026-12-29e-answer-sampled-lorentz",
     "nodes": "1",
@@ -564,7 +564,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "3:45:42",
+    "elapsed": "4:47:10",
     "jobid": "646898",
     "name": "q_2026-12-29e-answer-sampled-flat",
     "nodes": "1",
@@ -574,7 +574,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "3:45:42",
+    "elapsed": "4:47:10",
     "jobid": "646896",
     "name": "q_2026-12-29e-answer-exact-lorentz",
     "nodes": "1",
@@ -584,7 +584,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "3:37:50",
+    "elapsed": "4:39:18",
     "jobid": "646895",
     "name": "q_2026-12-29e-answer-exact-flat",
     "nodes": "1",
@@ -594,7 +594,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "3:36:11",
+    "elapsed": "4:37:39",
     "jobid": "646894",
     "name": "q_2026-12-29e-answer-control",
     "nodes": "1",
@@ -12578,5 +12578,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-30T03:16:40"
+ "updated": "2026-12-30T04:18:14"
 }
