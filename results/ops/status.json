@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-30T11:28:56",
+  "at": "2026-12-30T12:30:33",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                3663          3663             6.7          6006               3050\n"
  },
  "cancels": {
@@ -398,22 +398,6 @@
   },
   "ended_24h": [
    {
-    "elapsed": "00:50:25",
-    "end": "2026-12-29T11:58:58",
-    "exit": "0:0",
-    "jobid": "596153",
-    "name": "preserve_train",
-    "state": "COMPLETED"
-   },
-   {
-    "elapsed": "00:05:11",
-    "end": "2026-12-29T12:05:01",
-    "exit": "0:0",
-    "jobid": "596160",
-    "name": "preserve_train",
-    "state": "COMPLETED"
-   },
-   {
     "elapsed": "00:03:04",
     "end": "2026-12-29T13:21:03",
     "exit": "1:0",
@@ -522,7 +506,7 @@
     "time_limit": "1:00:00"
    },
    {
-    "elapsed": "11:57:49",
+    "elapsed": "12:59:31",
     "jobid": "646900",
     "name": "q_2026-12-29e-answer-sampled-lorentz",
     "nodes": "1",
@@ -532,7 +516,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "11:57:49",
+    "elapsed": "12:59:31",
     "jobid": "646898",
     "name": "q_2026-12-29e-answer-sampled-flat",
     "nodes": "1",
@@ -542,7 +526,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "11:57:49",
+    "elapsed": "12:59:31",
     "jobid": "646896",
     "name": "q_2026-12-29e-answer-exact-lorentz",
     "nodes": "1",
@@ -552,7 +536,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "11:49:57",
+    "elapsed": "12:51:39",
     "jobid": "646895",
     "name": "q_2026-12-29e-answer-exact-flat",
     "nodes": "1",
@@ -562,7 +546,7 @@
     "time_limit": "22:00:00"
    },
    {
-    "elapsed": "11:48:18",
+    "elapsed": "12:50:00",
     "jobid": "646894",
     "name": "q_2026-12-29e-answer-control",
     "nodes": "1",
@@ -12546,5 +12530,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-30T11:28:56"
+ "updated": "2026-12-30T12:30:33"
 }
