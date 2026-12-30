@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-30T15:37:43",
+  "at": "2026-12-30T16:39:43",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                3663          3663             6.7          6006               3050\n"
  },
  "cancels": {
@@ -498,6 +498,16 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "505087",
+    "name": "q_2026-12-28a-policy-ceiling",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "229199",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -512,16 +522,6 @@
     "name": "fact-eval-base",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "2:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "505087",
-    "name": "q_2026-12-28a-policy-ceiling",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "2:00:00"
@@ -12511,5 +12511,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-30T15:37:43"
+ "updated": "2026-12-30T16:39:43"
 }
