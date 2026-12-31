@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-31T14:12:23",
+  "at": "2026-12-31T15:16:23",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                4257          4257             7.8          6006               3644\n"
  },
  "cancels": {
@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 5,
+   "PENDING": 9,
    "RUNNING": 1
   },
   "ended_24h": [
@@ -491,6 +491,26 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "722960",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "722958",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "719560",
     "name": "rerank_list",
     "nodes": "1",
@@ -508,6 +528,26 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "722952",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "722957",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -530,7 +570,7 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "57:36",
+    "elapsed": "1:25:29",
     "jobid": "719399",
     "name": "q_2026-12-31b-episode-a-flat-pilot",
     "nodes": "1",
@@ -1687,6 +1727,10 @@
   "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-full",
   "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p1",
   "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p2",
+  "2026-12-31-rhyme-dev-main25_la4_c35ltts_big-discrete_only",
+  "2026-12-31-rhyme-dev-main25_la4_c35ltts_big-full",
+  "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p1",
+  "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p2",
   "2026-12-31-rhyme-tripwires-main25_c4_rd05-0400000"
  ],
  "requests": {
@@ -12514,6 +12558,65 @@
    "submitted": "2026-12-23T17:23:56",
    "waiting_for": null
   },
+  "2026-12-31-rhyme-dev-main25_la4_c35ltts_big-discrete_only": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "722958",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "CANCELLED",
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T15:16:23",
+   "waiting_for": null
+  },
+  "2026-12-31-rhyme-dev-main25_la4_c35ltts_big-full": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "722960",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "FAILED",
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T15:16:23",
+   "waiting_for": null
+  },
+  "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p1": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "722952",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T15:16:23",
+   "waiting_for": null
+  },
+  "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p2": {
+   "collected": null,
+   "finished": null,
+   "invalid": null,
+   "jobid": "722957",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "FAILED",
+    "PENDING"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T15:16:23",
+   "waiting_for": null
+  },
   "2026-12-31-rhyme-tripwires-main25_c4_rd05-0400000": {
    "collected": "2026-12-31T14:49:15",
    "finished": "2026-12-31T14:49:15",
@@ -12529,5 +12632,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-31T14:49:15"
+ "updated": "2026-12-31T15:16:23"
 }
