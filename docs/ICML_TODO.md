@@ -528,3 +528,7 @@ User: "every experiment should run on real data ... proper checks to ensure data
 ## 28 Dec: no-GPU items done
 
 User: "do the no-GPU items now". Done, no jobs queued: price of causality recomputed with the padding-fixed rows (CLAIMS section 7 updated); Shu et al. consistency scores from the existing swap tests; FocalCodec-Stream latency on our definition (80 ms, from its code); speaker-vector bit accounting. Tables in `results/tables/{price_of_causality,consistency_scores,latency_bits}.md`, numbers in FROZEN.md. Still needs GPU: decoding with an 8/4-bit speaker vector; a perturbation check of FocalCodec-Stream's latency (optional).
+
+## 31 Dec: 25 Hz zero-lookahead decoder lost on dev
+
+`wavedec_main25_c4_rd05_la0_c35ltts_big` finished 250K (part 2 ran 31 Dec 07:32-13:15 after the user lowered its limit to 9 h, which let it start). Dev: WER 24.4 / 17.5 (tokens only / full), UTMOS 2.12 / 2.58, against 11.5 / 10.4 and 3.07 / 3.23 for the 12.5 Hz wide la4 decoder (FROZEN.md). Not selected; no test evals queued. Open, needs approval: (a) tripwire run on `main25_c4_rd05` @400K (decoder-free CER and leak probes, 1 GPU) to see whether the 25 Hz tokenizer is sound; (b) a 25 Hz decoder with lookahead 4 (160 ms) to separate the two changes. The 80 ms target against FocalCodec-Stream is not reachable with this decoder design as trained.

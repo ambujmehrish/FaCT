@@ -228,3 +228,20 @@ only through a new, documented run, recorded below under "After the freeze".
 - **2026-12-28: FocalCodec-Stream latency on our definition: 80 ms** (code at 912b7f2: block-chunked
   attention, 4 frames of 20 ms, everything else left-padded). Speaker-vector cost: 4,096 bits
   (float16) per vector. Both in `results/tables/latency_bits.md`.
+
+- **2026-12-31: 25 Hz, zero-lookahead wide decoder landed** (`wavedec_main25_c4_rd05_la0_c35ltts_big`,
+  43.0M, 250K, on the 25 Hz tokenizer `main25_c4_rd05` @400K; 0.557 kbps tokens, 80 ms). Dev
+  (selection) only, n = 1158, paired bootstrap 95% CI; no test evaluation run.
+  - Absolute, tokens only / full: WER 24.44 / 17.50, UTMOS 2.12 / 2.58, SIM 0.929 / 0.945,
+    mel-L1 1.496 / 1.326, PESQ-WB 1.271 / 1.402, STOI 0.735 / 0.790.
+  - Minus the 12.5 Hz wide la4 decoder (`la4_c35ltts_big`, 0.279 kbps, 200 ms): tokens only WER
+    +12.91* [+11.96, +13.91], UTMOS -0.956*, SIM -0.012*, PESQ-WB -0.037*, STOI -0.018*, mel-L1
+    -0.010*, F0 RMSE -1.0 Hz*; full WER +7.07* [+6.27, +7.85], UTMOS -0.656*, SIM -0.005*,
+    PESQ-WB -0.014*, STOI -0.016*, mel-L1 -0.006*.
+  - Reading: a clear loss on dev despite twice the token rate; not selected, no test run. Two
+    changes are confounded (25 Hz tokenizer, lookahead 4 -> 0 frames). Zero lookahead alone cost
+    +4.7 WER / -0.73 UTMOS (tokens only) and +2.9 / -0.37 (full) at 12.5 Hz on Emilia test (old
+    17.3M Emilia decoders), so it explains most of the UTMOS loss and part of the WER loss; the
+    25 Hz model also has less implicit lookahead (token wait 20 ms vs 60 ms). The tokenizer itself
+    has no decoder-free check yet (no tripwire run for `main25_c4_rd05`).
+  - Cost on IscrC_RHYME_0: 24 h + 5 h 40 min training, two dev evals of about 40 min.
