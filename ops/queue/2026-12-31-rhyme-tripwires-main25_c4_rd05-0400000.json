@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-31-rhyme-tripwires-main25_c4_rd05-0400000",
+ "what": "on IscrC_RHYME_0: tripwires (decoder-free CER, leak probes, codebook use) on the 25 Hz tokenizer main25_c4_rd05 @400K (dev)",
+ "script": "tripwires.sbatch",
+ "account": "IscrC_RHYME_0",
+ "env": {
+  "FACT_ENV": "${FACT_BASE}/fact_env.sh",
+  "CKPT": "${FACT_RUNS}/main25_c4_rd05/step_0400000.pt",
+  "SHARDS": "${FACT_DATA}/shards/dev",
+  "OUT": "results/tripwires/main25_c4_rd05_0400000.json"
+ },
+ "sbatch": {
+  "time": "01:00:00"
+ },
+ "collect": true
+}
