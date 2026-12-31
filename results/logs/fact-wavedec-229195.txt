@@ -1,0 +1,50 @@
+[provenance] job=229195 host=lrdn2264.leonardo.local start=2026-12-31T06:33:07Z
+[provenance] git_commit=861c004ecf7d4182f0c873158e70c9c939fa4040 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+RUN=wavedec_main25_c4_rd05_la0_c35ltts_big fact=/leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_rd05/step_0400000.pt resume=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main25_c4_rd05_la0_c35ltts_big/step_0202500.pt EXTRA=--set vocoder.causal=1 --set vocoder.lookahead=0 --set vocoder.ckpt_every=2500 --set vocoder.batch_size=16 --set vocoder.dim=1024 --set vocoder.intermediate_dim=2048
+resumed from /leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main25_c4_rd05_la0_c35ltts_big/step_0202500.pt at step 202500
+[data] /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv: 632626 lines, sha256 b1b3143954b7af86
+[data] /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv: 354780 lines, sha256 cf523e7bb2b9de8d
+[data] /leonardo_scratch/large/userexternal/amehrish/fact/manifests/dev.tsv: 2000 lines, sha256 62a68095c951661c
+[data] sample of 64 from /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv: 0 not speech-like, median range 38.8 dB, flatness 0.0002
+[data] sample of 64 from /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv: 0 not speech-like, median range 36.0 dB, flatness 0.0007
+[data] sample of 64 from /leonardo_scratch/large/userexternal/amehrish/fact/manifests/dev.tsv: 0 not speech-like, median range 38.5 dB, flatness 0.0001
+training manifests (share of draws): /leonardo_work/AIFAC_S07_041/fact/manifests_backup/quality/train_dnsmos3.5.tsv 69.2%, /leonardo_scratch/large/userexternal/amehrish/fact/manifests/libritts_train.tsv 30.8%
+stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_rd05/step_0400000.pt frozen; decoder input 1024-dim, residual dropped for 50% of items; generator 43.0M; 4 rank(s) x batch 16 x 60960 samples
+[stage D] step 202600/250000 lr=4.34e-05 d=0.7981 adv=2.8737 fm=0.9297 mel=1.0918 (53s)
+[stage D] step 202700/250000 lr=4.32e-05 d=0.8134 adv=2.9896 fm=0.8584 mel=1.0429 (96s)
+[stage D] step 202800/250000 lr=4.30e-05 d=0.8717 adv=2.8645 fm=0.8461 mel=1.0629 (138s)
+[stage D] step 202900/250000 lr=4.29e-05 d=0.8240 adv=2.8207 fm=0.8958 mel=1.0687 (181s)
+[stage D] step 203000/250000 lr=4.27e-05 d=0.7884 adv=2.9187 fm=0.8616 mel=1.0816 (223s)
+[stage D] step 203100/250000 lr=4.25e-05 d=0.8313 adv=2.6721 fm=0.8284 mel=1.0393 (266s)
+[stage D] step 203200/250000 lr=4.23e-05 d=0.8410 adv=2.8266 fm=0.8139 mel=1.0549 (309s)
+[stage D] step 203300/250000 lr=4.22e-05 d=0.7882 adv=3.0125 fm=0.8904 mel=1.0482 (351s)
+[stage D] step 203400/250000 lr=4.20e-05 d=0.8494 adv=2.9717 fm=0.9321 mel=1.0931 (394s)
+[stage D] step 203500/250000 lr=4.18e-05 d=0.8264 adv=2.7948 fm=0.7890 mel=1.0753 (436s)
+[stage D] step 203600/250000 lr=4.16e-05 d=0.7669 adv=2.8836 fm=0.8695 mel=1.0687 (479s)
+[stage D] step 203700/250000 lr=4.15e-05 d=0.7985 adv=2.7436 fm=0.8615 mel=1.0929 (522s)
+[stage D] step 203800/250000 lr=4.13e-05 d=0.8200 adv=2.8682 fm=0.8514 mel=1.0543 (564s)
+[stage D] step 203900/250000 lr=4.11e-05 d=0.7963 adv=2.7677 fm=0.8747 mel=1.0263 (607s)
+[stage D] step 204000/250000 lr=4.09e-05 d=0.8344 adv=2.7905 fm=0.8036 mel=1.0798 (649s)
+[stage D] step 204100/250000 lr=4.08e-05 d=0.8045 adv=2.8858 fm=0.8439 mel=1.0419 (692s)
+[stage D] step 204200/250000 lr=4.06e-05 d=0.8902 adv=2.6886 fm=0.8401 mel=1.0544 (734s)
+[stage D] step 204300/250000 lr=4.04e-05 d=0.8558 adv=2.7145 fm=0.8083 mel=1.0486 (777s)
+[stage D] step 204400/250000 lr=4.02e-05 d=0.8193 adv=2.6816 fm=0.8230 mel=1.1147 (820s)
+[stage D] step 204500/250000 lr=4.01e-05 d=0.7485 adv=2.8624 fm=0.8857 mel=1.0051 (862s)
+[stage D] step 204600/250000 lr=3.99e-05 d=0.9017 adv=2.6556 fm=0.7842 mel=1.1006 (905s)
+[stage D] step 204700/250000 lr=3.97e-05 d=0.8241 adv=2.8954 fm=0.8753 mel=1.1041 (947s)
+[stage D] step 204800/250000 lr=3.96e-05 d=0.7942 adv=2.8696 fm=0.8551 mel=1.0231 (990s)
+[stage D] step 204900/250000 lr=3.94e-05 d=0.7593 adv=2.8268 fm=0.8899 mel=1.0818 (1033s)
+[stage D] step 205000/250000 lr=3.92e-05 d=0.9044 adv=2.6750 fm=0.8308 mel=1.0338 (1075s)
+[stage D] step 205100/250000 lr=3.91e-05 d=0.8121 adv=2.9130 fm=0.8499 mel=1.0739 (1119s)
+[stage D] step 205200/250000 lr=3.89e-05 d=0.8067 adv=2.8353 fm=0.8659 mel=1.0455 (1161s)
+[stage D] step 205300/250000 lr=3.87e-05 d=0.7670 adv=2.9942 fm=0.8399 mel=1.1009 (1204s)
+[stage D] step 205400/250000 lr=3.85e-05 d=0.9173 adv=2.5856 fm=0.8268 mel=1.0498 (1247s)
+[stage D] step 205500/250000 lr=3.84e-05 d=0.7748 adv=2.8664 fm=0.8282 mel=1.1004 (1289s)
+[stage D] step 205600/250000 lr=3.82e-05 d=0.8521 adv=2.8879 fm=0.8453 mel=1.0414 (1332s)
+[stage D] step 205700/250000 lr=3.80e-05 d=0.6683 adv=3.0799 fm=0.9943 mel=1.0995 (1374s)
+[stage D] step 205800/250000 lr=3.79e-05 d=0.7946 adv=2.8943 fm=0.8705 mel=1.0299 (1417s)
+[stage D] step 205900/250000 lr=3.77e-05 d=0.7810 adv=2.9660 fm=0.9589 mel=1.0675 (1460s)
+[stage D] step 206000/250000 lr=3.75e-05 d=0.8779 adv=2.7839 fm=0.8354 mel=1.0765 (1502s)
+[stage D] step 206100/250000 lr=3.74e-05 d=0.7893 adv=2.7810 fm=0.8435 mel=1.0607 (1545s)
+[stage D] step 206200/250000 lr=3.72e-05 d=0.7435 adv=2.9079 fm=0.8822 mel=1.0792 (1587s)
