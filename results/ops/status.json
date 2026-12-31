@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 9
+   "PENDING": 13
   },
   "ended_24h": [
    {
@@ -508,6 +508,26 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "725696",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "725693",
+    "name": "fact-eval-base",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "722960",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -545,6 +565,26 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "725684",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "725679",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
    },
    {
     "elapsed": "0:00",
@@ -1728,7 +1768,11 @@
   "2026-12-31-rhyme-dev-main25_la4_c35ltts_big-full",
   "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p1",
   "2026-12-31-rhyme-train-wavedec_main25_c4_rd05_la4_c35ltts_big-p2",
-  "2026-12-31-rhyme-tripwires-main25_c4_rd05-0400000"
+  "2026-12-31-rhyme-tripwires-main25_c4_rd05-0400000",
+  "2026-12-31b-rhyme-dev-main25_la2lin_c35ltts_big-discrete_only",
+  "2026-12-31b-rhyme-dev-main25_la2lin_c35ltts_big-full",
+  "2026-12-31b-rhyme-train-wavedec_main25_c4_rd05_la2lin_c35ltts_big-p1",
+  "2026-12-31b-rhyme-train-wavedec_main25_c4_rd05_la2lin_c35ltts_big-p2"
  ],
  "requests": {
   "2026-10-24-devwave-main_c8_rd05-discrete_only": {
@@ -12627,7 +12671,63 @@
    "submit_error": null,
    "submitted": "2026-12-31T14:23:04",
    "waiting_for": null
+  },
+  "2026-12-31b-rhyme-dev-main25_la2lin_c35ltts_big-discrete_only": {
+   "collected": "2026-12-31T16:27:24",
+   "finished": "2026-12-31T16:27:24",
+   "invalid": null,
+   "jobid": "725693",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "CANCELLED"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T16:27:24",
+   "waiting_for": null
+  },
+  "2026-12-31b-rhyme-dev-main25_la2lin_c35ltts_big-full": {
+   "collected": "2026-12-31T16:27:24",
+   "finished": "2026-12-31T16:27:24",
+   "invalid": null,
+   "jobid": "725696",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "CANCELLED"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T16:27:24",
+   "waiting_for": null
+  },
+  "2026-12-31b-rhyme-train-wavedec_main25_c4_rd05_la2lin_c35ltts_big-p1": {
+   "collected": "2026-12-31T16:27:24",
+   "finished": "2026-12-31T16:27:24",
+   "invalid": null,
+   "jobid": "725679",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "COMPLETED"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T16:27:24",
+   "waiting_for": null
+  },
+  "2026-12-31b-rhyme-train-wavedec_main25_c4_rd05_la2lin_c35ltts_big-p2": {
+   "collected": "2026-12-31T16:27:24",
+   "finished": "2026-12-31T16:27:24",
+   "invalid": null,
+   "jobid": "725684",
+   "post_error": null,
+   "post_output_tail": "",
+   "states": [
+    "TIMEOUT"
+   ],
+   "submit_error": null,
+   "submitted": "2026-12-31T16:27:24",
+   "waiting_for": null
   }
  },
- "updated": "2026-12-31T16:21:44"
+ "updated": "2026-12-31T16:27:24"
 }
