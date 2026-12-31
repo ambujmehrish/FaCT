@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2026-12-31T16:21:44",
+  "at": "2026-12-31T17:21:48",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                4257          4257             7.8          6006               3644\n"
  },
  "cancels": {
@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 13
+   "PENDING": 14
   },
   "ended_24h": [
    {
@@ -508,6 +508,16 @@
    },
    {
     "elapsed": "0:00",
+    "jobid": "725679",
+    "name": "fact-wavedec",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
     "jobid": "725696",
     "name": "fact-eval-base",
     "nodes": "1",
@@ -578,16 +588,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "725679",
-    "name": "fact-wavedec",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "722957",
     "name": "fact-wavedec",
     "nodes": "1",
@@ -595,6 +595,16 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "725705",
+    "name": "q_2026-12-31c-episode-a-flat-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12729,5 +12739,5 @@
    "waiting_for": null
   }
  },
- "updated": "2026-12-31T16:27:24"
+ "updated": "2026-12-31T17:21:48"
 }
