@@ -44,6 +44,12 @@ class VocoderConfig:
     # at most kernel-1 = 6 frames each); every later layer stays causal, so the
     # output at frame t depends on input frames <= t + lookahead (+2 for iSTFT).
     lookahead: int = 0
+    # Output head. "istft": Vocos (magnitude and phase per frame, overlap-add;
+    # costs 2 frames of lookahead). "linear": WaveNeXt (Okamoto et al., ASRU
+    # 2023; used by FocalCodec-Stream): each frame is projected to its own
+    # hop_length samples, no overlap, so the head adds no lookahead and that
+    # budget can go to `lookahead` instead.
+    head: str = "istft"
     # Discriminators.
     mpd_periods: tuple = (2, 3, 5, 7, 11)
     mpd_channels: tuple = (32, 128, 512, 1024, 1024)
@@ -164,6 +170,8 @@ class Generator(nn.Module):
         self.mel_input = in_dim is None
         if cfg.lookahead and not cfg.causal:
             raise ValueError("vocoder lookahead needs causal=True (centered convs already look ahead)")
+        if cfg.head not in ("istft", "linear"):
+            raise ValueError(f"vocoder head must be 'istft' or 'linear', got {cfg.head!r}")
         ahead = _lookahead_split(cfg.lookahead, cfg.n_layers + 1) if cfg.causal else [0] * (cfg.n_layers + 1)
         self.embed_pad = _pad(7, cfg.causal, ahead[0])
         self.embed = nn.Conv1d(a.n_mels if in_dim is None else in_dim, cfg.dim, 7)
@@ -172,7 +180,7 @@ class Generator(nn.Module):
                                                   causal=cfg.causal, ahead=ahead[i + 1])
                                     for i in range(cfg.n_layers))
         self.final_norm = nn.LayerNorm(cfg.dim, eps=1e-6)
-        self.head = nn.Linear(cfg.dim, cfg.n_fft + 2)
+        self.head = nn.Linear(cfg.dim, a.hop_length if cfg.head == "linear" else cfg.n_fft + 2)
         self.register_buffer("window", torch.hann_window(cfg.n_fft), persistent=False)
         self.apply(_init)
 
@@ -183,7 +191,12 @@ class Generator(nn.Module):
         x = self.norm(x.transpose(1, 2)).transpose(1, 2)
         for blk in self.blocks:
             x = blk(x)
-        x = self.head(self.final_norm(x.transpose(1, 2))).transpose(1, 2)  # (B, n_fft+2, T)
+        x = self.head(self.final_norm(x.transpose(1, 2)))
+        if self.cfg.head == "linear":
+            # Frame t gives samples [t * hop, (t + 1) * hop); the last frame is
+            # dropped so the length matches the iSTFT head, (T - 1) * hop.
+            return x[:, :-1].float().reshape(x.shape[0], -1).clamp(-1.0, 1.0)
+        x = x.transpose(1, 2)  # (B, n_fft+2, T)
         log_mag, phase = x.float().chunk(2, dim=1)
         mag = torch.exp(log_mag).clamp(max=1e2)  # Vocos clip
         spec = torch.complex(mag * torch.cos(phase), mag * torch.sin(phase))

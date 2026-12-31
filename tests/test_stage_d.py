@@ -3,6 +3,7 @@
 import sys
 
 import numpy as np
+import pytest
 import torch
 
 from fact.config import tiny_config
@@ -235,6 +236,58 @@ def test_stage_d_on_25hz_tokens_and_two_manifests(tmp_path, monkeypatch):
     assert tok.frame_rate_hz == 2 * 16_000 / (320 * 4) and full.discrete_bps == 2 * _bps_at_stack4(cfg)
     out = tok.reconstruct(0.1 * torch.randn(1, 16 * 320))
     assert out.shape == (1, 15 * 320) and torch.isfinite(out).all()  # as at frame_stack 4
+
+
+def test_stage_d_linear_head_trains_resumes_and_decodes(tmp_path, monkeypatch):
+    """25 Hz tokens, causal generator, 2 frames of lookahead, WaveNeXt head: the 80 ms configuration."""
+    from fact.baselines import base as registry
+    from fact.train import stage_d_wave_decoder as sd
+    cfg = tiny_config()
+    cfg.encoder.frame_stack = 2
+    cfg.bottleneck.residual_capacity = 2.0
+    cfg.bottleneck.residual_dropout = 0.5
+    torch.manual_seed(0)
+    fck = tmp_path / "fact.pt"
+    torch.save({"model": FaCT(cfg).state_dict(), "step": 1, "config": cfg.to_dict()}, fck)
+    m = _corpus(tmp_path)
+    ck = tmp_path / "ck"
+    argv = ["x", "--tiny", "--fact-ckpt", str(fck), "--manifest", str(m), "--dev-manifest", str(m),
+            "--ckpt-dir", str(ck), "--device", "cpu", "--set", "vocoder.causal=1",
+            "--set", "vocoder.lookahead=2", "--set", "vocoder.head=linear"]
+    monkeypatch.setattr(sys, "argv", argv)
+    sd.main()
+    (ck / "step_0000004.pt").unlink()
+    monkeypatch.setattr(sys, "argv", argv + ["--resume", str(ck / "step_0000002.pt")])
+    sd.main()
+    saved = torch.load(ck / "step_0000004.pt", weights_only=True)
+    assert saved["config"]["head"] == "linear" and saved["config"]["lookahead"] == 2
+    dec = registry.build("fact_wave", device="cpu", decoder=str(ck / "step_0000004.pt"), view="discrete_only")
+    out = dec.reconstruct(0.1 * torch.randn(1, 16 * 320))
+    assert out.shape == (1, 15 * 320) and torch.isfinite(out).all()
+
+
+def test_stage_d_resumes_checkpoints_written_before_the_head_option(tmp_path, monkeypatch):
+    from fact.train import stage_d_wave_decoder as sd
+    cfg = tiny_config()
+    torch.manual_seed(0)
+    fck = tmp_path / "fact.pt"
+    torch.save({"model": FaCT(cfg).state_dict(), "step": 1, "config": cfg.to_dict()}, fck)
+    m = _corpus(tmp_path)
+    ck = tmp_path / "ck"
+    argv = ["x", "--tiny", "--fact-ckpt", str(fck), "--manifest", str(m), "--dev-manifest", str(m),
+            "--ckpt-dir", str(ck), "--device", "cpu"]
+    monkeypatch.setattr(sys, "argv", argv)
+    sd.main()
+    old = torch.load(ck / "step_0000002.pt", weights_only=True)
+    del old["config"]["head"]
+    torch.save(old, ck / "step_0000002.pt")
+    (ck / "step_0000004.pt").unlink()
+    monkeypatch.setattr(sys, "argv", argv + ["--resume", str(ck / "step_0000002.pt")])
+    sd.main()
+    assert (ck / "step_0000004.pt").exists()
+    monkeypatch.setattr(sys, "argv", argv + ["--resume", str(ck / "step_0000002.pt"), "--set", "vocoder.head=linear"])
+    with pytest.raises(SystemExit, match="head"):
+        sd.main()
 
 
 def _bps_at_stack4(cfg):

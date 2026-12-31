@@ -143,7 +143,9 @@ def main() -> None:
     step = 0
     if args.resume:
         ck = torch.load(args.resume, map_location=device, weights_only=True)
-        check_resume(ck["config"], vc.to_dict(), ck.get("run", {}), run, args.resume)
+        # Options added after a checkpoint was written take their defaults.
+        check_resume(VocoderConfig.from_dict(ck["config"]).to_dict(), vc.to_dict(),
+                     ck.get("run", {}), run, args.resume)
         gen.load_state_dict(ck["generator"])
         mpd.load_state_dict(ck["mpd"])
         mrd.load_state_dict(ck["mrd"])

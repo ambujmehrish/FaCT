@@ -13,7 +13,8 @@ frames) and frame_stack 4 (80 ms tokens), the terms are:
                       (win_length / 2 = 480 samples = 20 ms)
   generator lookahead VocoderConfig.lookahead frames of convolution
                       lookahead, plus 2 frames from the iSTFT overlap-add
-                      (n_fft = 4 hops)
+                      (n_fft = 4 hops); the linear head has no overlap and
+                      adds nothing
 
 For a causal encoder this gives 120 / 200 / 280 ms with generator lookahead
 0 / 4 / 8 frames (la0 / la4 / la8). measure_ms() checks the formula by
@@ -36,7 +37,7 @@ def algorithmic_latency_ms(fact_cfg, voc_cfg) -> float | None:
     token = (enc.frame_stack - 1) * frame_ms
     chunk = (enc.chunk_tokens - 1) * enc.frame_stack * frame_ms
     stft = 1000.0 * (a.win_length // 2) / a.sample_rate
-    istft = (voc_cfg.n_fft // voc_cfg.audio.hop_length - 2) * frame_ms
+    istft = 0.0 if voc_cfg.head == "linear" else (voc_cfg.n_fft // voc_cfg.audio.hop_length - 2) * frame_ms
     gen = voc_cfg.lookahead * frame_ms + istft
     return token + chunk + stft + gen
 

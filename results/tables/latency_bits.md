@@ -7,7 +7,9 @@
 | FaCT 12.5 Hz, la0 | 0.279 kbps | token 60 + STFT 20 + iSTFT 40 | 120 ms | `fact/eval/latency.py`, perturbation-checked |
 | FaCT 12.5 Hz, la4 | 0.279 kbps | + generator lookahead 80 | 200 ms | same |
 | FaCT 12.5 Hz, la8 | 0.279 kbps | + generator lookahead 160 | 280 ms | same |
-| FaCT 25 Hz, la0 (training) | 0.557 kbps | token 20 + STFT 20 + iSTFT 40 | 80 ms | same formula; measure once trained |
+| FaCT 25 Hz, la0, iSTFT head | 0.557 kbps | token 20 + STFT 20 + iSTFT 40 | 80 ms | same; lost on dev (FROZEN.md, 31 Dec) |
+| FaCT 25 Hz, la4, iSTFT head (queued) | 0.557 kbps | token 20 + STFT 20 + lookahead 80 + iSTFT 40 | 160 ms | same |
+| FaCT 25 Hz, la2, linear head (staged) | 0.557 kbps | token 20 + STFT 20 + lookahead 40 | 80 ms | same; perturbation-checked in tests/test_latency.py |
 | FocalCodec-Stream@50 (2k / 4k / 65k) | 0.55 / 0.60 / 0.80 kbps | one 4-frame chunk of 320 samples at 16 kHz | 80 ms | code at commit 912b7f2 (below) |
 | Mimi | 0.275 (2 codebooks) | as reported by its authors | 80 ms | FocalCodec-Stream paper, Table 1 |
 
@@ -28,8 +30,10 @@
 **What follows for the paper:**
 - At 12.5 Hz, FaCT la4 (200 ms) is slower than FocalCodec-Stream (80 ms). The streaming claims must
   state this.
-- Only the 25 Hz la0 model (80 ms, now training) meets FocalCodec-Stream at its own latency and
-  bitrate.
+- The 25 Hz la0 iSTFT model met FocalCodec-Stream's 80 ms but lost on dev: its whole budget is
+  overhead (token wait, analysis window, iSTFT overlap) with no real lookahead.
+- 31 Dec: the linear (WaveNeXt) head, as in FocalCodec-Stream, removes the 40 ms overlap, so 2 frames
+  of real lookahead fit in the same 80 ms (`vocoder.head=linear`, `vocoder.lookahead=2`). Not trained yet.
 
 ## Speaker vector: side information not in the token bitrate
 

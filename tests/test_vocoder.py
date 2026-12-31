@@ -28,6 +28,27 @@ def test_generator_length_matches_input_audio():
     assert VocoderConfig().n_fft == 1920  # 4 x hop 480
 
 
+def test_linear_head_length_alignment_and_old_checkpoints():
+    import dataclasses
+    vc = dataclasses.replace(tiny_vocoder_config(), causal=True, lookahead=2, head="linear")
+    gen = Generator(vc).eval()
+    hop = vc.audio.hop_length
+    mel = torch.randn(2, 9, vc.audio.n_mels)
+    with torch.no_grad():
+        y = gen(mel)
+        assert y.shape == (2, 8 * hop) and y.abs().max() <= 1.0
+        # Frame t owns samples [t * hop, (t + 1) * hop) and sees frames <= t + 2.
+        mel2 = mel.clone()
+        mel2[:, 6] += 1.0
+        changed = (gen(mel2) != y).any(0).nonzero().flatten()
+        assert changed.min().item() == 4 * hop
+    assert VocoderConfig.from_dict(vc.to_dict()) == vc
+    old = {k: v for k, v in vc.to_dict().items() if k != "head"}  # checkpoints saved before the option
+    assert VocoderConfig.from_dict(old).head == "istft"
+    with pytest.raises(ValueError):
+        Generator(dataclasses.replace(vc, head="bogus"))
+
+
 def test_losses_and_discriminators():
     vc = tiny_vocoder_config()
     mpd, mrd = build_discriminators(vc)
