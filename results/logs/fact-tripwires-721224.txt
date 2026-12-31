@@ -1,0 +1,116 @@
+[provenance] job=721224 host=lrdn3299.leonardo.local start=2026-12-31T13:39:36Z
+[provenance] git_commit=ece3e79d07ed3556434d34d9dbdb5d74c8d9b255 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+{
+  "ckpt": "/leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_rd05/step_0400000.pt",
+  "step": 400000,
+  "content": {
+    "codebook_size": 8192,
+    "tokens": 57362,
+    "codes_used": 7582,
+    "utilization": 0.925537109375,
+    "perplexity": 4976.5216286056875
+  },
+  "prosody": {
+    "codebook_size": 625,
+    "tokens": 57362,
+    "codes_used": 625,
+    "utilization": 1.0,
+    "perplexity": 363.0758753697495
+  },
+  "greedy_byte_cer": 0.12056717908873966,
+  "residual_rate": {
+    "kind": "capacity_bound",
+    "nats_per_frame": 4.0,
+    "bits_per_second": 144.26950408889633,
+    "discrete_nats_per_frame": 14.407098293304443
+  },
+  "channel_zeroing": {
+    "loss": {
+      "none": 0.25314252223850797,
+      "zero:content": 0.31820391010928034,
+      "swap:content": 0.32552668248703903,
+      "zero:prosody": 0.31944987855443546,
+      "swap:prosody": 0.4168776376182317,
+      "zero:residual": 0.26069160349170123,
+      "swap:residual": 0.28362498423539545,
+      "uncond": 0.3338209195913603,
+      "swap:speaker": 0.43216818016836706,
+      "prior:residual": 0.27136570865076076
+    },
+    "delta_vs_full": {
+      "content": 0.06506138787077237,
+      "prosody": 0.06630735631592749,
+      "residual": 0.007549081253193257
+    },
+    "swap_delta_vs_full": {
+      "content": 0.07238416024853106,
+      "prosody": 0.16373511537972374,
+      "residual": 0.030482461996887478,
+      "speaker": 0.17902565792985908
+    },
+    "prior_delta_vs_full": {
+      "residual": 0.01822318641225279
+    },
+    "uncond_delta": 0.08067839735285232,
+    "emb_norm": {
+      "content": 4.994081732809558,
+      "prosody": 6.141721853746546,
+      "residual": 4.485788033774265
+    },
+    "R2_swap": 0.18616936218107247,
+    "R2_zero": 0.11384983013385372,
+    "rho": {
+      "content": 0.8971938291232303,
+      "prosody": 2.0294790272496037,
+      "residual": 0.3778268160629222,
+      "speaker": 2.2190036466252363
+    }
+  },
+  "probes": {
+    "train_frames": 47313,
+    "eval_frames": 10049,
+    "f0_majority_acc": 0.4593491852283478,
+    "content_to_f0_acc": 0.45934918897402727,
+    "prosody_to_f0_acc": 0.7866454373569509,
+    "residual_to_f0_acc": 0.45934918897402727,
+    "voicing_majority_acc": 0.5406507849693298,
+    "content_to_voicing_acc": 0.7027564931834014,
+    "prosody_to_voicing_acc": 0.8615782664941786,
+    "residual_to_voicing_acc": 0.5359737287292268,
+    "pitch_majority_acc": 0.04969630017876625,
+    "content_to_pitch_acc": 0.04527885146327996,
+    "prosody_to_pitch_acc": 0.7452604454260998,
+    "residual_to_pitch_acc": 0.040861402540033134,
+    "content_voicing_gain_frac": 0.5051163192502106
+  },
+  "flags": {
+    "r1_prosody_underused": false,
+    "r1_content_leaks_f0": false,
+    "content_voicing_scrubbed": false,
+    "r2_residual_dominant": false,
+    "r3_ctc_ungrounded": false
+  },
+  "provenance": {
+    "git_commit": "ece3e79d07ed3556434d34d9dbdb5d74c8d9b255",
+    "git_dirty": false,
+    "argv": [
+      "scripts/tripwires.py",
+      "--config",
+      "configs/fact_pilot.yaml",
+      "--ckpt",
+      "/leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_rd05/step_0400000.pt",
+      "--shards",
+      "/leonardo_scratch/large/userexternal/amehrish/fact/shards/dev",
+      "--out",
+      "results/tripwires/main25_c4_rd05_0400000.json",
+      "--device",
+      "cuda"
+    ],
+    "host": "lrdn3299.leonardo.local",
+    "slurm_job_id": "721224",
+    "time_utc": "2026-12-31T13:48:19Z",
+    "python": "3.10.20",
+    "torch": "2.5.1+cu121"
+  }
+}
