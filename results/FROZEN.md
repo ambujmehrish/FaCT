@@ -245,3 +245,10 @@ only through a new, documented run, recorded below under "After the freeze".
     25 Hz model also has less implicit lookahead (token wait 20 ms vs 60 ms). The tokenizer itself
     has no decoder-free check yet (no tripwire run for `main25_c4_rd05`).
   - Cost on IscrC_RHYME_0: 24 h + 5 h 40 min training, two dev evals of about 40 min.
+
+- **2026-12-31: tripwires on the 25 Hz tokenizer** (`main25_c4_rd05` @400K, dev shards, job 721224;
+  `results/tripwires/main25_c4_rd05_0400000.json`), against `main_c8_rd05` @400K: greedy CTC byte
+  CER 0.121 vs 0.200; content codebook use 93% vs 72%; flow loss 0.2531 vs 0.2595; tokens-only Δ
+  0.0182 vs 0.0257; prosody→pitch 0.745 vs 0.689; content→pitch 0.045 vs 0.039 (majority 0.050 /
+  0.052); content→voicing 0.703 vs 0.740 (majority 0.541 / 0.568); no flags. The 25 Hz tokenizer is
+  sound, so the dev loss of the zero-lookahead decoder is on the decoder side.
