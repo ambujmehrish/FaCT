@@ -1,0 +1,84 @@
+[provenance] job=229197 host=lrdn2563.leonardo.local start=2026-12-31T12:17:29Z
+[provenance] git_commit=9e1291fd3aa574cbd2fd45a41d0db6f6228a8659 dirty_tracked_files=0
+[provenance] python=/leonardo_work/AIFAC_S07_041/fact/fact-venv/bin/python torch=2.5.1+cu121
+[data] /leonardo_scratch/large/userexternal/amehrish/fact/manifests/dev.tsv: {'source': '/leonardo_scratch/large/userexternal/amehrish/fact/manifests/dev.tsv', 'n': 2000, 'checked': True, 'failed': 0, 'duplicates': 0, 'median_range_db': 38.0, 'median_flatness': 0.0, 'examples': []}
+--partner-subset: 1158 of 2000 utterances have a same-speaker partner
+1158 eval utterances from /leonardo_scratch/large/userexternal/amehrish/fact/manifests/dev.tsv (2000 transcripts)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/whisper/__init__.py:150: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(fp, map_location=device)
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+=== fact_wave:decoder=/leonardo_scratch/large/userexternal/amehrish/fact/runs/wavedec_main25_c4_rd05_la0_c35ltts_big/step_0250000.pt:view=discrete_only:spk_ref=other:label=factwave_main25_c4_rd05_la0_c35ltts_big@0250000_discrete_only_dev ===
+/leonardo_work/AIFAC_S07_041/fact/fact-venv/lib/python3.10/site-packages/torch/nn/functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+{
+  "pesq_wb": {
+    "mean": 1.2713363528869313,
+    "std": 0.11636760947896889,
+    "n": 1158
+  },
+  "stoi": {
+    "mean": 0.7345833638694511,
+    "std": 0.06299306517379848,
+    "n": 1158
+  },
+  "si_sdr": {
+    "mean": -31.55947982709025,
+    "std": 10.404138655180775,
+    "n": 1158
+  },
+  "mel_l1": {
+    "mean": 1.49612058336253,
+    "std": 0.2520168657493043,
+    "n": 1158
+  },
+  "f0_rmse_hz": {
+    "mean": 12.07685591116881,
+    "std": 8.248298799452341,
+    "n": 1158
+  },
+  "voicing_f1": {
+    "mean": 0.8432547417298432,
+    "std": 0.060991711540635984,
+    "n": 1158
+  },
+  "energy_corr": {
+    "mean": 0.9571333688157828,
+    "std": 0.019266003162822645,
+    "n": 1158
+  },
+  "mel_l1_band": {
+    "mean": 1.49612058336253,
+    "std": 0.2520168657493043,
+    "n": 1158
+  },
+  "spk_sim": {
+    "mean": 0.9294286579768687,
+    "std": 0.04838477177045103,
+    "n": 1158
+  },
+  "utmos": {
+    "mean": 2.115517122654923,
+    "std": 0.5857648978235419,
+    "n": 1158
+  },
+  "wer": {
+    "mean": 0.2718849056872266,
+    "std": 0.5889047084562067,
+    "n": 1158
+  },
+  "wer_errors": {
+    "mean": 6.9879101899827285,
+    "std": 8.025640620977304,
+    "n": 1158
+  },
+  "wer_words": {
+    "mean": 28.593264248704664,
+    "std": 17.363417846939274,
+    "n": 1158
+  }
+}
+| baseline | fps | kbps | pesq_wb | stoi | si_sdr | mel_l1 | mel_l1_band | f0_rmse_hz | voicing_f1 | energy_corr | wer | utmos | spk_sim | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| factwave_main25_c4_rd05_la0_c35ltts_big@0250000_discrete_only_dev | 25.0 | 0.56 | 1.271±0.116 | 0.735±0.063 | -31.559±10.404 | 1.496±0.252 | 1.496±0.252 | 12.077±8.248 | 0.843±0.061 | 0.957±0.019 | 0.272±0.589 | 2.116±0.586 | 0.929±0.048 | 1158 |
+

@@ -393,10 +393,34 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 3,
+   "PENDING": 5,
    "RUNNING": 1
   },
   "ended_24h": [
+   {
+    "elapsed": "05:43:08",
+    "end": "2026-12-31T13:15:53",
+    "exit": "0:0",
+    "jobid": "229195",
+    "name": "fact-wavedec",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:37:15",
+    "end": "2026-12-31T13:54:40",
+    "exit": "0:0",
+    "jobid": "229197",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:35:30",
+    "end": "2026-12-31T13:52:55",
+    "exit": "0:0",
+    "jobid": "229199",
+    "name": "fact-eval-base",
+    "state": "COMPLETED"
+   },
    {
     "elapsed": "00:00:00",
     "end": "2026-12-30T14:28:01",
@@ -497,23 +521,43 @@
   "squeue": [
    {
     "elapsed": "0:00",
-    "jobid": "229199",
-    "name": "fact-eval-base",
+    "jobid": "719557",
+    "name": "rerank_list",
     "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
+    "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "2:00:00"
+    "time_limit": "1:00:00"
    },
    {
     "elapsed": "0:00",
-    "jobid": "229197",
-    "name": "fact-eval-base",
+    "jobid": "719560",
+    "name": "rerank_list",
     "nodes": "1",
     "reason_or_nodelist": "(Dependency)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "2:00:00"
+    "time_limit": "2:30:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "719561",
+    "name": "rerank_list",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "719401",
+    "name": "q_2026-12-31b-episode-a-lorentz-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
    },
    {
     "elapsed": "0:00",
@@ -526,14 +570,14 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "5:37:56",
-    "jobid": "229195",
-    "name": "fact-wavedec",
+    "elapsed": "5:04",
+    "jobid": "719399",
+    "name": "q_2026-12-31b-episode-a-flat-pilot",
     "nodes": "1",
-    "reason_or_nodelist": "lrdn2264",
-    "start": "2026-12-31T07:32:45",
+    "reason_or_nodelist": "lrdn2891",
+    "start": "2026-12-31T13:52:00",
     "state": "RUNNING",
-    "time_limit": "9:00:00"
+    "time_limit": "3:00:00"
    }
   ]
  },
@@ -12454,28 +12498,28 @@
    "waiting_for": null
   },
   "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-discrete_only": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-31T13:56:51",
+   "finished": "2026-12-31T13:56:51",
    "invalid": null,
    "jobid": "229197",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-23T17:23:56",
    "waiting_for": null
   },
   "2026-12-23-rhyme-dev-main25_la0_c35ltts_big-full": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-31T13:56:51",
+   "finished": "2026-12-31T13:56:51",
    "invalid": null,
    "jobid": "229199",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "PENDING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-23T17:23:56",
@@ -12496,19 +12540,19 @@
    "waiting_for": null
   },
   "2026-12-23-rhyme-train-wavedec_main25_c4_rd05_la0_c35ltts_big-p2": {
-   "collected": null,
-   "finished": null,
+   "collected": "2026-12-31T13:15:49",
+   "finished": "2026-12-31T13:15:49",
    "invalid": null,
    "jobid": "229195",
    "post_error": null,
    "post_output_tail": "",
    "states": [
-    "RUNNING"
+    "COMPLETED"
    ],
    "submit_error": null,
    "submitted": "2026-12-23T17:23:56",
    "waiting_for": null
   }
  },
- "updated": "2026-12-31T13:10:39"
+ "updated": "2026-12-31T13:56:51"
 }

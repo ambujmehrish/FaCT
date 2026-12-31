@@ -484,3 +484,11 @@ stage D: FaCT /leonardo_scratch/large/userexternal/amehrish/fact/runs/main25_c4_
 [stage D] step 249200/250000 lr=1.28e-08 d=0.7313 adv=2.9144 fm=0.8983 mel=1.0758 (20004s)
 [stage D] step 249300/250000 lr=9.78e-09 d=0.8100 adv=2.8274 fm=0.8604 mel=1.0247 (20047s)
 [stage D] step 249400/250000 lr=7.19e-09 d=0.7681 adv=2.9029 fm=0.8981 mel=1.0502 (20090s)
+[stage D] step 249500/250000 lr=4.99e-09 d=0.7368 adv=2.9615 fm=0.9250 mel=1.0858 (20161s)
+[stage D] step 249600/250000 lr=3.20e-09 d=0.8025 adv=2.7698 fm=0.7963 mel=0.9811 (20213s)
+[stage D] step 249700/250000 lr=1.80e-09 d=0.7690 adv=2.8344 fm=0.8913 mel=1.0414 (20255s)
+[stage D] step 249800/250000 lr=8.04e-10 d=0.9113 adv=2.7720 fm=0.8065 mel=0.9903 (20298s)
+[stage D] step 249900/250000 lr=2.03e-10 d=0.8139 adv=2.9039 fm=0.9127 mel=1.1753 (20340s)
+[stage D] step 250000/250000 lr=1.99e-14 d=0.8022 adv=2.8702 fm=0.9029 mel=1.0792 (20383s)
+[stage D] step 250000 val_mel_l1=1.1282 val_pesq_wb=1.4663
+[rank0]:[W1231 13:15:45.091749951 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
