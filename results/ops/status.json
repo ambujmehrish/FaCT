@@ -33,27 +33,27 @@
    },
    {
     "account": "IscrC_RHYME_0",
-    "consumed": "9433",
-    "consumed_pct": "16.8",
+    "consumed": "9637",
+    "consumed_pct": "17.2",
     "end": "20270728",
-    "month_consumed": "4056",
+    "month_consumed": "0",
     "month_total": "6153",
     "start": "20261028",
     "total": "56000"
    },
    {
     "account": "IscrC_HYMISS",
-    "consumed": "4257",
+    "consumed": "4283",
     "consumed_pct": "7.8",
     "end": "20270728",
-    "month_consumed": "3644",
+    "month_consumed": "0",
     "month_total": "6006",
     "start": "20261028",
     "total": "54656"
    }
   ],
-  "at": "2027-01-01T02:39:39",
-  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9433          9433            16.8          6153               4056\nIscrC_HYMISS        20261028    20270728         54656                4257          4257             7.8          6006               3644\n"
+  "at": "2027-01-01T03:41:04",
+  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9637          9637            17.2          6153                  0\nIscrC_HYMISS        20261028    20270728         54656                4283          4283             7.8          6006                  0\n"
  },
  "cancels": {
   "2026-10-28-cancel-old-tts-chain": {
@@ -393,8 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 11,
-   "RUNNING": 1
+   "PENDING": 11
   },
   "ended_24h": [
    {
@@ -484,6 +483,14 @@
     "jobid": "725705",
     "name": "q_2026-12-31c-episode-a-flat-pilot",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:35:36",
+    "end": "2027-01-01T02:42:29",
+    "exit": "0:0",
+    "jobid": "739128",
+    "name": "rerank_list",
+    "state": "COMPLETED"
    }
   ],
   "squeue": [
@@ -559,16 +566,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "739129",
-    "name": "rerank_list",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "2:30:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "739130",
     "name": "rerank_list",
     "nodes": "1",
@@ -598,14 +595,14 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "32:51",
-    "jobid": "739128",
+    "elapsed": "0:00",
+    "jobid": "739129",
     "name": "rerank_list",
     "nodes": "1",
-    "reason_or_nodelist": "lrdn3013",
-    "start": "2027-01-01T02:06:53",
-    "state": "RUNNING",
-    "time_limit": "1:00:00"
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:30:00"
    }
   ]
  },
@@ -12720,5 +12717,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-01T02:39:39"
+ "updated": "2027-01-01T03:41:04"
 }
