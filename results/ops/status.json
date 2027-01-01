@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2027-01-01T23:08:40",
+  "at": "2027-01-02T00:10:20",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9637          9637            17.2          6153                  0\nIscrC_HYMISS        20261028    20270728         54656                4283          4283             7.8          6006                  0\n"
  },
  "cancels": {
@@ -585,16 +585,6 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "767831",
-    "name": "q_2027-01-02a-episode-a-lorentz-ce-pilot",
-    "nodes": "1",
-    "reason_or_nodelist": "(Priority)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "3:00:00"
-   },
-   {
-    "elapsed": "0:00",
     "jobid": "767829",
     "name": "q_2027-01-02a-episode-a-flat-ce-pilot",
     "nodes": "1",
@@ -614,7 +604,17 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "12:11:07",
+    "elapsed": "0:00",
+    "jobid": "767831",
+    "name": "q_2027-01-02a-episode-a-lorentz-ce-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "13:12:49",
     "jobid": "753081",
     "name": "q_2027-01-01a-episode-a-lorentz",
     "nodes": "1",
@@ -624,7 +624,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "12:11:07",
+    "elapsed": "13:12:49",
     "jobid": "753077",
     "name": "q_2027-01-01a-episode-a-flat",
     "nodes": "1",
@@ -12746,5 +12746,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-01T23:08:40"
+ "updated": "2027-01-02T00:10:20"
 }
