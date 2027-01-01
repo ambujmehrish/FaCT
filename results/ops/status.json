@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2027-01-01T22:07:26",
+  "at": "2027-01-01T23:08:40",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9637          9637            17.2          6153                  0\nIscrC_HYMISS        20261028    20270728         54656                4283          4283             7.8          6006                  0\n"
  },
  "cancels": {
@@ -393,18 +393,10 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 13,
+   "PENDING": 15,
    "RUNNING": 2
   },
   "ended_24h": [
-   {
-    "elapsed": "01:25:27",
-    "end": "2026-12-31T23:03:05",
-    "exit": "0:0",
-    "jobid": "719401",
-    "name": "q_2026-12-31b-episode-a-lorentz-pilot",
-    "state": "COMPLETED"
-   },
    {
     "elapsed": "01:18:54",
     "end": "2027-01-01T00:42:22",
@@ -420,6 +412,14 @@
     "jobid": "739128",
     "name": "rerank_list",
     "state": "COMPLETED"
+   },
+   {
+    "elapsed": "00:00:00",
+    "end": "2027-01-01T22:19:04",
+    "exit": "0:0",
+    "jobid": "739129",
+    "name": "rerank_list",
+    "state": "CANCELLED"
    },
    {
     "elapsed": "00:55:55",
@@ -485,13 +485,43 @@
    },
    {
     "elapsed": "0:00",
-    "jobid": "739129",
+    "jobid": "773016",
     "name": "rerank_list",
     "nodes": "1",
     "reason_or_nodelist": "(Priority)",
     "start": "N/A",
     "state": "PENDING",
-    "time_limit": "2:30:00"
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "773050",
+    "name": "rerank_list",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "773019",
+    "name": "rerank_list",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "1:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "773056",
+    "name": "rerank_list",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "2:00:00"
    },
    {
     "elapsed": "0:00",
@@ -532,16 +562,6 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "2:00:00"
-   },
-   {
-    "elapsed": "0:00",
-    "jobid": "739130",
-    "name": "rerank_list",
-    "nodes": "1",
-    "reason_or_nodelist": "(Dependency)",
-    "start": "N/A",
-    "state": "PENDING",
-    "time_limit": "3:00:00"
    },
    {
     "elapsed": "0:00",
@@ -594,7 +614,7 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "11:09:51",
+    "elapsed": "12:11:07",
     "jobid": "753081",
     "name": "q_2027-01-01a-episode-a-lorentz",
     "nodes": "1",
@@ -604,7 +624,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "11:09:51",
+    "elapsed": "12:11:07",
     "jobid": "753077",
     "name": "q_2027-01-01a-episode-a-flat",
     "nodes": "1",
@@ -12726,5 +12746,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-01T22:07:26"
+ "updated": "2027-01-01T23:08:40"
 }
