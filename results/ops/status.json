@@ -33,27 +33,27 @@
    },
    {
     "account": "IscrC_RHYME_0",
-    "consumed": "9637",
+    "consumed": "9656",
     "consumed_pct": "17.2",
     "end": "20270728",
-    "month_consumed": "0",
+    "month_consumed": "18",
     "month_total": "6153",
     "start": "20261028",
     "total": "56000"
    },
    {
     "account": "IscrC_HYMISS",
-    "consumed": "4283",
-    "consumed_pct": "7.8",
+    "consumed": "4293",
+    "consumed_pct": "7.9",
     "end": "20270728",
-    "month_consumed": "0",
+    "month_consumed": "10",
     "month_total": "6006",
     "start": "20261028",
     "total": "54656"
    }
   ],
-  "at": "2027-01-02T03:13:28",
-  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9637          9637            17.2          6153                  0\nIscrC_HYMISS        20261028    20270728         54656                4283          4283             7.8          6006                  0\n"
+  "at": "2027-01-02T04:15:07",
+  "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9656          9656            17.2          6153                 18\nIscrC_HYMISS        20261028    20270728         54656                4293          4293             7.9          6006                 10\n"
  },
  "cancels": {
   "2026-10-28-cancel-old-tts-chain": {
@@ -596,7 +596,7 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "16:15:53",
+    "elapsed": "17:17:39",
     "jobid": "753081",
     "name": "q_2027-01-01a-episode-a-lorentz",
     "nodes": "1",
@@ -606,7 +606,7 @@
     "time_limit": "1-00:00:00"
    },
    {
-    "elapsed": "16:15:53",
+    "elapsed": "17:17:39",
     "jobid": "753077",
     "name": "q_2027-01-01a-episode-a-flat",
     "nodes": "1",
@@ -12728,5 +12728,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-02T03:13:28"
+ "updated": "2027-01-02T04:15:07"
 }
