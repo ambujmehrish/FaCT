@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2027-01-02T16:41:23",
+  "at": "2027-01-02T17:45:08",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9656          9656            17.2          6153                 18\nIscrC_HYMISS        20261028    20270728         54656                4293          4293             7.9          6006                 10\n"
  },
  "cancels": {
@@ -393,7 +393,7 @@
  },
  "cluster": {
   "counts": {
-   "PENDING": 12
+   "PENDING": 16
   },
   "ended_24h": [
    {
@@ -595,6 +595,46 @@
     "start": "N/A",
     "state": "PENDING",
     "time_limit": "1-00:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "802689",
+    "name": "q_2027-01-02d-episode-diag-region",
+    "nodes": "1",
+    "reason_or_nodelist": "(Dependency)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "4:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "802681",
+    "name": "q_2027-01-02c-episode-selector-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "802676",
+    "name": "q_2027-01-02c-episode-a-lorentz-region-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
+   },
+   {
+    "elapsed": "0:00",
+    "jobid": "802669",
+    "name": "q_2027-01-02c-episode-a-flat-region-pilot",
+    "nodes": "1",
+    "reason_or_nodelist": "(Priority)",
+    "start": "N/A",
+    "state": "PENDING",
+    "time_limit": "3:00:00"
    },
    {
     "elapsed": "0:00",
@@ -12719,5 +12759,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-02T16:41:23"
+ "updated": "2027-01-02T17:45:08"
 }
