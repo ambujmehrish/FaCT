@@ -52,7 +52,7 @@
     "total": "54656"
    }
   ],
-  "at": "2027-01-02T04:15:07",
+  "at": "2027-01-02T05:16:31",
   "text": "-----------------------------------------------------------------------------------------------------------------------------------------\naccount                start         end         total        localCluster   totConsumed     totConsumed     monthTotal     monthConsumed\n                                             (local h)   Consumed(local h)     (local h)               %      (local h)         (local h)\n-----------------------------------------------------------------------------------------------------------------------------------------\nIscrC_GMEG          20260108    20261008         72000               86636         86636           120.3             0                  0\nIscrC_CASPER-A_0    20260108    20261008         80000               93382         93382           116.7             0                  0\nAIFAC_S07_041       20260501    20261201       2880000             1028232       1028232            35.7             0                  0\nIscrC_RHYME_0       20261028    20270728         56000                9656          9656            17.2          6153                 18\nIscrC_HYMISS        20261028    20270728         54656                4293          4293             7.9          6006                 10\n"
  },
  "cancels": {
@@ -394,7 +394,7 @@
  "cluster": {
   "counts": {
    "PENDING": 14,
-   "RUNNING": 2
+   "RUNNING": 1
   },
   "ended_24h": [
    {
@@ -411,6 +411,14 @@
     "exit": "0:0",
     "jobid": "752124",
     "name": "data_switch",
+    "state": "COMPLETED"
+   },
+   {
+    "elapsed": "17:37:42",
+    "end": "2027-01-02T04:35:18",
+    "exit": "0:0",
+    "jobid": "753077",
+    "name": "q_2027-01-01a-episode-a-flat",
     "state": "COMPLETED"
    },
    {
@@ -596,21 +604,11 @@
     "time_limit": "2:00:00"
    },
    {
-    "elapsed": "17:17:39",
+    "elapsed": "18:18:57",
     "jobid": "753081",
     "name": "q_2027-01-01a-episode-a-lorentz",
     "nodes": "1",
     "reason_or_nodelist": "lrdn3275",
-    "start": "2027-01-01T10:57:36",
-    "state": "RUNNING",
-    "time_limit": "1-00:00:00"
-   },
-   {
-    "elapsed": "17:17:39",
-    "jobid": "753077",
-    "name": "q_2027-01-01a-episode-a-flat",
-    "nodes": "1",
-    "reason_or_nodelist": "lrdn0252",
     "start": "2027-01-01T10:57:36",
     "state": "RUNNING",
     "time_limit": "1-00:00:00"
@@ -12728,5 +12726,5 @@
    "waiting_for": null
   }
  },
- "updated": "2027-01-02T04:15:07"
+ "updated": "2027-01-02T05:16:31"
 }
